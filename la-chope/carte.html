@@ -4,55 +4,112 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<title>La carte · La Chope Outreau</title>
-<meta name="description" content="La carte de La Chope, bar-brasserie à Outreau.">
+<title>La carte · La Chope, bar-brasserie à Outreau</title>
+<meta name="description" content="La carte et le plat du jour de La Chope, bar-brasserie du centre commercial Leclerc d'Outreau.">
+<meta name="theme-color" content="#3D0C10">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Gloock&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<!-- Maquette : aucun plat ni prix n'est inventé, la carte est à remplir avec celle de La Chope. -->
 </head>
-<body class="la-chope">
-<header class="top">
+<body>
+<header class="nav solid" id="nav">
   <div class="wrap">
-    <a class="marque" href="index.html" aria-label="La Chope, accueil"><span class="m">LC</span><span class="n">La Chope<small>Bar-brasserie · Outreau</small></span></a>
-    <nav aria-label="Menu principal"><a href="index.html">Accueil</a><a href="carte.html" aria-current="page">La carte</a></nav>
-    <a class="appel" href="tel:+33321313526"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>03 21 31 35 26</a>
+    <a class="marque" href="index.html" aria-label="La Chope, accueil">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M7 11h14v14a3 3 0 0 1-3 3h-8a3 3 0 0 1-3-3z"/><path d="M21 14h2.5a3 3 0 0 1 3 3v3a3 3 0 0 1-3 3H21"/><path d="M6.5 11c-.6-2.6 1.6-4.4 3.8-3.6.8-2 3.3-2.6 4.8-1.3 1.4-1.6 4.2-1.2 5 .9 1.8.1 2.4 2 1.4 4"/><path d="M11 15v9M15 15v9"/></svg>
+      <b>La Chope</b>
+    </a>
+    <nav class="liens" aria-label="Menu principal"><a href="index.html">Accueil</a><a href="carte.html" aria-current="page">La carte</a></nav>
+    <a class="appel" href="tel:+33321313526" aria-label="Appeler La Chope au 03 21 31 35 26"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span class="num">03 21 31 35 26</span></a>
   </div>
-  <div class="sous-menu"><a href="index.html">Accueil</a><a href="carte.html" aria-current="page">La carte</a></div>
 </header>
-<section>
-  <div class="wrap">
-    <div class="kick rv">La carte</div>
-    <h2 class="rv d1">À l'ardoise <em>aujourd'hui</em></h2>
-    <p class="intro rv d2">Maquette de la page « carte » : vos plats et vos prix s'affichent ici, et le plat du jour se change depuis le téléphone.</p>
-    <div class="ardoise rv"><h3>Le plat du jour</h3><div class="ligne"><span>Votre plat</span><i>— €</i></div></div>
-    <div class="colonnes"><div class="ardoise rv"><h3>Les entrées</h3><div class="ligne"><span>Votre plat</span><i>— €</i></div><div class="ligne"><span>Votre plat</span><i>— €</i></div><div class="ligne"><span>Votre plat</span><i>— €</i></div></div><div class="ardoise rv"><h3>Les plats</h3><div class="ligne"><span>Votre plat</span><i>— €</i></div><div class="ligne"><span>Votre plat</span><i>— €</i></div><div class="ligne"><span>Votre plat</span><i>— €</i></div><div class="ligne"><span>Votre plat</span><i>— €</i></div></div><div class="ardoise rv"><h3>Les desserts</h3><div class="ligne"><span>Votre plat</span><i>— €</i></div><div class="ligne"><span>Votre plat</span><i>— €</i></div><div class="ligne"><span>Votre plat</span><i>— €</i></div></div><div class="ardoise rv"><h3>Au bar</h3><div class="ligne"><span>Votre plat</span><i>— €</i></div><div class="ligne"><span>Votre plat</span><i>— €</i></div><div class="ligne"><span>Votre plat</span><i>— €</i></div></div></div>
-    <p class="note-demo rv" style="margin-top:16px">Carte de démonstration : aucun plat ni prix n'est inventé, tout est à remplir avec votre vraie carte.</p>
+
+<main>
+<section class="tete-page capitonne">
+  <div class="wrap jour-grille">
+    <div>
+      <p class="sur fade-in">Bar-brasserie · Outreau</p>
+      <h1 class="fade-in d2">La <em>carte</em></h1>
+      <p class="texte fade-in d3">Servie le midi du lundi au samedi, et le samedi soir. Le plat du jour change chaque matin : il est écrit ici, sur l'ardoise.</p>
+    </div>
+    <div class="cadre fade-in d3">
+      <div class="ardoise" id="planche" aria-label="Ardoise du jour : plat du jour à venir">
+        <p class="jour craie" id="jour">Aujourd'hui</p>
+        <h3 class="craie">Plat du jour</h3>
+        <svg class="trait craie" viewBox="0 0 300 18" preserveAspectRatio="none" aria-hidden="true"><path d="M4 11c40-6 90-8 140-5s100 5 152-3"/></svg>
+        <p class="ligne craie"><b>L'entrée</b><i></i><span>à venir</span></p>
+        <p class="ligne craie"><b>Le plat</b><i></i><span>à venir</span></p>
+        <p class="ligne craie"><b>Le dessert</b><i></i><span>à venir</span></p>
+      </div>
+    </div>
   </div>
 </section>
-<section class="bande">
+
+<section class="menu">
   <div class="wrap">
-    <div class="kick rv">Une table ce midi ?</div>
-    <h2 class="rv d1">Une table, <em>un appel</em></h2>
-    <a class="tel-geant rv d2" href="tel:+33321313526">03 21 31 35 26</a>
-    <div class="btns rv d3"><a class="btn p" href="index.html">Retour à l'accueil</a></div>
+    <div class="feuille rv">
+      <div class="titre">
+        <small>La Chope · Outreau</small>
+        <h2>À la carte</h2>
+        <p>Les plats et les prix de La Chope s'afficheront ici.</p>
+      </div>
+      <div class="rubriques">
+        <div class="rubrique">
+          <h3>Entrées</h3>
+          <p class="plat"><span>à venir</span><i></i><b>— €</b></p>
+          <p class="plat"><span>à venir</span><i></i><b>— €</b></p>
+          <p class="plat"><span>à venir</span><i></i><b>— €</b></p>
+        </div>
+        <div class="rubrique">
+          <h3>Plats</h3>
+          <p class="plat"><span>à venir</span><i></i><b>— €</b></p>
+          <p class="plat"><span>à venir</span><i></i><b>— €</b></p>
+          <p class="plat"><span>à venir</span><i></i><b>— €</b></p>
+        </div>
+        <div class="rubrique">
+          <h3>Desserts</h3>
+          <p class="plat"><span>à venir</span><i></i><b>— €</b></p>
+          <p class="plat"><span>à venir</span><i></i><b>— €</b></p>
+        </div>
+        <div class="rubrique">
+          <h3>Au bar</h3>
+          <p class="plat"><span>à venir</span><i></i><b>— €</b></p>
+          <p class="plat"><span>à venir</span><i></i><b>— €</b></p>
+        </div>
+      </div>
+      <p class="note-demo">Maquette : aucun plat ni prix n'est inventé, la carte se remplit avec celle de La Chope.</p>
+    </div>
   </div>
 </section>
+
+<section class="final capitonne" aria-labelledby="t-final">
+  <div class="wrap">
+    <h2 id="t-final" class="rv">Une table <em>ce midi ?</em></h2>
+    <a class="tel-geant rv d1" href="tel:+33321313526">03 21 31 35 26</a>
+    <p class="rv d2">Un appel suffit pour réserver.</p>
+  </div>
+</section>
+</main>
+
 <footer class="pied">
   <div class="wrap">
-    <a class="marque" href="index.html"><span class="m">LC</span><span class="n">La Chope<small>Bar-brasserie · Outreau</small></span></a>
+    <a class="marque" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M7 11h14v14a3 3 0 0 1-3 3h-8a3 3 0 0 1-3-3z"/><path d="M21 14h2.5a3 3 0 0 1 3 3v3a3 3 0 0 1-3 3H21"/><path d="M6.5 11c-.6-2.6 1.6-4.4 3.8-3.6.8-2 3.3-2.6 4.8-1.3 1.4-1.6 4.2-1.2 5 .9 1.8.1 2.4 2 1.4 4"/><path d="M11 15v9M15 15v9"/></svg><b>La Chope</b></a>
     <p>SAS Vents du Nord (La Chope) · Centre commercial Leclerc, boulevard Industriel de la Liane, 62230 Outreau · SIREN 522 791 524</p>
-    <p class="credits">Photos d'illustration : « La brasserie La Cigale (Nantes) », Jean-Pierre Dalbéra (CC BY 2.0) ; « Moules-frites bière », Olga Rithme (CC BY-SA 4.0), Wikimedia Commons.</p>
     <p>Site réalisé par <a href="https://www.tempoagency.fr" target="_blank" rel="noopener">TEMPO</a></p>
   </div>
 </footer>
 <div class="tempo"><span>Maquette proposée par TEMPO</span><a href="https://www.tempoagency.fr/demo" target="_blank" rel="noopener">Ce site vous plaît ? Parlons-en</a></div>
 <script>
-(function(){var els=document.querySelectorAll('.rv');
-if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}
-var io=new IntersectionObserver(function(en){en.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.12,rootMargin:'0px 0px -5% 0px'});
-els.forEach(function(e){io.observe(e)});
-setTimeout(function(){els.forEach(function(e){if(e.getBoundingClientRect().top<innerHeight)e.classList.add('in')})},900);})();
+(function(){
+  var j=document.getElementById('jour');
+  if(j){try{var t=new Date().toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long'});j.textContent='Aujourd’hui, '+t;}catch(e){}}
+  var pl=document.getElementById('planche'); setTimeout(function(){pl&&pl.classList.add('ecrit')},500);
+  var els=document.querySelectorAll('.rv');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}
+  var io=new IntersectionObserver(function(en){en.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+  els.forEach(function(e){io.observe(e)});
+})();
 </script>
 <script src="../assets/suivi.js" defer></script>
 </body>

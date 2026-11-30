@@ -4,81 +4,165 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<title>AC Auto · Garage à Saint-Martin-Boulogne</title>
-<meta name="description" content="Garage AC Auto à Saint-Martin-Boulogne : entretien, réparation, pneus, véhicules d'occasion. 06 68 49 98 06.">
+<title>AC Auto · Garage à Saint-Martin-Boulogne : entretien, réparation, pneus, occasions</title>
+<meta name="description" content="Garage AC Auto, 1 rue Charles-Gide à Saint-Martin-Boulogne : entretien, réparation, pneus, achat et revente de véhicules d'occasion. 06 68 49 98 06.">
+<meta name="theme-color" content="#0D1013">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<!-- Photos d'illustration (aucune ne montre le garage AC Auto) :
+     hero.jpg / hero-m.jpg : « Mechanic works on car engine performing routine maintenance and inspections on vehicle parts », Shixart1985 (Nenad Stojković), CC BY 2.0, Wikimedia Commons (désaturée)
+     roue.jpg : « Car without a wheel in a workshop. Portable light on the ground », Shixart1985, CC BY 2.0, Wikimedia Commons (désaturée) -->
 </head>
-<body class="ac-auto">
-<header class="top">
+<body>
+<header class="nav" id="nav">
   <div class="wrap">
-    <a class="marque" href="index.html" aria-label="AC Auto, accueil"><span class="m">AC</span><span class="n">AC Auto<small>Garage · Saint-Martin-Boulogne</small></span></a>
-    <nav aria-label="Menu principal"><a href="index.html" aria-current="page">Accueil</a><a href="services.html">Services &amp; rendez-vous</a></nav>
-    <a class="appel" href="tel:+33668499806"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>06 68 49 98 06</a>
+    <a class="marque" href="index.html" aria-label="AC Auto, accueil"><span class="badge">AC</span><span><b>AC Auto</b><small>Garage · Saint-Martin-Boulogne</small></span></a>
+    <nav class="liens" aria-label="Menu principal"><a href="index.html" aria-current="page">Accueil</a><a href="services.html">Services<span class="long"> &amp; rendez-vous</span></a></nav>
+    <a class="appel" href="tel:+33668499806" aria-label="Appeler AC Auto au 06 68 49 98 06"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span class="num">06 68 49 98 06</span></a>
   </div>
-  <div class="sous-menu"><a href="index.html" aria-current="page">Accueil</a><a href="services.html">Services &amp; rendez-vous</a></div>
 </header>
+
+<main>
 <section class="hero">
-  <div class="photo"><img src="img/atelier.jpg" alt="Mécaniciens au travail sous un véhicule levé" width="1600" height="1064" fetchpriority="high"></div>
+  <picture>
+    <source media="(max-width:700px)" srcset="img/hero-m.jpg">
+    <img src="img/hero.jpg" alt="Un mécanicien penché sur le moteur d'une voiture, capot ouvert" width="1920" height="1282" fetchpriority="high">
+  </picture>
   <span class="illu">Photo d'illustration</span>
   <div class="wrap">
-    <div class="sur rv">Garage · Saint-Martin-Boulogne</div>
-    <h1 class="rv d1">AC <em>Auto</em></h1>
-    <p class="lead rv d2">Entretien, réparation, pneus et véhicules d'occasion, au 1 rue Charles-Gide à Saint-Martin-Boulogne.</p>
-    <div class="btns rv d3"><a class="btn p" href="tel:+33668499806"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>06 68 49 98 06</a><a class="btn g" href="services.html">Prendre rendez-vous</a></div>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="kick rv">Nos services</div>
-    <h2 class="rv d1">Tout pour <em>votre voiture</em></h2>
-    <div class="grille" style="--cols:4"><div class="carte rv d1"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3s6 7 6 11a6 6 0 0 1-12 0c0-4 6-11 6-11z"/></svg></div><h3>Entretien</h3><p>Vidange, révision, filtres.</p></div><div class="carte rv d2"><div class="ic"><svg viewBox="0 0 24 24"><path d="M15 7a4 4 0 1 1-3 6l-6 6-2-2 6-6a4 4 0 0 1 5-4zM16 8h.01"/></svg></div><h3>Réparation</h3><p>Diagnostic et réparation.</p></div><div class="carte rv d3"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 3v5M12 16v5M3 12h5M16 12h5"/></svg></div><h3>Pneus</h3><p>Montage et changement.</p></div><div class="carte rv d1"><div class="ic"><svg viewBox="0 0 24 24"><path d="M5 16l1-5 2-4h8l2 4 1 5M3 16h18v3H3zM7 19v2M17 19v2M7 13h10"/></svg></div><h3>Occasion</h3><p>Achat et revente de véhicules.</p></div></div>
-  </div>
-</section>
-<section style="padding-top:0">
-  <div class="wrap duo">
     <div>
-      <div class="kick rv">Le garage</div>
-      <h2 class="rv d1">Un garage <em>de quartier</em></h2>
-      <p class="intro rv d2">Ouvert en 2025 : quand une voiture tombe en panne, on cherche « garage » près de chez soi. AC Auto doit sortir en premier.</p>
+      <p class="reperes mono fade-in"><span>Garage</span><span>Saint-Martin-Boulogne</span><span>Depuis 2025</span></p>
+      <h1 class="x"><span class="l"><span>AC</span></span><span class="l"><span>Auto</span></span></h1>
+      <p class="lede fade-in d2">Entretien, réparation, pneus. Et des véhicules d'occasion à vendre, au 1 rue Charles-Gide.</p>
     </div>
-    <div class="fiche rv d1"><div><small>Gérant</small><b>Antoine Couvois</b></div><div><small>Depuis</small><b>2025</b></div><div><small>Adresse</small><b>1 rue Charles Gide, Saint-Martin-Boulogne</b></div><div><small>Téléphone</small><b><a href="tel:+33668499806" style="text-decoration:none">06 68 49 98 06</a></b></div></div>
+    <form class="rdv fade-in d3" id="rdv" onsubmit="return false" aria-labelledby="t-rdv">
+      <div class="rdv-tete mono"><span>Demande de rendez-vous</span><span><i></i>Par SMS</span></div>
+      <h2 id="t-rdv">Indiquez votre plaque et ce qu'il faut faire.</h2>
+      <label class="mono" for="immat">Immatriculation</label>
+      <div class="plaque">
+        <span class="eu" aria-hidden="true"><svg viewBox="0 0 24 24"><g fill="#FFD320"><circle cx="12" cy="4" r="1.3"/><circle cx="16" cy="5.07" r="1.3"/><circle cx="18.93" cy="8" r="1.3"/><circle cx="20" cy="12" r="1.3"/><circle cx="18.93" cy="16" r="1.3"/><circle cx="16" cy="18.93" r="1.3"/><circle cx="12" cy="20" r="1.3"/><circle cx="8" cy="18.93" r="1.3"/><circle cx="5.07" cy="16" r="1.3"/><circle cx="4" cy="12" r="1.3"/><circle cx="5.07" cy="8" r="1.3"/><circle cx="8" cy="5.07" r="1.3"/></g></svg>F</span>
+        <input id="immat" name="immat" placeholder="AB-123-CD" maxlength="9" autocomplete="off" autocapitalize="characters" spellcheck="false">
+        <span class="dep" aria-hidden="true">62</span>
+      </div>
+      <p class="mono" style="color:var(--acier);margin:18px 0 9px">Prestation</p>
+      <div class="choix" role="radiogroup" aria-label="Prestation">
+        <label><input type="radio" name="presta" value="un entretien" checked><span>Entretien</span></label>
+        <label><input type="radio" name="presta" value="une réparation"><span>Réparation</span></label>
+        <label><input type="radio" name="presta" value="des pneus"><span>Pneus</span></label>
+        <label><input type="radio" name="presta" value="un véhicule d'occasion"><span>Occasion</span></label>
+      </div>
+      <a class="btn bleu" id="envoi" href="sms:+33668499806"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H8l-4 4z"/></svg>Préparer le SMS</a>
+      <p class="ou">ou appelez le <a href="tel:+33668499806">06 68 49 98 06</a></p>
+    </form>
   </div>
 </section>
-<section style="padding-top:0">
+
+<section class="bloc alu" aria-labelledby="t-plan">
   <div class="wrap">
-    <div class="kick rv">Véhicules d'occasion</div>
-    <h2 class="rv d1">Vos voitures <em>à vendre</em></h2>
-    <p class="intro rv d2">Sur le vrai site, chaque véhicule a sa fiche : photos, kilométrage, prix. Vous ajoutez une voiture depuis votre téléphone.</p>
-    <div class="vo"><div class="vide rv d1"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="14" rx="2"/><circle cx="12" cy="13" r="3.5"/><path d="M8 6l1.5-2h5L16 6"/></svg>Votre véhicule d'occasion</div><div class="vide rv d2"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="14" rx="2"/><circle cx="12" cy="13" r="3.5"/><path d="M8 6l1.5-2h5L16 6"/></svg>Votre véhicule d'occasion</div><div class="vide rv d3"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="14" rx="2"/><circle cx="12" cy="13" r="3.5"/><path d="M8 6l1.5-2h5L16 6"/></svg>Votre véhicule d'occasion</div></div>
+    <div class="entete">
+      <div>
+        <span class="mono k rv">Ce que le garage prend en charge</span>
+        <h2 id="t-plan" class="titre x rv d1">Du capot <span class="creux">aux pneus.</span></h2>
+      </div>
+      <p class="texte rv d2">Entretien, réparation, pneus, achat et revente : tout se règle au même endroit, à Saint-Martin-Boulogne.</p>
+    </div>
+    <div class="plan rv" id="plan">
+      <span class="coin mono">Fiche atelier · AC Auto</span><span class="coin2 mono">Vue de profil</span>
+      <svg viewBox="0 0 1000 372" role="img" aria-label="Tracé d'une voiture de profil avec quatre repères : entretien sur le moteur, réparation sous la caisse, pneus sur la roue arrière, occasion sur le toit">
+        <path class="d sol" pathLength="1" d="M20 331H980"/>
+        <path class="d" pathLength="1" d="M62 268L54 238C52 218 62 206 88 199L298 172C328 168 350 160 372 150L476 94C490 86 504 83 522 83L758 85C798 87 828 98 848 120L900 196C912 212 917 232 914 252L909 268H846A76 76 0 0 0 694 268H306A76 76 0 0 0 154 268Z"/>
+        <path class="d fin t2" pathLength="1" d="M396 158L480 104C490 98 500 95 514 95H628V158Z"/>
+        <path class="d fin t2" pathLength="1" d="M642 95H752C786 97 806 108 822 126L844 158H642Z"/>
+        <path class="d fin t2" pathLength="1" d="M300 188C500 179 700 177 896 191"/>
+        <path class="d fin t3" pathLength="1" d="M386 164L392 262M635 96V262M806 138L800 214"/>
+        <path class="d fin t3" pathLength="1" d="M552 200H582M742 200H772"/>
+        <path class="d fin t3" pathLength="1" d="M392 160L370 156L366 168L390 172"/>
+        <path class="d fin t3" pathLength="1" d="M68 214C82 204 110 198 140 195L136 208C112 212 90 216 72 222Z"/>
+        <path class="d fin t3" pathLength="1" d="M884 172L902 198L888 203L874 182Z"/>
+        <circle class="d" pathLength="1" cx="230" cy="268" r="60"/>
+        <circle class="d" pathLength="1" cx="770" cy="268" r="60"/>
+        <circle class="d fin t2" pathLength="1" cx="230" cy="268" r="40"/>
+        <circle class="d fin t2" pathLength="1" cx="770" cy="268" r="40"/>
+        <circle class="d fin t3" pathLength="1" cx="230" cy="268" r="9"/>
+        <circle class="d fin t3" pathLength="1" cx="770" cy="268" r="9"/>
+        <path class="d fin t3" pathLength="1" d="M230 256V230M241 264L266 256M237 278L252 299M223 278L208 299M219 264L194 256M770 256V230M781 264L806 256M777 278L792 299M763 278L748 299M759 264L734 256"/>
+        <g class="points">
+          <g class="point" data-k="e"><line x1="205" y1="186" x2="205" y2="104"/><circle class="halo" cx="205" cy="186" r="26"/><circle class="pastille" cx="205" cy="104" r="20"/><text x="205" y="105">E</text></g>
+          <g class="point" data-k="r"><line x1="520" y1="252" x2="520" y2="345"/><circle class="halo" cx="520" cy="252" r="26"/><circle class="pastille" cx="520" cy="345" r="20"/><text x="520" y="346">R</text></g>
+          <g class="point" data-k="p"><line x1="812" y1="306" x2="900" y2="346"/><circle class="halo" cx="812" cy="306" r="26"/><circle class="pastille" cx="900" cy="346" r="20"/><text x="900" y="347">P</text></g>
+          <g class="point" data-k="o"><line x1="640" y1="84" x2="640" y2="26"/><circle class="halo" cx="640" cy="84" r="26"/><circle class="pastille" cx="640" cy="26" r="20"/><text x="640" y="27">O</text></g>
+        </g>
+      </svg>
+    </div>
+    <div class="legende rv d1">
+      <a href="services.html#entretien" data-k="e"><span class="cle">E</span><b>Entretien</b><p>Vidange, filtres, révision.</p></a>
+      <a href="services.html#reparation" data-k="r"><span class="cle">R</span><b>Réparation</b><p>On cherche la panne, on répare.</p></a>
+      <a href="services.html#pneus" data-k="p"><span class="cle">P</span><b>Pneus</b><p>Changement et montage des pneus.</p></a>
+      <a href="services.html#occasion" data-k="o"><span class="cle">O</span><b>Occasion</b><p>Achat et revente de véhicules.</p></a>
+    </div>
   </div>
 </section>
-<section class="bande">
+
+<section class="bloc" aria-labelledby="t-garage">
+  <div class="wrap garage-grille">
+    <figure class="rv"><img src="img/roue.jpg" alt="Voiture sans roue dans un atelier, une baladeuse posée au sol" width="1100" height="1648" loading="lazy"><span class="illu">Photo d'illustration</span></figure>
+    <div>
+      <span class="mono k rv">Le garage</span>
+      <h2 id="t-garage" class="titre x rv d1">Un garage <span class="creux">de proximité.</span></h2>
+      <p class="texte rv d2">Quand une voiture tombe en panne, on cherche un garage près de chez soi et on appelle le premier qui répond. Chez AC Auto, le numéro est toujours à portée de main.</p>
+      <dl class="specs rv d3">
+        <div><dt class="mono">Gérant</dt><dd>Antoine Couvois</dd></div>
+        <div><dt class="mono">Ouvert depuis</dt><dd>2025</dd></div>
+        <div><dt class="mono">Adresse</dt><dd><a href="https://www.google.com/maps/search/?api=1&amp;query=1+rue+Charles+Gide+62280+Saint-Martin-Boulogne" target="_blank" rel="noopener">1 rue Charles-Gide, 62280 Saint-Martin-Boulogne</a></dd></div>
+        <div><dt class="mono">Téléphone</dt><dd><a href="tel:+33668499806">06 68 49 98 06</a></dd></div>
+        <div><dt class="mono">Rendez-vous</dt><dd>Par téléphone ou par SMS</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="bloc alu" aria-labelledby="t-vo">
   <div class="wrap">
-    <div class="kick rv">Votre voiture fait un bruit ?</div>
-    <h2 class="rv d1">Un rendez-vous, <em>un appel</em></h2>
-    <a class="tel-geant rv d2" href="tel:+33668499806">06 68 49 98 06</a>
-    <div class="btns rv d3"><a class="btn p" href="services.html">Services &amp; rendez-vous</a></div>
+    <div class="entete">
+      <div>
+        <span class="mono k rv">Véhicules d'occasion</span>
+        <h2 id="t-vo" class="titre x rv d1">Le parking <span class="creux">des occasions.</span></h2>
+      </div>
+      <p class="texte rv d2">Les voitures à vendre arrivent ici, avec leurs photos, leur kilométrage, leur année et leur prix. Le garage les ajoute depuis son téléphone.</p>
+    </div>
+    <div class="parking rv">
+      <div class="place"><span class="mono">Place 1</span><svg class="silhouette" viewBox="0 0 120 220" aria-hidden="true"><path d="M30 14C30 7 40 3 60 3S90 7 90 14L94 62V190C94 207 84 216 60 216S26 207 26 190V62Z"/><path d="M35 72C47 64 73 64 85 72L81 100C69 96 51 96 39 100Z"/><path d="M38 170C50 174 70 174 82 170L84 188C70 194 50 194 36 188Z"/><path d="M26 74L16 78L18 84L26 82M94 74L104 78L102 84L94 82"/></svg><div><b>Arrivage à venir</b><p class="fiche mono"><span>— km</span><span>Année —</span><span>— €</span></p></div></div>
+      <div class="place"><span class="mono">Place 2</span><svg class="silhouette" viewBox="0 0 120 220" aria-hidden="true"><path d="M30 14C30 7 40 3 60 3S90 7 90 14L94 62V190C94 207 84 216 60 216S26 207 26 190V62Z"/><path d="M35 72C47 64 73 64 85 72L81 100C69 96 51 96 39 100Z"/><path d="M38 170C50 174 70 174 82 170L84 188C70 194 50 194 36 188Z"/><path d="M26 74L16 78L18 84L26 82M94 74L104 78L102 84L94 82"/></svg><div><b>Arrivage à venir</b><p class="fiche mono"><span>— km</span><span>Année —</span><span>— €</span></p></div></div>
+      <div class="place"><span class="mono">Place 3</span><svg class="silhouette" viewBox="0 0 120 220" aria-hidden="true"><path d="M30 14C30 7 40 3 60 3S90 7 90 14L94 62V190C94 207 84 216 60 216S26 207 26 190V62Z"/><path d="M35 72C47 64 73 64 85 72L81 100C69 96 51 96 39 100Z"/><path d="M38 170C50 174 70 174 82 170L84 188C70 194 50 194 36 188Z"/><path d="M26 74L16 78L18 84L26 82M94 74L104 78L102 84L94 82"/></svg><div><b>Arrivage à venir</b><p class="fiche mono"><span>— km</span><span>Année —</span><span>— €</span></p></div></div>
+    </div>
+    <p class="occasions-note rv">Maquette : aucun véhicule n'est inventé, les places se remplissent avec les vraies voitures du garage.</p>
   </div>
 </section>
+
+<section class="final" aria-labelledby="t-final">
+  <div class="wrap">
+    <h2 id="t-final" class="rv">Un voyant s'allume ? Un bruit inhabituel ?</h2>
+    <a class="tel-geant rv d1" href="tel:+33668499806">06 68 49 98 06</a>
+    <div class="btns rv d2">
+      <a class="btn bleu" href="tel:+33668499806"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Appeler le garage</a>
+      <a class="btn ligne" href="services.html#rdv"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H8l-4 4z"/></svg>Demander un rendez-vous</a>
+    </div>
+  </div>
+</section>
+</main>
+
 <footer class="pied">
   <div class="wrap">
-    <a class="marque" href="index.html"><span class="m">AC</span><span class="n">AC Auto<small>Garage · Saint-Martin-Boulogne</small></span></a>
+    <a class="marque" href="index.html"><span class="badge">AC</span><span><b>AC Auto</b><small>Garage · Saint-Martin-Boulogne</small></span></a>
     <p>Garage AC Auto · 1 rue Charles Gide, 62280 Saint-Martin-Boulogne · SIREN 941 536 419</p>
-    <p class="credits">Photos d'illustration : atelier, PattayaPatrol (CC BY-SA 4.0, Wikimedia Commons) ; moteur (CC0, rawpixel).</p>
+    <p class="credits">Photos d'illustration, ne montrant pas le garage : Shixart1985 (Nenad Stojković), CC BY 2.0, Wikimedia Commons.</p>
     <p>Site réalisé par <a href="https://www.tempoagency.fr" target="_blank" rel="noopener">TEMPO</a></p>
   </div>
 </footer>
 <div class="tempo"><span>Maquette proposée par TEMPO</span><a href="https://www.tempoagency.fr/demo" target="_blank" rel="noopener">Ce site vous plaît ? Parlons-en</a></div>
-<script>
-(function(){var els=document.querySelectorAll('.rv');
-if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}
-var io=new IntersectionObserver(function(en){en.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.12,rootMargin:'0px 0px -5% 0px'});
-els.forEach(function(e){io.observe(e)});
-setTimeout(function(){els.forEach(function(e){if(e.getBoundingClientRect().top<innerHeight)e.classList.add('in')})},900);})();
-</script>
+<script src="site.js"></script>
 <script src="../assets/suivi.js" defer></script>
 </body>
 </html>
