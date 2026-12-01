@@ -136,7 +136,7 @@ a{color:inherit}button{font:inherit;color:inherit;background:none;border:0;curso
  .hd nav a{font-weight:400;align-self:flex-start}.hd.ouv nav{transform:none;visibility:visible}
  .hd.ouv .lg{position:relative;z-index:3}
  .hero{height:calc(100svh - 43px);max-height:860px}
- .hero h1{font-size:14.3vw}
+ .hero h1{font-size:min(14.3vw,84px)}
  .hero h1 span{top:96px}.hero h1 .a{right:auto;left:20px}.hero h1 .z{left:auto;right:18px;top:calc(96px + .86em)}
  .hero h1 .z{color:var(--lie)}.hero h1 .a{z-index:2}
  .verre{height:min(56%,470px);top:56%}
