@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Mesurer une pièce, Déco des 7 Vallées</title>
+<meta name="description" content="Calculez la surface à peindre de votre pièce et préparez votre demande à Déco des 7 Vallées, Saint-Denœux.">
+<meta name="theme-color" content="#E0923C">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/unbounded-normal-200-900-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hd" id="hd">
+  <a class="lg" href="index.html">Déco des 7 Vallées</a>
+  <nav id="nav" aria-label="Menu principal"><a href="index.html">Accueil</a><a href="index.html#metiers">Métiers</a><a href="devis.html" aria-current="page">Mesurer une pièce</a></nav>
+  <a class="tel" href="tel:+33628922657">06 28 92 26 57</a>
+  <button class="mb" id="mb" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i></i></button>
+</header>
+<main>
+<section class="dv"><h1>Mesurez, on s'occupe du&nbsp;reste.</h1>
+  <form class="gz" id="gz">
+    <label class="c">Longueur <output id="ol">4,20 m</output><input type="range" id="l" min="1.5" max="9" step=".1" value="4.2"></label>
+    <label class="c">Largeur <output id="oa">3,40 m</output><input type="range" id="a" min="1.5" max="9" step=".1" value="3.4"></label>
+    <label class="c">Hauteur <output id="oh">2,50 m</output><input type="range" id="h" min="2" max="4" step=".05" value="2.5"></label>
+    <label class="c">Portes et fenêtres <output id="on">2</output><input type="range" id="n" min="0" max="8" step="1" value="2"></label>
+    <fieldset><legend>À prévoir</legend><div class="op"><label><input type="checkbox" name="o" value="murs" checked><span>Murs</span></label><label><input type="checkbox" name="o" value="plafond" checked><span>Plafond</span></label><label><input type="checkbox" name="o" value="sol"><span>Sol</span></label></div></fieldset>
+    <fieldset><legend>Teinte d'idée</legend><div class="op" id="ch"></div></fieldset>
+  </form>
+  <div class="piece"><svg id="pl" viewBox="0 0 800 380" role="img" aria-label="Plan de la pièce déplié : quatre murs et un plafond"></svg>
+    <div class="res"><p>Surface à traiter<b id="s">0 m²</b></p><p id="dt"></p></div>
+    <a class="bt" id="sm" href="sms:+33628922657">Préparer le SMS</a><p class="nt">Mesure indicative : 1,6 m² retirés par porte ou fenêtre. Maquette : rien n'est enregistré ni envoyé depuis cette page.</p></div>
+</section>
+</main>
+<footer class="pied">
+  <p>Maxime Maquinghen, Déco des 7 Vallées, 26 rue Principale, 62990 Saint-Denœux. SIREN 103 723 714. <a href="tel:+33628922657">06 28 92 26 57</a></p>
+  <p>Photos de combles : fiche Google de Déco des 7 Vallées. Mur de briques : dessin d'illustration. Site réalisé par <a href="https://www.tempoagency.fr" target="_blank" rel="noopener">TEMPO</a>.</p>
+</footer>
+<div class="tempo"><span>Maquette proposée par TEMPO</span><a href="https://www.tempoagency.fr/demo" target="_blank" rel="noopener">Ce site vous plaît ? Parlons-en</a></div>
+<script src="site.js"></script>
+<script src="../assets/suivi.js" defer></script>
+</body>
+</html>

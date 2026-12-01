@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Dessiner votre ouverture, AG Menuiserie</title>
+<meta name="description" content="Dessinez votre fenêtre, votre porte ou votre volet à l'échelle et préparez votre demande à AG Menuiserie, Saleux.">
+<meta name="theme-color" content="#E9EAEA">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/league-gothic-normal-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hd" id="hd">
+  <a class="lg" href="index.html" aria-label="AG Menuiserie, accueil"><svg viewBox="0 0 66 46" aria-hidden="true"><path d="M2 8l16-5v40L2 38z" fill="#8A9096"/><path d="M2 13l16-3.6M2 18l16-2.4M2 23.4h16M10 23.4V41M2 31l16 1.4" stroke="#E9EAEA" stroke-width="1.6"/><rect x="19" y="3" width="45" height="40" fill="#6B1B33"/><path d="M24 35L32.6 11 41 35M27 28h11" fill="none" stroke="#fff" stroke-width="2.4"/><path d="M59 15.5A9 12 0 1 0 59 31V24h-7" fill="none" stroke="#fff" stroke-width="2.4"/></svg><span><b>MENUISERIE</b><small>Saleux, près d'Amiens</small></span></a>
+  <nav id="nav" aria-label="Menu principal"><a href="index.html">Accueil</a><a href="index.html#ouvertures">Ouvertures</a><a href="dessiner.html" aria-current="page">Dessiner la vôtre</a></nav>
+  <a class="tel" href="tel:+33670709731">06 70 70 97 31</a>
+  <button class="mb" id="mb" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i></i></button>
+</header>
+<main>
+<section class="ds"><h1>Dessinez votre ouverture</h1>
+ <form id="fo">
+  <fieldset><legend>Type</legend><div class="op"><label><input type="radio" name="t" value="fenêtre" checked><span>Fenêtre</span></label><label><input type="radio" name="t" value="porte"><span>Porte</span></label><label><input type="radio" name="t" value="baie coulissante"><span>Baie coulissante</span></label></div></fieldset>
+  <label class="c">Largeur <output id="ol"></output><input type="range" id="l" min="40" max="400" step="5" value="120"></label>
+  <label class="c">Hauteur <output id="oh"></output><input type="range" id="h" min="40" max="280" step="5" value="125"></label>
+  <fieldset><legend>Volet roulant</legend><div class="op"><label><input type="radio" name="v" value="sans volet" checked><span>Sans</span></label><label><input type="radio" name="v" value="avec volet roulant"><span>Avec</span></label></div></fieldset>
+  <fieldset><legend>Teinte d'idée</legend><div class="op"><label><input type="radio" name="c" value="anthracite" checked><span>Anthracite</span></label><label><input type="radio" name="c" value="blanc"><span>Blanc</span></label><label><input type="radio" name="c" value="noir"><span>Noir</span></label><label><input type="radio" name="c" value="bordeaux"><span>Bordeaux</span></label></div></fieldset>
+ </form>
+ <div class="feuille"><svg id="dz" viewBox="0 0 800 520" role="img" aria-label="Votre ouverture dessinée à l'échelle, avec une silhouette d'1,75 m"></svg><div class="r"><p>Silhouette : 1,75 m. Teintes et formes données pour se comprendre.<br>Maquette : rien n'est enregistré ni envoyé depuis cette page.</p><a class="bt" id="sm" href="sms:+33670709731">Préparer le SMS</a></div></div>
+</section>
+</main>
+<footer class="pied">
+  <p>A.G. Menuiserie, SARL, 13 route de Conty, 80480 Saleux. SIREN 884 523 432. <a href="tel:+33670709731">06 70 70 97 31</a>, <a href="mailto:anthonygaillet@agmenuiserie.com">anthonygaillet@agmenuiserie.com</a></p>
+  <p>Photo de la baie : fiche Google d'AG Menuiserie. Fenêtre, porte et volet : illustrations (intérieurs Unsplash). Logo redessiné d'après la carte de visite. Site réalisé par <a href="https://www.tempoagency.fr" target="_blank" rel="noopener">TEMPO</a>.</p>
+</footer>
+<div class="tempo"><span>Maquette proposée par TEMPO</span><a href="https://www.tempoagency.fr/demo" target="_blank" rel="noopener">Ce site vous plaît ? Parlons-en</a></div>
+<script src="site.js"></script>
+<script src="../assets/suivi.js" defer></script>
+</body>
+</html>
