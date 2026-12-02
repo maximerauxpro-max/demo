@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Ma liste de devis, Fermeture Merlimontoise</title>
+<meta name="description" content="Préparez votre demande de devis : fenêtres, portes, volets, portails, stores… Fermeture Merlimontoise à Merlimont.">
+<meta name="theme-color" content="#E7F1F4">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/bricolage-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hd" id="hd">
+  <a class="lg" href="index.html" aria-label="Fermeture Merlimontoise, accueil"><b>Fermeture Merlimontoise</b><small>Jean-Luc Doualle · Merlimont</small></a>
+  <nav id="nav" aria-label="Menu principal"><a href="index.html">Accueil</a><a href="index.html#gamme">La gamme</a><a href="index.html#contact">Contact</a><a href="devis.html" aria-current="page">Ma liste de devis</a></nav>
+  <a class="tel" href="tel:+33321845560">03 21 84 55 60</a>
+  <button class="mb" id="mb" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i></i></button>
+</header>
+<main class="dv">
+  <div class="dvh"><p class="hand">votre liste</p><h1>Cochez, comptez, <span>envoyez</span>.</h1><p>Indiquez combien il vous en faut. La liste part par SMS ou par e-mail, et Jean-Luc vous rappelle pour passer prendre les mesures.</p></div>
+  <form id="f" class="dvf">
+    <div class="it" data-n="fenêtre|fenêtres"><span>Fenêtres</span><div class="st"><button type="button" data-d="-1" aria-label="Moins">−</button><output>0</output><button type="button" data-d="1" aria-label="Plus">+</button></div></div>
+    <div class="it" data-n="porte|portes"><span>Portes</span><div class="st"><button type="button" data-d="-1" aria-label="Moins">−</button><output>0</output><button type="button" data-d="1" aria-label="Plus">+</button></div></div>
+    <div class="it" data-n="volet|volets"><span>Volets</span><div class="st"><button type="button" data-d="-1" aria-label="Moins">−</button><output>0</output><button type="button" data-d="1" aria-label="Plus">+</button></div></div>
+    <div class="it" data-n="portail|portails"><span>Portails</span><div class="st"><button type="button" data-d="-1" aria-label="Moins">−</button><output>0</output><button type="button" data-d="1" aria-label="Plus">+</button></div></div>
+    <div class="it" data-n="clôture|clôtures"><span>Clôtures</span><div class="st"><button type="button" data-d="-1" aria-label="Moins">−</button><output>0</output><button type="button" data-d="1" aria-label="Plus">+</button></div></div>
+    <div class="it" data-n="porte de garage|portes de garage"><span>Portes de garage</span><div class="st"><button type="button" data-d="-1" aria-label="Moins">−</button><output>0</output><button type="button" data-d="1" aria-label="Plus">+</button></div></div>
+    <div class="it" data-n="véranda|vérandas"><span>Vérandas</span><div class="st"><button type="button" data-d="-1" aria-label="Moins">−</button><output>0</output><button type="button" data-d="1" aria-label="Plus">+</button></div></div>
+    <div class="it" data-n="store|stores"><span>Stores</span><div class="st"><button type="button" data-d="-1" aria-label="Moins">−</button><output>0</output><button type="button" data-d="1" aria-label="Plus">+</button></div></div>
+    <fieldset><legend>Matière souhaitée</legend><div class="op">
+      <label><input type="radio" name="m" value="PVC" checked><span>PVC</span></label><label><input type="radio" name="m" value="aluminium"><span>Aluminium</span></label><label><input type="radio" name="m" value="bois"><span>Bois</span></label><label><input type="radio" name="m" value="à conseiller"><span>Je ne sais pas</span></label></div></fieldset>
+    <label class="tx">Commune<input name="v" placeholder="Merlimont, Berck, Le Touquet…" autocomplete="address-level2"></label>
+  </form>
+  <aside class="tick">
+    <p class="hand">votre demande</p>
+    <p id="txt" class="tt"></p>
+    <a id="sms" class="b1" href="#">Envoyer par SMS</a>
+    <a id="mail" class="b2" href="#">Envoyer par e-mail</a>
+  </aside>
+</main>
+<footer class="pied">
+  <p><b>Fermeture Merlimontoise</b>, 68 rue des Prés Morus, 62155 Merlimont · <a href="tel:+33321845560">03 21 84 55 60</a></p>
+  <p>Maquette : rien n'est envoyé depuis cette page, le message part de votre téléphone ou de votre messagerie. Site réalisé par <a href="https://www.tempoagency.fr" target="_blank" rel="noopener">TEMPO</a>.</p>
+</footer>
+<div class="tempo"><span>Maquette proposée par TEMPO</span><a href="https://www.tempoagency.fr/demo" target="_blank" rel="noopener">Ce site vous plaît ? Parlons-en</a></div>
+<script src="site.js" defer></script>
+<script src="../assets/suivi.js" defer></script>
+</body>
+</html>

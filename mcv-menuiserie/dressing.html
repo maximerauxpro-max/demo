@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Dessinez votre dressing, MCV Menuiserie Cyril Villeneuve à Étaples</title>
+<meta name="description" content="Tracez le plan de votre dressing sur mesure et envoyez-le à MCV, menuiserie à Étaples.">
+<meta name="theme-color" content="#F6F1E9">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/fraunces-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hd" id="hd">
+  <a class="lg" href="index.html" aria-label="MCV, accueil"><b>MCV</b><span>Menuiserie Cyril Villeneuve</span></a>
+  <nav id="nav" aria-label="Menu principal"><a href="index.html">Accueil</a><a href="index.html#atelier">L'atelier</a><a href="index.html#debit">Ce qu'on fabrique</a><a href="dressing.html" aria-current="page">Dessiner un dressing</a></nav>
+  <a class="tel" href="tel:+33620409419">06 20 40 94 19</a>
+  <button class="mb" id="mb" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i></i></button>
+</header>
+<main class="dr">
+  <div class="drh"><p class="kick">Plan de principe</p><h1>Dessinez <em>votre dressing</em>.</h1><p>Le plan se trace pendant que vous réglez. Cyril le reçoit par SMS et vous rappelle pour la prise de cotes.</p></div>
+  <form id="f" class="drf">
+    <label class="rg">Largeur du mur <output id="ol">240 cm</output><input type="range" name="l" min="100" max="400" step="10" value="240"></label>
+    <label class="rg">Hauteur sous plafond <output id="oh">250 cm</output><input type="range" name="h" min="200" max="280" step="5" value="250"></label>
+    <fieldset><legend>Portes</legend><div class="op">
+      <label><input type="radio" name="p" value="battantes" checked><span>Battantes</span></label>
+      <label><input type="radio" name="p" value="coulissantes"><span>Coulissantes</span></label>
+      <label><input type="radio" name="p" value="ouvert"><span>Sans portes</span></label></div></fieldset>
+    <fieldset><legend>Finition</legend><div class="op">
+      <label><input type="radio" name="fi" value="chêne" checked><span>Chêne</span></label>
+      <label><input type="radio" name="fi" value="blanc"><span>Blanc</span></label>
+      <label><input type="radio" name="fi" value="blanc et chêne"><span>Blanc et chêne</span></label></div></fieldset>
+    <label class="tx">Commune<input name="v" placeholder="Étaples, Le Touquet…" autocomplete="address-level2"></label>
+  </form>
+  <div class="plan">
+    <svg id="sv" viewBox="0 0 520 420" role="img" aria-label="Plan du dressing"></svg>
+    <p class="leg2" id="leg2"></p>
+    <a id="sms" class="b1" href="#">Envoyer le plan à l'atelier</a>
+    <p class="note">Plan de principe, sans engagement : les cotes exactes se prennent chez vous.</p>
+  </div>
+</main>
+<footer class="pied">
+  <p><b>MCV, Menuiserie Cyril Villeneuve</b>, 229 rue Verte, 62630 Étaples · <a href="tel:+33620409419">06 20 40 94 19</a></p>
+  <p>Maquette : rien n'est envoyé depuis cette page, le SMS part de votre téléphone. Site réalisé par <a href="https://www.tempoagency.fr" target="_blank" rel="noopener">TEMPO</a>.</p>
+</footer>
+<div class="tempo"><span>Maquette proposée par TEMPO</span><a href="https://www.tempoagency.fr/demo" target="_blank" rel="noopener">Ce site vous plaît ? Parlons-en</a></div>
+<script src="site.js" defer></script>
+<script src="../assets/suivi.js" defer></script>
+</body>
+</html>
