@@ -1,16 +1,21 @@
 <!doctype html>
-<html lang="fr">
+<html lang="fr" class="no-js">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow">
 <title>Trouver mon feu, Les Cheminées d'Opale à Attin</title>
 <meta name="description" content="Quatre questions pour savoir quel feu vous irait : poêle, insert ou cheminée, au bois ou aux granulés. Les Cheminées d'Opale, Attin.">
-<meta name="theme-color" content="#14100d">
-<link rel="preload" href="fonts/cormorant-normal-400-700.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="theme-color" content="#0e0a08">
+<link rel="preload" href="fonts/imbue-variable-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%277%27 fill=%27%230e0a08%27/%3E%3Cpath d=%27M16 5c1 5 7 8 7 14a7 7 0 0 1-14 0c0-4 3-6 4-9 1 2 2 3 3 3-1-3-1-6 0-8z%27 fill=%27%23ff6a2b%27/%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css">
+<script>document.documentElement.className="js"</script>
 </head>
-<body>
+<body class="p-choisir">
+<div class="grain" aria-hidden="true"></div>
+<div class="lueur" id="lueur" aria-hidden="true"></div>
+<canvas id="braises" aria-hidden="true"></canvas>
 <header class="hd sc" id="hd">
   <a class="lg" href="index.html" aria-label="Les Cheminées d'Opale, accueil"><b>Les Cheminées d'Opale</b><small>Attin · depuis 2006</small></a>
   <nav id="nav" aria-label="Menu principal"><a href="index.html">Accueil</a><a href="index.html#feux">Nos feux</a><a href="index.html#realisations">Réalisations</a><a href="choisir.html" aria-current="page">Trouver mon feu</a><a href="index.html#showroom">Le showroom</a></nav>
@@ -20,46 +25,51 @@
 
 <main>
 <section class="qz">
-  <p class="kick rv">Quatre questions, une piste</p>
-  <h1 class="rv">Quel feu <em>pour chez vous ?</em></h1>
+  <p class="k rv">Quatre questions, une piste</p>
+  <h1 class="rv">Quel feu <em>pour chez vous&nbsp;?</em></h1>
   <p class="lead rv">Répondez en quatre touches : la page vous propose une famille d'appareils à venir voir au showroom, et prépare le message pour prendre rendez-vous.</p>
 
-  <form id="f" onsubmit="return false">
-    <div class="q rv"><h2><span>01</span>La pièce à chauffer</h2><div class="ops">
+  <div class="prog rv" aria-hidden="true"><i id="progI"></i></div>
+  <p class="etape"><span id="etapeN" aria-live="polite">Question 1 sur 4</span><span>Les Cheminées d'Opale</span></p>
+
+  <form id="f" class="pas" onsubmit="return false">
+    <fieldset class="q on"><legend>La pièce à chauffer</legend><div class="ops">
       <label><input type="radio" name="surface" value="moins de 40 m²"><span>Moins de 40 m²</span></label>
-      <label><input type="radio" name="surface" value="40 à 80 m²" checked><span>40 à 80 m²</span></label>
+      <label><input type="radio" name="surface" value="40 à 80 m²"><span>40 à 80 m²</span></label>
       <label><input type="radio" name="surface" value="80 à 120 m²"><span>80 à 120 m²</span></label>
-      <label><input type="radio" name="surface" value="plus de 120 m²"><span>Plus de 120 m²</span></label></div></div>
-    <div class="q rv"><h2><span>02</span>Ce qui existe déjà</h2><div class="ops">
+      <label><input type="radio" name="surface" value="plus de 120 m²"><span>Plus de 120 m²</span></label></div></fieldset>
+    <fieldset class="q"><legend>Ce qui existe déjà</legend><div class="ops">
       <label><input type="radio" name="existant" value="une cheminée ouverte"><span>Une cheminée ouverte</span></label>
       <label><input type="radio" name="existant" value="un conduit sans cheminée"><span>Un conduit, pas de cheminée</span></label>
-      <label><input type="radio" name="existant" value="rien, tout est à faire" checked><span>Rien, tout est à faire</span></label></div></div>
-    <div class="q rv"><h2><span>03</span>Ce que vous voulez surtout</h2><div class="ops">
-      <label><input type="radio" name="envie" value="voir de grandes flammes" checked><span>Voir de grandes flammes</span></label>
+      <label><input type="radio" name="existant" value="rien, tout est à faire"><span>Rien, tout est à faire</span></label></div></fieldset>
+    <fieldset class="q"><legend>Ce que vous voulez surtout</legend><div class="ops">
+      <label><input type="radio" name="envie" value="voir de grandes flammes"><span>Voir de grandes flammes</span></label>
       <label><input type="radio" name="envie" value="programmer et oublier"><span>Programmer et ne plus y penser</span></label>
-      <label><input type="radio" name="envie" value="un objet design"><span>Un objet design</span></label></div></div>
-    <div class="q rv"><h2><span>04</span>Le combustible</h2><div class="ops">
-      <label><input type="radio" name="comb" value="bois" checked><span>Bois</span></label>
+      <label><input type="radio" name="envie" value="un objet design"><span>Un objet design</span></label></div></fieldset>
+    <fieldset class="q"><legend>Le combustible</legend><div class="ops">
+      <label><input type="radio" name="comb" value="bois"><span>Bois</span></label>
       <label><input type="radio" name="comb" value="granulés"><span>Granulés</span></label>
-      <label><input type="radio" name="comb" value="je ne sais pas encore"><span>Je ne sais pas encore</span></label></div></div>
+      <label><input type="radio" name="comb" value="je ne sais pas encore"><span>Je ne sais pas encore</span></label></div></fieldset>
   </form>
+  <div class="qnav"><button type="button" id="prec">← Question précédente</button><button type="button" id="suiv">Question suivante →</button></div>
 
-  <div class="res rv" aria-live="polite">
-    <img id="rImg" src="img/salle-mer.jpg" alt="" width="1600" height="1200">
+  <div class="res" id="res" aria-live="polite">
+    <div class="arche"><img id="rImg" src="img/salon.jpg" alt="" width="1334" height="900"></div>
     <div>
       <p class="k">Notre piste pour vous</p>
       <h3 id="rT">Le poêle à bois</h3>
-      <p id="rP">Posé ou suspendu, il chauffe la pièce de vie avec de belles flammes.</p>
+      <p id="rP">Une grande vitre, de belles flammes et la chaleur douce du bois.</p>
       <div class="cta"><a class="b1" id="rMail" href="mailto:chemopa@orange.fr">Demander un rendez-vous</a><a class="b2" href="tel:+33361492200">03 61 49 22 00</a></div>
+      <button type="button" class="refaire" id="refaire">Recommencer</button>
     </div>
   </div>
-  <p class="note">Une piste pour préparer la visite, pas un devis : l'équipe vérifie toujours le conduit et la maison avant de conseiller un appareil.</p>
+  <p class="note">Une piste pour préparer la visite, pas un devis : l'équipe vérifie toujours le conduit et la maison avant de conseiller un appareil. Photos et visuels : fiche Google des Cheminées d'Opale.</p>
 </section>
 </main>
 
 <footer>
   <p>Les Cheminées d'Opale, SARL, 10 route d'Étaples, 62170 Attin.</p>
-  <p>Photos et visuels : fiche Google des Cheminées d'Opale. Site réalisé par <a href="https://www.tempoagency.fr" target="_blank" rel="noopener">TEMPO</a>.</p>
+  <p>Site réalisé par <a href="https://www.tempoagency.fr" target="_blank" rel="noopener">TEMPO</a>.</p>
 </footer>
 <div class="tempo"><span>Maquette proposée par TEMPO</span><a href="https://www.tempoagency.fr/demo" target="_blank" rel="noopener">Ce site vous plaît ? Parlons-en</a></div>
 <script src="site.js" defer></script>
