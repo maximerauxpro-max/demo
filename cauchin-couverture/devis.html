@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Demande de devis, Cauchin Couverture à Groffliers</title>
+<meta name="description" content="Décrivez votre toiture en une minute : Cauchin Couverture vous rappelle pour un devis gratuit.">
+<meta name="theme-color" content="#26282b">
+<link rel="preload" href="fonts/barlowc-normal-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hd">
+  <a class="lg" href="index.html" aria-label="Cauchin Couverture, accueil"><img src="img/logo.jpg" alt="" width="44" height="44"><span><b>Cauchin Couverture</b><small>Groffliers · Berck</small></span></a>
+  <nav id="nav" aria-label="Menu principal"><a href="index.html">Accueil</a><a href="index.html#metiers">Métiers</a><a href="index.html#chantiers">Chantiers</a><a href="devis.html" aria-current="page">Devis</a></nav>
+  <a class="tel" href="tel:+33687845539">06 87 84 55 39</a>
+  <button class="mb" id="mb" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i></i></button>
+</header>
+<main>
+<section>
+  <div class="sh rv"><p class="kick">Devis gratuit</p><h2>Votre toit <em>en une minute.</em></h2><p>Cochez ce qui correspond : la demande se rédige toute seule, vous l'envoyez par e-mail ou par SMS.</p></div>
+  <div class="dv">
+    <form id="f" onsubmit="return false">
+      <div class="bloc rv"><h2>Les travaux</h2><div class="chips">
+        <label><input type="checkbox" name="trav" value="réparation d'une fuite" checked><span>Fuite à réparer</span></label>
+        <label><input type="checkbox" name="trav" value="rénovation de couverture"><span>Rénovation de couverture</span></label>
+        <label><input type="checkbox" name="trav" value="zinguerie (gouttières, descentes)"><span>Zinguerie</span></label>
+        <label><input type="checkbox" name="trav" value="fenêtre de toit"><span>Fenêtre de toit</span></label>
+        <label><input type="checkbox" name="trav" value="isolation extérieure"><span>Isolation extérieure</span></label>
+        <label><input type="checkbox" name="trav" value="bardage"><span>Bardage</span></label>
+        <label><input type="checkbox" name="trav" value="nettoyage de toiture"><span>Nettoyage de toiture</span></label></div></div>
+      <div class="bloc rv"><h2>La couverture actuelle</h2><div class="chips">
+        <label><input type="radio" name="mat" value="tuile" checked><span>Tuile</span></label>
+        <label><input type="radio" name="mat" value="ardoise"><span>Ardoise</span></label>
+        <label><input type="radio" name="mat" value="zinc"><span>Zinc</span></label>
+        <label><input type="radio" name="mat" value="je ne sais pas"><span>Je ne sais pas</span></label></div></div>
+      <div class="bloc rv"><h2>Surface au sol de la maison</h2><div class="rg"><input type="range" name="surf" id="surf" min="30" max="250" step="10" value="90" aria-label="Surface au sol en mètres carrés"><output id="surfO">90 m²</output></div></div>
+      <div class="bloc rv"><h2>Vous</h2>
+        <label class="champ"><span>Nom</span><input name="nom" autocomplete="name"></label>
+        <label class="champ"><span>Commune</span><input name="ville" placeholder="Berck, Groffliers, Fort-Mahon…"></label></div>
+    </form>
+    <aside class="recap rv" aria-live="polite"><h2>Votre demande</h2><p id="txt"></p>
+      <div class="cta"><a class="b1" id="mail" href="mailto:antoinecauchin@orange.fr">Envoyer par e-mail</a><a class="b2" id="sms" href="sms:+33687845539">Par SMS</a></div></aside>
+  </div>
+</section>
+</main>
+<footer>
+  <p>Cauchin Couverture, SAS, 154 route de Berck, 62600 Groffliers. Du lundi au vendredi, 9 h – 17 h.</p>
+  <p>Site réalisé par <a href="https://www.tempoagency.fr" target="_blank" rel="noopener">TEMPO</a>.</p>
+</footer>
+<div class="tempo"><span>Maquette proposée par TEMPO</span><a href="https://www.tempoagency.fr/demo" target="_blank" rel="noopener">Ce site vous plaît ? Parlons-en</a></div>
+<script src="site.js" defer></script>
+<script src="../assets/suivi.js" defer></script>
+</body>
+</html>
