@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="fr" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Mon projet, Roger K menuiserie à Conchil-le-Temple</title>
+<meta name="description" content="Dessinez votre projet de menuiserie bois ou PVC et envoyez-le à Roger K, à Conchil-le-Temple. 06 14 29 18 81.">
+<meta name="theme-color" content="#f1ece1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231c2230'/%3E%3Cpath d='M8 6h16v20H8zM16 6v20M8 16h16' fill='none' stroke='%23f1ece1' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.className="js"</script>
+</head>
+<body class="p-projet">
+<header class="hd" id="hd">
+  <a class="lg" href="index.html" aria-label="Roger K, accueil"><b>Roger&nbsp;K</b><small>Menuiserie · Conchil-le-Temple</small></a>
+  <nav id="nav" aria-label="Menu principal"><a href="index.html">Accueil</a><a href="index.html#matiere">Bois ou PVC</a><a href="index.html#infos">Infos</a><a href="projet.html" aria-current="page">Mon projet</a></nav>
+  <a class="tel" href="tel:+33614291881">06 14 29 18 81</a>
+  <button class="mb" id="mb" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i></i></button>
+</header>
+
+<main>
+<section class="ph">
+  <div class="wrap">
+    <p class="kick">Mon projet</p>
+    <h1>Dessinez-le,<br><em>on s'occupe du reste.</em></h1>
+    <p class="lead">Choisissez l'ouverture et la matière : le croquis se trace, la demande s'écrit. Il ne reste qu'à l'envoyer.</p>
+  </div>
+</section>
+
+<section class="atelier">
+  <div class="wrap g2">
+    <figure class="planche rv">
+      <div class="cartouche" aria-hidden="true"><span>Croquis</span><span id="cartT">Fenêtre · bois</span></div>
+      <svg viewBox="0 0 300 360" id="croquis" aria-label="Croquis de votre ouverture"></svg>
+    </figure>
+    <form id="f" class="reglages rv" onsubmit="return false">
+      <p class="lab">Ouverture</p>
+      <div class="seg" data-k="type">
+        <label><input type="radio" name="type" value="fenetre" checked><span>Fenêtre</span></label>
+        <label><input type="radio" name="type" value="porte-fenetre"><span>Porte-fenêtre</span></label>
+        <label><input type="radio" name="type" value="porte"><span>Porte d'entrée</span></label>
+      </div>
+      <p class="lab">Vantaux</p>
+      <div class="seg">
+        <label><input type="radio" name="v" value="1"><span>1</span></label>
+        <label><input type="radio" name="v" value="2" checked><span>2</span></label>
+      </div>
+      <p class="lab">Matière</p>
+      <div class="seg">
+        <label><input type="radio" name="m" value="bois" checked><span>Bois</span></label>
+        <label><input type="radio" name="m" value="PVC"><span>PVC</span></label>
+        <label><input type="radio" name="m" value="à conseiller"><span>Je ne sais pas</span></label>
+      </div>
+      <p class="lab">Combien ?</p>
+      <div class="qte"><button type="button" id="moins" aria-label="Moins">−</button><output id="n">1</output><button type="button" id="plus" aria-label="Plus">+</button></div>
+      <label class="champ"><span>Commune</span><input id="ville" type="text" placeholder="Berck, Fort-Mahon, Rang-du-Fliers…"></label>
+      <label class="champ"><span>Votre nom</span><input id="nom" type="text" autocomplete="name"></label>
+      <div class="msg" id="msg" aria-live="polite"></div>
+      <div class="cta"><a class="btn" id="sms" href="#">Envoyer par SMS</a><a class="btn ghost" id="tel" href="tel:+33614291881">Appeler</a></div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="ft">
+  <div class="wrap">
+    <p><b>SARL Roger K</b>, gérant Kevin Roger · 18 rue de la Tour, 62180 Conchil-le-Temple · <a href="tel:+33614291881">06 14 29 18 81</a></p>
+    <p>Croquis : illustration. Site réalisé par <a href="https://www.tempoagency.fr" target="_blank" rel="noopener">TEMPO</a>.</p>
+  </div>
+</footer>
+<div class="tempo"><span>Maquette proposée par TEMPO</span><a href="https://www.tempoagency.fr/demo" target="_blank" rel="noopener">Ce site vous plaît ? Parlons-en</a></div>
+<script src="site.js" defer></script>
+<script src="../assets/suivi.js" defer></script>
+</body>
+</html>
