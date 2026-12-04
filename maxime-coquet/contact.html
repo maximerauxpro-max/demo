@@ -6,65 +6,71 @@
 <meta name="robots" content="noindex,nofollow">
 <title>Contact, Maxime Coquet menuisier à Sempy</title>
 <meta name="description" content="Contactez Maxime Coquet, menuisier à Sempy : 06 84 51 19 05, 40 rue Principale, 62170 Sempy.">
-<meta name="theme-color" content="#24170f">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2324170f'/%3E%3Ctext x='16' y='23' font-family='Georgia' font-style='italic' font-size='20' fill='%23d9a25f' text-anchor='middle'%3EMC%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#1c120b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231c120b'/%3E%3Ctext x='16' y='23' font-family='Georgia' font-style='italic' font-size='18' fill='%23d9a25f' text-anchor='middle'%3EMC%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="fonts/fraunces-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 <script>document.documentElement.className="js"</script>
 </head>
 <body class="p-contact">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".012 .22" numOctaves="3" seed="7"/><feColorMatrix values="0 0 0 0 .55  0 0 0 0 .33  0 0 0 0 .16  0 0 0 .9 0"/></filter>
+  <filter id="veine" x="-8%" y="-8%" width="116%" height="116%"><feTurbulence type="fractalNoise" baseFrequency=".0016 .055" numOctaves="5" seed="7" result="n"/><feTurbulence type="fractalNoise" baseFrequency=".003 .006" numOctaves="2" seed="3" result="w"/><feDisplacementMap in="n" in2="w" scale="70" xChannelSelector="R" yChannelSelector="G" result="d"/><feComponentTransfer in="d"><feFuncA type="table" tableValues="0 .07 .42 .1 .62 .16 .75 .14 .5 .07 0"/></feComponentTransfer><feColorMatrix values="0 0 0 0 .80  0 0 0 0 .55  0 0 0 0 .30  0 0 0 1 0"/></filter>
 </svg>
 <header class="hd" id="hd">
   <a class="lg" href="index.html" aria-label="Maxime Coquet, accueil"><span class="mono">MC</span><span><b>Maxime Coquet</b><small>Menuisier · Sempy</small></span></a>
-  <nav id="nav" aria-label="Menu principal"><a href="index.html">Accueil</a><a href="index.html#atelier">L'atelier</a><a href="index.html#avis">Avis</a><a href="contact.html" aria-current="page">Contact</a></nav>
+  <nav id="nav" aria-label="Menu principal"><a href="index.html">Accueil</a><a href="index.html#atelier">L'atelier</a><a href="index.html#chantiers">Chantiers</a><a href="index.html#avis">Avis</a><a href="contact.html" aria-current="page">Contact</a></nav>
   <a class="tel" href="tel:+33684511905">06 84 51 19 05</a>
   <button class="mb" id="mb" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i></i></button>
 </header>
 
 <main>
 <section class="ph">
-  <div class="planche" aria-hidden="true"><svg preserveAspectRatio="none"><rect width="100%" height="100%" filter="url(#grain)"/></svg></div>
-  <div class="wrap">
-    <p class="kick">Contact</p>
-    <h1>Racontez-moi<br><em>votre projet.</em></h1>
+  <div class="ph-txt">
+    <div class="veinage" aria-hidden="true"><svg preserveAspectRatio="none"><rect width="100%" height="100%" filter="url(#veine)"/></svg></div>
+    <div class="ph-in">
+      <p class="kick">Carnet de commande</p>
+      <h1><span class="l"><span>Racontez-moi</span></span><span class="l"><span><em>votre projet.</em></span></span></h1>
+      <p class="lead">Cochez, ajoutez deux mots : votre demande part directement chez Maxime Coquet, par e-mail ou par SMS.</p>
+    </div>
   </div>
+  <figure class="ph-ph"><img src="img/carnet.jpg" alt="Crayon de menuisier, mètre pliant et carnet avec le croquis d'une fenêtre" width="1289" height="1600"></figure>
 </section>
 
 <section class="contact">
-  <div class="wrap g">
+  <div class="wrap cg">
     <form id="f" class="carnet rv" onsubmit="return false">
-      <p class="lab">C'est pour…</p>
-      <div class="tags">
-        <label><input type="checkbox" name="t" value="des fenêtres"><span>Fenêtres</span></label>
-        <label><input type="checkbox" name="t" value="une porte"><span>Porte</span></label>
-        <label><input type="checkbox" name="t" value="de la menuiserie intérieure"><span>Intérieur</span></label>
-        <label><input type="checkbox" name="t" value="autre chose"><span>Autre</span></label>
+      <div class="feuille">
+        <p class="lab">C'est pour…</p>
+        <div class="tags">
+          <label><input type="checkbox" name="t" value="des fenêtres"><span>Fenêtres</span></label>
+          <label><input type="checkbox" name="t" value="une porte"><span>Porte</span></label>
+          <label><input type="checkbox" name="t" value="de la menuiserie intérieure"><span>Intérieur</span></label>
+          <label><input type="checkbox" name="t" value="autre chose"><span>Autre</span></label>
+        </div>
+        <p class="lab">En…</p>
+        <div class="tags">
+          <label><input type="radio" name="m" value="bois" checked><span>Bois</span></label>
+          <label><input type="radio" name="m" value="PVC"><span>PVC</span></label>
+          <label><input type="radio" name="m" value="à voir ensemble"><span>À voir ensemble</span></label>
+        </div>
+        <label class="champ"><span>En deux mots</span><textarea id="mots" rows="3" placeholder="Remplacer deux fenêtres côté rue…"></textarea></label>
+        <div class="deux">
+          <label class="champ"><span>Commune</span><input id="ville" type="text" placeholder="Sempy, Montreuil, Hesdin…"></label>
+          <label class="champ"><span>Votre nom</span><input id="nom" type="text" autocomplete="name"></label>
+        </div>
+        <p class="lab">Votre message, prêt à partir</p>
+        <div class="msg" id="msg" aria-live="polite"></div>
+        <div class="cta"><a class="btn" id="mail" href="#">Envoyer par e-mail</a><a class="btn ghost" id="sms" href="#">Par SMS</a></div>
       </div>
-      <p class="lab">En…</p>
-      <div class="tags">
-        <label><input type="radio" name="m" value="bois" checked><span>Bois</span></label>
-        <label><input type="radio" name="m" value="PVC"><span>PVC</span></label>
-        <label><input type="radio" name="m" value="à voir ensemble"><span>À voir ensemble</span></label>
-      </div>
-      <label class="champ"><span>En deux mots</span><textarea id="mots" rows="3" placeholder="Remplacer deux fenêtres côté rue…"></textarea></label>
-      <label class="champ"><span>Commune</span><input id="ville" type="text" placeholder="Sempy, Montreuil, Hesdin…"></label>
-      <label class="champ"><span>Votre nom</span><input id="nom" type="text" autocomplete="name"></label>
-      <div class="msg" id="msg" aria-live="polite"></div>
-      <div class="cta"><a class="btn" id="mail" href="#">Envoyer par e-mail</a><a class="btn ghost" id="sms" href="#">Par SMS</a></div>
     </form>
-    <aside class="coord rv">
-      <div class="bloc"><p class="kick">Téléphone</p><a class="gros" href="tel:+33684511905">06 84 51 19 05</a></div>
-      <div class="bloc"><p class="kick">E-mail</p><a href="mailto:coquetmaxime@orange.fr">coquetmaxime@orange.fr</a></div>
-      <div class="bloc"><p class="kick">Adresse</p><p>40 rue Principale<br>62170 Sempy</p></div>
-      <svg class="carte" viewBox="0 0 300 200" aria-label="Sempy, dans les 7 Vallées">
-        <path class="riv" d="M0 150 C 60 130, 90 170, 150 140 S 250 90, 300 110"/>
-        <path class="riv f" d="M0 80 C 70 60, 120 100, 180 70 S 260 40, 300 50"/>
-        <circle cx="150" cy="105" r="7" class="pt"/><circle cx="150" cy="105" r="18" class="halo"/>
-        <text x="150" y="80" class="nm">Sempy</text>
-        <text x="40" y="190" class="pt-t">Montreuil-sur-Mer ←</text>
-        <text x="215" y="190" class="pt-t">→ Hesdin</text>
-      </svg>
+    <aside class="coord">
+      <div class="bloc rv"><p class="kick">Téléphone</p><a class="gros" href="tel:+33684511905">06 84 51 19 05</a></div>
+      <div class="bloc rv"><p class="kick">E-mail</p><a href="mailto:coquetmaxime@orange.fr">coquetmaxime@orange.fr</a></div>
+      <div class="bloc rv"><p class="kick">Adresse</p><p>40 rue Principale<br>62170 Sempy</p></div>
+      <figure class="lieu rv">
+        <img src="img/sept-vallees.jpg" alt="Village des 7 Vallées au lever du jour" width="1600" height="893" loading="lazy">
+        <figcaption><b>Sempy</b><span>entre Montreuil-sur-Mer et Hesdin</span><a href="https://www.google.com/maps/search/?api=1&amp;query=40+rue+Principale+62170+Sempy" target="_blank" rel="noopener">Itinéraire</a></figcaption>
+      </figure>
     </aside>
   </div>
 </section>
@@ -72,8 +78,8 @@
 
 <footer class="ft">
   <div class="wrap">
-    <p><b>Maxime Coquet</b>, menuisier · 40 rue Principale, 62170 Sempy · <a href="tel:+33684511905">06 84 51 19 05</a></p>
-    <p>Plan : illustration. Site réalisé par <a href="https://www.tempoagency.fr" target="_blank" rel="noopener">TEMPO</a>.</p>
+    <p><b>Maxime Coquet</b>, menuisier · 40 rue Principale, 62170 Sempy · <a href="tel:+33684511905">06 84 51 19 05</a> · <a href="mailto:coquetmaxime@orange.fr">coquetmaxime@orange.fr</a></p>
+    <p class="mini">Images d'illustration. Site réalisé par <a href="https://www.tempoagency.fr" target="_blank" rel="noopener">TEMPO</a>.</p>
   </div>
 </footer>
 <div class="tempo"><span>Maquette proposée par TEMPO</span><a href="https://www.tempoagency.fr/demo" target="_blank" rel="noopener">Ce site vous plaît ? Parlons-en</a></div>

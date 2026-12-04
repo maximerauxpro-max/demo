@@ -5,85 +5,105 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow">
 <title>Maxime Coquet, menuisier à Sempy</title>
-<meta name="description" content="Maxime Coquet, menuisier à Sempy, dans les 7 Vallées : menuiserie bois et PVC. 06 84 51 19 05.">
-<meta name="theme-color" content="#24170f">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2324170f'/%3E%3Ctext x='16' y='23' font-family='Georgia' font-style='italic' font-size='20' fill='%23d9a25f' text-anchor='middle'%3EMC%3C/text%3E%3C/svg%3E">
+<meta name="description" content="Maxime Coquet, menuisier à Sempy, dans les 7 Vallées : fenêtres, portes et menuiserie intérieure, en bois ou en PVC. 06 84 51 19 05.">
+<meta name="theme-color" content="#1c120b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231c120b'/%3E%3Ctext x='16' y='23' font-family='Georgia' font-style='italic' font-size='18' fill='%23d9a25f' text-anchor='middle'%3EMC%3C/text%3E%3C/svg%3E">
 <link rel="preload" href="fonts/fraunces-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/rabot-etabli.jpg" as="image">
 <link rel="stylesheet" href="style.css">
 <script>document.documentElement.className="js"</script>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".012 .22" numOctaves="3" seed="7"/><feColorMatrix values="0 0 0 0 .55  0 0 0 0 .33  0 0 0 0 .16  0 0 0 .9 0"/></filter>
+  <filter id="veine" x="-8%" y="-8%" width="116%" height="116%"><feTurbulence type="fractalNoise" baseFrequency=".0016 .055" numOctaves="5" seed="7" result="n"/><feTurbulence type="fractalNoise" baseFrequency=".003 .006" numOctaves="2" seed="3" result="w"/><feDisplacementMap in="n" in2="w" scale="70" xChannelSelector="R" yChannelSelector="G" result="d"/><feComponentTransfer in="d"><feFuncA type="table" tableValues="0 .07 .42 .1 .62 .16 .75 .14 .5 .07 0"/></feComponentTransfer><feColorMatrix values="0 0 0 0 .80  0 0 0 0 .55  0 0 0 0 .30  0 0 0 1 0"/></filter>
 </svg>
 <header class="hd" id="hd">
   <a class="lg" href="index.html" aria-label="Maxime Coquet, accueil"><span class="mono">MC</span><span><b>Maxime Coquet</b><small>Menuisier · Sempy</small></span></a>
-  <nav id="nav" aria-label="Menu principal"><a href="index.html" aria-current="page">Accueil</a><a href="index.html#atelier">L'atelier</a><a href="index.html#avis">Avis</a><a href="contact.html">Contact</a></nav>
+  <nav id="nav" aria-label="Menu principal"><a href="index.html" aria-current="page">Accueil</a><a href="index.html#atelier">L'atelier</a><a href="index.html#chantiers">Chantiers</a><a href="index.html#avis">Avis</a><a href="contact.html">Contact</a></nav>
   <a class="tel" href="tel:+33684511905">06 84 51 19 05</a>
   <button class="mb" id="mb" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i></i></button>
 </header>
 
 <main>
 <section class="hero">
-  <div class="planche" aria-hidden="true"><svg preserveAspectRatio="none"><rect width="100%" height="100%" filter="url(#grain)"/></svg></div>
-  <div class="hero-in">
-    <p class="kick">Menuiserie bois et PVC · Sempy, 7 Vallées</p>
-    <h1><span class="l1">Le bois,</span><span class="l2"><em>pris dans</em></span><span class="l3">le bon sens.</span></h1>
-    <div class="hero-b">
-      <p class="lead">Maxime Coquet est menuisier à Sempy, au cœur des 7 Vallées. Bois ou PVC, il travaille la menuiserie avec son équipe, autour de Sempy et dans les villages alentour.</p>
+  <div class="hero-txt">
+    <div class="veinage" aria-hidden="true"><svg preserveAspectRatio="none"><rect width="100%" height="100%" filter="url(#veine)"/></svg></div>
+    <div class="hero-in">
+      <p class="kick">Menuiserie bois et PVC · Sempy,&nbsp;7&nbsp;Vallées</p>
+      <h1><span class="l"><span>Le bois,</span></span><span class="l l2"><span><em>pris dans</em></span></span><span class="l"><span>le bon sens.</span></span></h1>
+      <p class="lead">Fenêtres, portes, menuiserie intérieure : Maxime Coquet et son équipe travaillent le bois et le PVC, sur mesure, à Sempy et dans les villages alentour.</p>
       <div class="cta"><a class="btn" href="contact.html">Parler de mon projet</a><a class="btn ghost" href="tel:+33684511905">06 84 51 19 05</a></div>
     </div>
   </div>
-  <svg class="copeau" viewBox="0 0 220 220" aria-hidden="true"><path id="cp" d="M20 200 C 60 120, 200 160, 170 90 C 150 40, 80 60, 100 100 C 115 130, 150 110, 140 92 C 132 80, 116 86, 120 96"/></svg>
+  <figure class="hero-ph"><img src="img/rabot-etabli.jpg" alt="Un menuisier pousse un rabot sur le chant d'une planche de chêne, un long copeau s'enroule" width="1600" height="893" fetchpriority="high"></figure>
+  <svg class="copeau" viewBox="0 0 260 300" aria-hidden="true"><path class="cp-o" d="M20 290 C 70 200, 240 230, 215 130 C 195 55, 95 70, 112 132 C 126 182, 190 160, 178 122 C 168 94, 136 100, 142 122"/><path class="cp-i" d="M20 290 C 70 200, 240 230, 215 130 C 195 55, 95 70, 112 132 C 126 182, 190 160, 178 122 C 168 94, 136 100, 142 122"/></svg>
+  <div class="hero-pied" aria-hidden="true"><span>Depuis 2012</span><span>40 rue Principale, Sempy</span><span>Bois · PVC</span></div>
 </section>
 
 <section class="atelier" id="atelier">
   <div class="wrap g">
-    <figure class="arche rv">
-      <img src="img/rabot.jpg" alt="Rabot de menuisier et copeaux de bois" width="1600" height="1067" loading="lazy">
-      <figcaption>Photo d'illustration (Wikimedia Commons, CC BY-SA 3.0)</figcaption>
-    </figure>
+    <div class="duo">
+      <figure class="arche"><img src="img/copeaux.jpg" alt="Copeaux de chêne longs et roulés sur un établi" width="1289" height="1600" loading="lazy"></figure>
+      <figure class="encart rv"><img src="img/atelier.jpg" alt="Atelier de menuiserie : établi, rabots, planches de chêne et un châssis de fenêtre en cours" width="1600" height="1073" loading="lazy"></figure>
+    </div>
     <div class="txt">
       <p class="kick rv">L'atelier</p>
       <h2 class="rv">Un copeau fin,<br><em>c'est un fer bien affûté.</em></h2>
       <p class="rv">Les menuisiers le disent depuis toujours : on juge un rabot à son copeau. S'il sort long, fin et roulé, le fil du bois a été respecté. C'est la même patience qui fait qu'une porte ferme sans forcer, vingt ans plus tard.</p>
-      <p class="rv">Bois ou PVC, chaque ouvrage se prend sur mesure et se pose proprement.</p>
+      <p class="rv">Bois ou PVC, chaque ouvrage se prend sur mesure, chez vous, et se pose proprement.</p>
+      <ul class="faits rv">
+        <li><b>Fenêtres</b><span>bois ou PVC, sur mesure</span></li>
+        <li><b>Portes</b><span>d'entrée et intérieures</span></li>
+        <li><b>Intérieur</b><span>menuiserie intérieure sur mesure</span></li>
+      </ul>
     </div>
+  </div>
+</section>
+
+<section class="chantiers" id="chantiers">
+  <div class="veinage" aria-hidden="true"><svg preserveAspectRatio="none"><rect width="100%" height="100%" filter="url(#veine)"/></svg></div>
+  <div class="wrap">
+    <div class="ch-tete">
+      <p class="kick rv">Chantiers</p>
+      <h2 class="rv">Fenêtres, portes, <em>intérieur.</em></h2><p class="rv ch-sous">Le bois quand il s'y prête, le PVC quand il le faut.</p>
+    </div>
+    <div class="mosa">
+      <figure class="m1 rv"><img src="img/fenetre-bois.jpg" alt="Fenêtre en chêne à petits bois dans un mur blanchi à la chaux" width="1289" height="1600" loading="lazy"><figcaption><b>Fenêtre bois</b> à petits bois, longère blanchie</figcaption></figure>
+      <figure class="m2 rv"><img src="img/fenetres-pvc.jpg" alt="Fenêtre et porte-fenêtre en PVC blanc sur une maison en brique" width="1600" height="1073" loading="lazy"><figcaption><b>Fenêtre et porte-fenêtre</b> PVC, maison en brique</figcaption></figure>
+      <figure class="m3 rv"><img src="img/porte-chene.jpg" alt="Porte d'entrée en chêne massif dans une façade en brique" width="1289" height="1600" loading="lazy"><figcaption><b>Porte d'entrée</b> en chêne massif</figcaption></figure>
+      <figure class="m4 rv"><img src="img/escalier-quart-tournant.jpg" alt="Escalier quart tournant en chêne sous les poutres d'une maison ancienne rénovée" width="1289" height="1600" loading="lazy"><figcaption><b>Escalier</b> quart tournant en chêne</figcaption></figure>
+      <figure class="m5 rv"><img src="img/pose-porte-fenetre.jpg" alt="Deux menuisiers posent une porte-fenêtre en chêne dans un mur de brique, le niveau contre le dormant" width="1600" height="1073" loading="lazy"><figcaption><b>La pose</b> d'aplomb, à deux</figcaption></figure>
+    </div>
+    <p class="note rv">Cette galerie accueillera les photos de vos propres chantiers.</p>
   </div>
 </section>
 
 <div class="bw" aria-hidden="true"><section class="bande">
-  <div class="defile"><span>Menuiserie</span><i></i><span>Bois</span><i></i><span>PVC</span><i></i><span>Sur mesure</span><i></i><span>Sempy</span><i></i><span>7 Vallées</span><i></i><span>Menuiserie</span><i></i><span>Bois</span><i></i><span>PVC</span><i></i><span>Sur mesure</span><i></i><span>Sempy</span><i></i><span>7 Vallées</span><i></i></div>
+  <div class="defile"><span>Fenêtres</span><i></i><span>Portes</span><i></i><span>Intérieur</span><i></i><span>Bois</span><i></i><span>PVC</span><i></i><span>Sur mesure</span><i></i><span>Sempy</span><i></i><span>Fenêtres</span><i></i><span>Portes</span><i></i><span>Intérieur</span><i></i><span>Bois</span><i></i><span>PVC</span><i></i><span>Sur mesure</span><i></i><span>Sempy</span><i></i></div>
 </section></div>
 
 <section class="avis" id="avis">
-  <div class="wrap">
-    <p class="kick rv">Avis Google</p>
-    <div class="cit">
-      <blockquote class="rv big">« Très bon menuisier. »</blockquote>
-      <blockquote class="rv">« Super équipe… Très agréable, super boulot, très rapide. »</blockquote>
+  <div class="wrap av-g">
+    <div class="av-txt">
+      <p class="kick rv">Avis Google</p>
+      <blockquote class="big rv"><span>«&nbsp;Très bon</span> <em>menuisier.&nbsp;»</em></blockquote>
+      <svg class="trait" viewBox="0 0 400 40" aria-hidden="true"><path d="M4 30 C 90 6, 190 40, 290 18 S 380 10, 396 22"/></svg>
+      <blockquote class="petit rv">«&nbsp;Super équipe… Très agréable, super boulot, très rapide.&nbsp;»</blockquote>
+      <p class="src rv">Extraits d'avis publiés sur la fiche Google « maxime coquet », 40 rue Principale à Sempy.</p>
     </div>
-    <p class="src rv">Extraits d'avis publiés sur la fiche Google « maxime coquet », 40 rue Principale à Sempy.</p>
+    <figure class="av-ph rv"><img src="img/carnet.jpg" alt="Crayon de menuisier, mètre pliant et carnet avec le croquis d'une fenêtre sur un établi" width="1289" height="1600" loading="lazy"></figure>
   </div>
 </section>
 
-<section class="chantiers">
-  <div class="wrap">
-    <p class="kick rv">Vos chantiers</p>
-    <h2 class="rv">Ici, <em>vos plus belles poses.</em></h2>
-    <div class="cadres">
-      <div class="cadre rv"><span>Fenêtres</span></div>
-      <div class="cadre rv"><span>Portes</span></div>
-      <div class="cadre rv"><span>Intérieur</span></div>
+<section class="pays">
+  <figure class="pays-ph"><img src="img/sept-vallees.jpg" alt="Un village des 7 Vallées au lever du jour, collines et haies dans la brume" width="1600" height="893" loading="lazy"></figure>
+  <div class="wrap pays-in">
+    <div class="pays-c rv">
+      <p class="kick">Autour de Sempy</p>
+      <h2>Installé à Sempy,<br><em>au cœur des 7&nbsp;Vallées.</em></h2>
+      <p>Entre Montreuil-sur-Mer et Hesdin. Un projet de fenêtres, de porte ou d'intérieur ? Décrivez-le en deux mots, Maxime Coquet vous rappelle.</p>
+      <div class="cta"><a class="btn" href="contact.html">Me contacter</a><a class="btn ghost" href="tel:+33684511905">Appeler</a></div>
     </div>
-    <p class="note rv">Cette galerie se remplit avec vos propres photos de chantier.</p>
-  </div>
-</section>
-
-<section class="fin">
-  <div class="wrap">
-    <h2 class="rv">Un projet en bois<br><em>ou en PVC ?</em></h2>
-    <div class="cta rv"><a class="btn" href="contact.html">Me contacter</a></div>
   </div>
 </section>
 </main>
@@ -91,7 +111,7 @@
 <footer class="ft">
   <div class="wrap">
     <p><b>Maxime Coquet</b>, menuisier · 40 rue Principale, 62170 Sempy · <a href="tel:+33684511905">06 84 51 19 05</a> · <a href="mailto:coquetmaxime@orange.fr">coquetmaxime@orange.fr</a></p>
-    <p>Photo d'illustration : « Germany Plane-with-wood-shavings-and-carpenters-pencil-01 », Wikimedia Commons, CC BY-SA 3.0. Site réalisé par <a href="https://www.tempoagency.fr" target="_blank" rel="noopener">TEMPO</a>.</p>
+    <p class="mini">Images d'illustration. Site réalisé par <a href="https://www.tempoagency.fr" target="_blank" rel="noopener">TEMPO</a>.</p>
   </div>
 </footer>
 <div class="tempo"><span>Maquette proposée par TEMPO</span><a href="https://www.tempoagency.fr/demo" target="_blank" rel="noopener">Ce site vous plaît ? Parlons-en</a></div>

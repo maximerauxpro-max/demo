@@ -6,15 +6,16 @@
 <meta name="robots" content="noindex,nofollow">
 <title>Roger K, menuiserie bois et PVC à Conchil-le-Temple</title>
 <meta name="description" content="SARL Roger K, Kevin Roger : menuiserie bois et PVC à Conchil-le-Temple, entre Berck et Fort-Mahon. Entreprise RGE. 06 14 29 18 81.">
-<meta name="theme-color" content="#f1ece1">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231c2230'/%3E%3Cpath d='M8 6h16v20H8zM16 6v20M8 16h16' fill='none' stroke='%23f1ece1' stroke-width='2'/%3E%3C/svg%3E">
-<link rel="preload" href="fonts/newsreader-i.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="theme-color" content="#eeeae0">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23191d26'/%3E%3Cpath d='M8 6h16v20H8zM16 6v20M8 16h16' fill='none' stroke='%23eeeae0' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/familjen-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/hero.jpg" as="image">
 <link rel="stylesheet" href="style.css">
 <script>document.documentElement.className="js"</script>
 </head>
 <body>
 <header class="hd" id="hd">
-  <a class="lg" href="index.html" aria-label="Roger K, accueil"><b>Roger&nbsp;K</b><small>Menuiserie · Conchil-le-Temple</small></a>
+  <a class="lg" href="index.html" aria-label="Roger K, accueil"><svg viewBox="0 0 34 34" aria-hidden="true"><rect x="1" y="1" width="32" height="32" fill="#191d26"/><path d="M9 7h16v20H9zM17 7v20" fill="none" stroke="#eeeae0" stroke-width="1.8"/><path d="M5 30h24" stroke="#c63a22" stroke-width="1.8"/></svg><span><b>Roger&nbsp;K</b><small>Menuiserie · Conchil-le-Temple</small></span></a>
   <nav id="nav" aria-label="Menu principal"><a href="index.html" aria-current="page">Accueil</a><a href="index.html#matiere">Bois ou PVC</a><a href="index.html#infos">Infos</a><a href="projet.html">Mon projet</a></nav>
   <a class="tel" href="tel:+33614291881">06 14 29 18 81</a>
   <button class="mb" id="mb" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i></i></button>
@@ -22,97 +23,153 @@
 
 <main>
 <section class="hero">
-  <div class="cartouche" aria-hidden="true"><span>Plan n° 01</span><span>Conchil-le-Temple · 62180</span><span>Éch. 1:20</span></div>
   <div class="hero-g">
     <div class="hero-t">
       <p class="kick">Menuiserie bois et PVC · entreprise RGE</p>
-      <h1>Chaque fenêtre<br>commence par<br><em>un trait juste.</em></h1>
-      <p class="lead">Roger K, c'est la menuiserie de Kevin Roger, à Conchil-le-Temple. Des ouvertures prises sur mesure, posées pour durer face au vent de la côte.</p>
-      <div class="cta"><a class="btn" href="projet.html">Dessiner mon projet</a><a class="btn ghost" href="tel:+33614291881">06 14 29 18 81</a></div>
+      <h1><span class="l"><span>Chaque fenêtre</span></span><span class="l"><span>commence par</span></span><span class="l"><span><em>un trait juste.</em></span></span></h1>
+      <p class="lead">Roger K, c'est la menuiserie de Kevin Roger, à Conchil-le-Temple. Des fenêtres et des portes prises sur mesure, posées pour tenir face au vent de la côte.</p>
+      <div class="cta"><a class="btn" href="projet.html">Dessiner mon projet <span class="fl" aria-hidden="true">→</span></a><a class="btn ghost" href="tel:+33614291881">06 14 29 18 81</a></div>
+      <p class="specs"><span>Entreprise <b>RGE</b></span><span>Bois · PVC</span><span>62180</span></p>
     </div>
-    <figure class="plan" aria-label="Dessin technique d'une fenêtre à deux vantaux">
-      <svg viewBox="0 0 360 420" id="dessin">
-        <g class="cote" aria-hidden="true">
-          <path d="M40 24 H320 M40 18 V30 M320 18 V30"/><text x="180" y="16">L</text>
-          <path d="M340 50 V390 M334 50 H346 M334 390 H346"/><text x="352" y="224">H</text>
-        </g>
-        <g class="tr">
-          <rect x="40" y="50" width="280" height="340"/>
-          <rect x="56" y="66" width="248" height="308"/>
-          <path d="M180 66 V374"/>
-          <rect x="70" y="80" width="98" height="280"/>
-          <rect x="192" y="80" width="98" height="280"/>
-          <path d="M70 80 L168 220 L70 360 M290 80 L192 220 L290 360" class="ouv"/>
-          <path d="M160 214 h6 v14 h-6z M194 214 h6 v14 h-6z"/>
-          <path d="M30 390 H330 M30 398 H330"/>
-        </g>
-        <g class="vitre"><rect x="72" y="82" width="94" height="276"/><rect x="194" y="82" width="94" height="276"/></g>
-      </svg>
-      <figcaption>Dessin d'illustration.</figcaption>
+
+    <figure class="planche" aria-label="Relevé d'une fenêtre à deux vantaux, du dessin à la photo">
+      <div class="releve" id="releve">
+        <img src="img/hero.jpg" alt="Fenêtre en chêne à deux vantaux, à petits bois, dans une façade de briques rouges, rosier grimpant à gauche" width="1600" height="1196" fetchpriority="high">
+        <svg viewBox="0 0 2268 1696" aria-hidden="true">
+          <g class="tr">
+            <rect x="661" y="275" width="731" height="1017"/>
+            <rect x="700" y="312" width="653" height="950"/>
+            <path d="M1069 312 V1262"/>
+            <rect x="730" y="352" width="300" height="880"/>
+            <rect x="1108" y="352" width="215" height="880"/>
+            <path d="M620 1292 H1520 V1392 H620 Z"/>
+            <path class="ax" d="M1069 200 V1440"/>
+          </g>
+          <g class="co">
+            <path d="M661 255 V150 M1392 255 V150 M661 200 H1392 M646 215 L676 185 M1377 215 L1407 185"/>
+            <path d="M1412 275 H1600 M1530 1292 H1600 M1560 275 V1292 M1545 290 L1575 260 M1545 1307 L1575 1277"/>
+          </g>
+          <g class="le">
+            <path d="M661 560 L430 470"/><circle cx="661" cy="560" r="12"/>
+            <path d="M1069 830 L560 1000"/><circle cx="1069" cy="830" r="12"/>
+            <path d="M1250 560 L1720 470"/><circle cx="1250" cy="560" r="12"/>
+            <path d="M1300 1340 L1720 1500"/><circle cx="1300" cy="1340" r="12"/>
+          </g>
+        </svg>
+        <span class="tag r" style="left:45.2%;top:11.8%">L</span>
+        <span class="tag r" style="left:68.8%;top:46.2%">H</span>
+        <span class="tag g" style="left:18.7%;top:27.7%">Dormant</span>
+        <span class="tag g cache-m" style="left:24.5%;top:59%">Crémone</span>
+        <span class="tag d cache-m" style="left:76%;top:27.7%">Ouvrant</span>
+        <span class="tag d" style="left:76%;top:88.4%"><span class="cache-m">Pièce d'</span>appui</span>
+      </div>
+      <figcaption class="cart"><span>Relevé n° 01</span><span class="opt">Fenêtre 2 vantaux</span><span class="opt">Éch. 1:20</span><button type="button" id="rejoue">↻ Retracer</button></figcaption>
     </figure>
   </div>
 </section>
 
-<section class="regle" aria-hidden="true"><div class="graduation"></div></section>
+<div class="regle" aria-hidden="true"><div class="graduation" id="grad"></div></div>
 
-<section class="matiere" id="matiere">
-  <div class="wrap">
-    <p class="kick rv">Bois ou PVC ?</p>
-    <h2 class="rv">Deux matières, <em>une même exigence.</em></h2>
-    <div class="mat rv">
-      <div class="onglets" role="tablist">
+<section class="sec" id="matiere">
+  <div class="wrap mat">
+    <div class="cadre rv">
+      <span class="cotev" aria-hidden="true"><span>H</span></span>
+      <div class="vue">
+        <img src="img/fenetre-bois.jpg" id="imgBois" alt="Fenêtre en chêne clair entrouverte, poignée en laiton, dans un mur blanchi à la chaux" width="1200" height="1489" loading="lazy">
+        <img src="img/fenetre-pvc.jpg" id="imgPvc" class="off" alt="Fenêtre PVC blanche à deux vantaux ouverte sur les dunes" width="1200" height="1489" loading="lazy">
+      </div>
+      <p class="lbl" id="lbl">Planche 02 · <b>bois</b></p>
+    </div>
+    <div>
+      <p class="kick rv">Bois ou PVC ?</p>
+      <h2 class="rv">Deux matières, <em>une même exigence.</em></h2>
+      <div class="onglets rv" role="tablist" id="onglets" data-m="bois"><span class="pill" aria-hidden="true"></span>
         <button role="tab" aria-selected="true" data-m="bois">Bois</button><button role="tab" aria-selected="false" data-m="pvc">PVC</button>
       </div>
-      <div class="mat-g">
-        <svg viewBox="0 0 200 240" class="mini" id="mini" aria-hidden="true">
-          <defs>
-            <pattern id="veine" width="40" height="240" patternUnits="userSpaceOnUse"><rect width="40" height="240" fill="#b07a45"/><path d="M5 0 C12 60 0 120 8 240 M18 0 C26 80 12 150 22 240 M31 0 C36 70 26 160 34 240" stroke="#8e5a2c" stroke-width="2" fill="none" opacity=".7"/></pattern>
-          </defs>
-          <rect class="cadre" x="10" y="10" width="180" height="220" rx="2"/>
-          <rect x="28" y="28" width="144" height="184" fill="#cfe3ea"/>
-          <rect class="cadre" x="96" y="28" width="8" height="184"/>
-          <path d="M40 40 L80 120 M120 40 L160 120" stroke="#fff" stroke-width="3" opacity=".6"/>
-        </svg>
-        <div class="mat-t" id="matT" aria-live="polite">
-          <h3>Le bois</h3>
-          <p>La matière vivante des maisons de caractère : elle se lasure ou se peint, se répare, et vieillit avec la maison.</p>
-          <p class="pq">On en parle chez vous, devant l'ouverture : c'est là que le bon choix se voit.</p>
-        </div>
+      <div class="mat-t rv" id="matT" aria-live="polite">
+        <h3>Le bois</h3>
+        <p>La matière des maisons de caractère : elle se lasure ou se peint, se répare, et vieillit avec la maison.</p>
+        <dl class="nomen"><div><dt>Aspect</dt><dd>Veinage visible, teinte au choix</dd></div><div><dt>Entretien</dt><dd>Une lasure ou une peinture de temps en temps</dd></div><div><dt>On le voit sur</dt><dd>Les façades en brique, les longères, l'ancien</dd></div></dl>
       </div>
     </div>
   </div>
 </section>
 
-<section class="metier">
+<section class="sec etapes">
+  <div class="wrap">
+    <div class="intro">
+      <div><p class="kick rv">Du relevé à la pose</p><h2 class="rv">Au millimètre près,<br><em>parce que l'air passe.</em></h2></div>
+      <p class="rv d1">Une fenêtre bien choisie mais mal posée, c'est un courant d'air pour vingt ans. Sur la côte, entre les embruns et les coups de vent, la pose compte autant que la menuiserie elle-même.</p>
+    </div>
+
+    <div class="et">
+      <figure class="rv"><div class="ph"><img src="img/releve.jpg" alt="Mains qui mesurent une ouverture dans un mur de briques avec un mètre ruban et tracent au crayon de menuisier" width="1600" height="1073" loading="lazy"></div></figure>
+      <div class="rv d1"><span class="num">Étape 1</span><h3>Le relevé, <em>chez vous.</em></h3><p>Tout commence devant l'ouverture : la largeur, la hauteur, l'état de la maçonnerie, l'appui. Deux cotes justes, et la fenêtre fermera sans un souffle d'air.</p></div>
+    </div>
+
+    <div class="choix rv">
+      <span class="num">Étape 2</span>
+      <h3>Le choix, <em>sur place.</em></h3>
+      <p>Bois ou PVC, un ou deux vantaux, la couleur, le vitrage : on en parle devant l'ouverture, parce que c'est là que le bon choix se voit.</p>
+      <figure class="ech"><img src="img/echantillons.jpg" alt="Deux angles de fenêtre posés sur un établi : un angle en chêne et un angle en PVC blanc, avec leur double vitrage, un crayon de menuisier et un mètre pliant" width="1600" height="678" loading="lazy"><figcaption><span>Chêne</span><span>PVC</span></figcaption></figure>
+    </div>
+
+    <div class="et inv">
+      <figure class="rv"><div class="ph"><img src="img/pose.jpg" alt="Mains gantées qui contrôlent au niveau un cadre en chêne calé dans une ouverture en briques, sur un appui en pierre bleue" width="1600" height="1066" loading="lazy"></div></figure>
+      <div class="rv d1"><span class="num">Étape 3</span><h3>La pose, <em>d'aplomb.</em></h3><p>Le cadre est calé, contrôlé au niveau, fixé et calfeutré. Puis on ouvre, on ferme, on vérifie : la fenêtre doit tomber juste, du premier coup.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="intro">
+      <div><p class="kick rv">Les ouvertures</p><h2 class="rv">Fenêtres, portes-fenêtres, <em>portes d'entrée.</em></h2></div>
+      <p class="rv d1">En bois pour garder le cachet d'une façade, en PVC pour la tranquillité : la même attention au relevé et à la pose.</p>
+    </div>
+    <div class="rail">
+      <a class="op rv" href="projet.html"><div class="ph"><img src="img/pf-bois.jpg" alt="Porte-fenêtre en bois peinte vert de gris, ouverte sur un jardin" width="1200" height="1489" loading="lazy"></div><p><b>Porte-fenêtre</b><span>Bois</span></p></a>
+      <a class="op rv d1" href="projet.html"><div class="ph"><img src="img/porte-bois.jpg" alt="Porte d'entrée en chêne à lames verticales dans une façade de briques" width="1200" height="1489" loading="lazy"></div><p><b>Porte d'entrée</b><span>Bois</span></p></a>
+      <a class="op rv d2" href="projet.html"><div class="ph"><img src="img/pf-pvc.jpg" alt="Porte-fenêtre PVC gris anthracite ouverte sur une terrasse en bois" width="1200" height="1489" loading="lazy"></div><p><b>Porte-fenêtre</b><span>PVC</span></p></a>
+      <a class="op rv d3" href="projet.html"><div class="ph"><img src="img/porte-pvc.jpg" alt="Porte d'entrée gris anthracite avec bande vitrée, sur une maison en briques peintes en blanc" width="1200" height="1489" loading="lazy"></div><p><b>Porte d'entrée</b><span>PVC</span></p></a>
+    </div>
+    <div class="rail-cta rv"><p>La vôtre, on la dessine ensemble ?</p><a class="btn" href="projet.html">Faire mon croquis <span class="fl" aria-hidden="true">→</span></a></div>
+  </div>
+</section>
+
+<section class="sec metier">
   <div class="wrap g">
     <div>
-      <p class="kick rv">Le métier</p>
-      <h2 class="rv">Au millimètre près,<br><em>parce que l'air passe.</em></h2>
+      <p class="kick rv">L'entreprise</p>
+      <h2 class="rv">Une petite équipe,<br><em>du relevé à la finition.</em></h2>
+      <div class="rv d1 txt">
+        <p>Roger K est une SARL fondée en 2018 par Kevin Roger, installée rue de la Tour à Conchil-le-Temple, entre la baie d'Authie, Berck et Fort-Mahon.</p>
+        <p>L'entreprise est reconnue RGE : un repère utile quand on change ses fenêtres pour mieux isoler la maison.</p>
+        <ul class="faits">
+          <li><b>2018</b><span>création de la SARL</span></li>
+          <li><b>RGE</b><span>reconnu garant de l'environnement</span></li>
+          <li><b>Bois · PVC</b><span>menuiserie</span></li>
+        </ul>
+      </div>
     </div>
-    <div class="rv">
-      <p>Une fenêtre bien choisie mais mal posée, c'est un courant d'air pour vingt ans. Sur la côte, entre les embruns et les coups de vent, la pose compte autant que la menuiserie elle-même.</p>
-      <p>Entreprise reconnue RGE, Roger K travaille la menuiserie bois et PVC, du relevé des cotes à la finition.</p>
-      <ul class="faits">
-        <li><b>SARL</b><span>créée en 2018</span></li>
-        <li><b>RGE</b><span>reconnu garant de l'environnement</span></li>
-        <li><b>Bois · PVC</b><span>menuiserie</span></li>
-      </ul>
-    </div>
+    <figure class="atl rv d1"><img src="img/atelier.jpg" alt="Ouvrants de fenêtre en chêne appuyés contre un mur de briques blanchies, établi avec serre-joints, rabot et copeaux" width="1600" height="1194" loading="lazy"></figure>
   </div>
 </section>
 
 <section class="infos" id="infos">
   <div class="wrap g3">
-    <div class="rv"><p class="kick">Atelier</p><p class="big">18 rue de la Tour<br>62180 Conchil-le-Temple</p></div>
-    <div class="rv"><p class="kick">Horaires</p><p class="big">8 h – 17 h</p><p class="petit">selon la fiche Google</p></div>
-    <div class="rv"><p class="kick">Téléphone</p><p class="big"><a href="tel:+33614291881">06 14 29 18 81</a></p></div>
+    <div class="rv"><p class="kick">Atelier</p><p class="big">18 rue de la Tour<br>62180 Conchil-le-Temple</p><p class="petit"><a href="https://www.google.com/maps/search/?api=1&amp;query=SARL+Roger+K+Conchil-le-Temple" target="_blank" rel="noopener">Itinéraire →</a></p></div>
+    <div class="rv d1"><p class="kick">Horaires</p><p class="big">8 h – 17 h</p><p class="petit">selon la fiche Google</p></div>
+    <div class="rv d2"><p class="kick">Téléphone</p><p class="big"><a href="tel:+33614291881">06 14 29 18 81</a></p><p class="petit">Kevin Roger, gérant</p></div>
   </div>
 </section>
 
-<section class="fin">
+<section class="fin" id="fin">
+  <img src="img/interieur.jpg" alt="Séjour aux murs de briques, grande fenêtre en chêne ouverte sur les mollières au soleil couchant" width="1600" height="893" loading="lazy">
   <div class="wrap">
-    <h2 class="rv">Une ouverture à changer ?<br><em>Dessinons-la.</em></h2>
-    <div class="cta rv"><a class="btn" href="projet.html">Dessiner mon projet</a></div>
+    <h2 class="rv">Une ouverture à changer ? <em>Dessinons-la.</em></h2>
+    <p class="rv d1">Fenêtre, porte-fenêtre ou porte d'entrée : faites votre croquis en une minute, la demande de devis s'écrit toute seule.</p>
+    <div class="cta rv d2"><a class="btn" href="projet.html">Dessiner mon projet <span class="fl" aria-hidden="true">→</span></a><a class="btn ghost" href="tel:+33614291881">Appeler Kevin</a></div>
   </div>
 </section>
 </main>
@@ -120,8 +177,9 @@
 <footer class="ft">
   <div class="wrap">
     <p><b>SARL Roger K</b>, gérant Kevin Roger · 18 rue de la Tour, 62180 Conchil-le-Temple · <a href="tel:+33614291881">06 14 29 18 81</a></p>
-    <p>Dessins : illustrations. Site réalisé par <a href="https://www.tempoagency.fr" target="_blank" rel="noopener">TEMPO</a>.</p>
+    <p>Site réalisé par <a href="https://www.tempoagency.fr" target="_blank" rel="noopener">TEMPO</a>.</p>
   </div>
+  <div class="wrap"><p class="ill">Images d'illustration.</p></div>
 </footer>
 <div class="tempo"><span>Maquette proposée par TEMPO</span><a href="https://www.tempoagency.fr/demo" target="_blank" rel="noopener">Ce site vous plaît ? Parlons-en</a></div>
 <script src="site.js" defer></script>

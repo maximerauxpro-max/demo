@@ -9,12 +9,13 @@
 <meta name="theme-color" content="#070b18">
 <link rel="icon" href="img/logo.png">
 <link rel="preload" href="fonts/unbounded-normal-200-900-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/thermique-avant.jpg" as="image">
 <link rel="stylesheet" href="style.css">
 <script>document.documentElement.className="js"</script>
 </head>
 <body>
 <header class="hd" id="hd">
-  <a class="lg" href="index.html" aria-label="DRTI, accueil"><span class="lg-m">DRTI</span><small>Démolition · Rénovation<br>Travaux · Isolation</small></a>
+  <a class="lg" href="index.html" aria-label="DRTI, accueil"><span class="lg-m"><b>D</b>R<b>T</b>I</span><small>Démolition · Rénovation<br>Travaux · Isolation</small></a>
   <nav id="nav" aria-label="Menu principal"><a href="index.html" aria-current="page">Accueil</a><a href="index.html#chaleur">Votre maison</a><a href="index.html#avis">Avis</a><a href="projet.html">Mon projet</a></nav>
   <a class="tel" href="tel:+33669261584">06 69 26 15 84</a>
   <button class="mb" id="mb" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i></i></button>
@@ -22,126 +23,134 @@
 
 <main>
 <section class="hero" id="hero">
-  <div class="hero-txt">
+  <div class="hero-a">
     <p class="kick"><span class="dot"></span>Chauffage · climatisation · isolation</p>
-    <h1>Votre maison,<br><em>vue en chaleur.</em></h1>
+    <h1><span class="l"><span>Votre maison,</span></span><span class="l"><span><em>vue en chaleur.</em></span></span></h1>
+  </div>
+  <figure class="cam" id="cam" style="--x:100%" aria-label="Une maison vue à la caméra thermique : avant travaux à gauche, après travaux à droite">
+    <img class="cam-apres" src="img/thermique-apres.jpg" alt="La même maison à la caméra thermique après travaux : toit, murs et fenêtres restent bleus, la chaleur reste dedans" width="1600" height="893">
+    <img class="cam-avant" src="img/thermique-avant.jpg" alt="Une maison à la caméra thermique avant travaux : le toit, les fenêtres et le bas des murs brillent en jaune et rouge" width="1600" height="893">
+    <div class="hud" aria-hidden="true">
+      <i class="c c1"></i><i class="c c2"></i><i class="c c3"></i><i class="c c4"></i>
+      <span class="hud-tl"><span class="rec"></span>IR<span class="hud-l"> · caméra thermique</span></span>
+      <span class="hud-tr" id="etat">avant travaux</span>
+      <span class="mire"></span>
+      <span class="tag tag-a">Avant</span><span class="tag tag-b">Après DRTI</span>
+    </div>
+    <div class="split" aria-hidden="true"><span></span></div>
+    <button type="button" class="poignee" id="poignee" role="slider" aria-label="Comparer avant et après travaux" aria-valuemin="0" aria-valuemax="100" aria-valuenow="100"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+  </figure>
+  <div class="hero-b">
     <p class="lead">Là où la chaleur s'échappe, DRTI isole, chauffe et équipe. Une seule équipe, du diagnostic à la mise en route, entre Calais et Berck.</p>
+    <div class="echelle" aria-hidden="true"><span>froid</span><i></i><span>chaud</span></div>
+    <div class="bascule" role="group" aria-label="Voir la maison">
+      <button type="button" data-v="100" class="on">Avant</button><button type="button" data-v="0">Après DRTI</button>
+    </div>
     <div class="cta"><a class="btn" href="projet.html">Décrire mon projet</a><a class="btn ghost" href="tel:+33669261584">Appeler</a></div>
   </div>
-  <figure class="cam" id="cam" aria-label="Maison vue à la caméra thermique, avant et après travaux">
-    <div class="cam-hud" aria-hidden="true"><span>IR</span><span class="rec"></span><b id="etat">avant travaux</b></div>
-    <svg viewBox="0 0 400 330" role="img" aria-hidden="true">
-      <defs>
-        <radialGradient id="hot1" cx="50%" cy="30%" r="70%"><stop offset="0" stop-color="#fff3a8"/><stop offset=".25" stop-color="#ffb52e"/><stop offset=".55" stop-color="#ff4d2e"/><stop offset=".85" stop-color="#8a1f6b"/><stop offset="1" stop-color="#2a1050"/></radialGradient>
-        <radialGradient id="hot2" cx="50%" cy="50%" r="60%"><stop offset="0" stop-color="#fff7c2"/><stop offset=".4" stop-color="#ff9a2e"/><stop offset="1" stop-color="#c22a4a"/></radialGradient>
-        <linearGradient id="cold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b2f8f"/><stop offset=".6" stop-color="#16206a"/><stop offset="1" stop-color="#0d1446"/></linearGradient>
-        <linearGradient id="coldw" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a6be0"/><stop offset="1" stop-color="#1b3aa8"/></linearGradient>
-        <filter id="blur"><feGaussianBlur stdDeviation="7"/></filter>
-      </defs>
-      <g class="hot">
-        <path d="M60 140 L200 40 L340 140 L340 300 L60 300 Z" fill="#5a1658"/>
-        <path d="M60 140 L200 40 L340 140 Z" fill="url(#hot1)"/>
-        <ellipse cx="200" cy="100" rx="90" ry="40" fill="#ffd25a" filter="url(#blur)" opacity=".8"/>
-        <rect x="95" y="175" width="60" height="55" fill="url(#hot2)"/>
-        <rect x="245" y="175" width="60" height="55" fill="url(#hot2)"/>
-        <rect x="175" y="215" width="50" height="85" fill="url(#hot2)"/>
-        <ellipse cx="200" cy="300" rx="150" ry="14" fill="#ff6a2e" filter="url(#blur)" opacity=".7"/>
-        <rect x="64" y="150" width="14" height="145" fill="#d8344c" filter="url(#blur)" opacity=".8"/>
-        <rect x="322" y="150" width="14" height="145" fill="#d8344c" filter="url(#blur)" opacity=".8"/>
-      </g>
-      <g class="cold">
-        <path d="M60 140 L200 40 L340 140 L340 300 L60 300 Z" fill="url(#cold)"/>
-        <path d="M60 140 L200 40 L340 140 Z" fill="#203a9e"/>
-        <rect x="95" y="175" width="60" height="55" fill="url(#coldw)"/>
-        <rect x="245" y="175" width="60" height="55" fill="url(#coldw)"/>
-        <rect x="175" y="215" width="50" height="85" fill="#2552c4"/>
-        <rect x="350" y="262" width="34" height="38" rx="3" fill="#3ea7ff"/><circle cx="367" cy="281" r="11" fill="none" stroke="#bfe6ff" stroke-width="2"/>
-      </g>
-      <g class="trait" fill="none" stroke="rgba(255,255,255,.55)" stroke-width="1.2">
-        <path d="M60 140 L200 40 L340 140 L340 300 L60 300 Z"/><rect x="95" y="175" width="60" height="55"/><rect x="245" y="175" width="60" height="55"/><rect x="175" y="215" width="50" height="85"/>
-      </g>
-      <line class="scan" x1="20" x2="380" y1="0" y2="0"/>
-    </svg>
-    <div class="scale" aria-hidden="true"><span>froid</span><i></i><span>chaud</span></div>
-    <div class="bascule" role="group" aria-label="Comparer">
-      <button type="button" class="on" data-v="0">Avant</button><button type="button" data-v="1">Après DRTI</button>
-    </div>
-    <figcaption>Illustration : une maison vue comme à la caméra thermique.</figcaption>
-  </figure>
 </section>
 
-<section class="band" aria-label="Certifications">
+<section class="band" aria-label="Certifications et prestations">
   <div class="marq"><span>RGE</span><span>Qualit'EnR</span><span>Pompe à chaleur</span><span>Climatisation réversible</span><span>Isolation intérieure et extérieure</span><span>Fenêtres performantes</span><span>Rénovation globale</span><span>RGE</span><span>Qualit'EnR</span><span>Pompe à chaleur</span><span>Climatisation réversible</span><span>Isolation intérieure et extérieure</span><span>Fenêtres performantes</span><span>Rénovation globale</span></div>
 </section>
 
 <section class="chaleur" id="chaleur">
   <div class="wrap">
-    <p class="kick rv">Où part votre chaleur ?</p>
-    <h2 class="rv">Touchez une zone de la maison.</h2>
+    <div class="sh">
+      <p class="kick rv">Où part votre chaleur ?</p>
+      <h2 class="rv">Touchez une zone<br>de la maison.</h2>
+      <p class="sh-t rv">Passez sur la photo : la caméra montre ce que l'œil ne voit pas. Chaque zone ouvre la prestation qui la traite.</p>
+    </div>
     <div class="zones">
-      <div class="maison rv" id="maison">
-        <svg viewBox="0 0 300 260" aria-hidden="true">
-          <path class="z" data-z="toit" d="M30 110 L150 20 L270 110 Z"/>
-          <path class="z" data-z="murs" d="M40 110 H260 V240 H40 Z M70 135 V180 H120 V135 Z M180 135 V180 H230 V135 Z M128 170 V240 H172 V170 Z" fill-rule="evenodd"/>
-          <path class="z" data-z="fenetres" d="M70 135 H120 V180 H70 Z M180 135 H230 V180 H180 Z M128 170 H172 V240 H128 Z"/>
-          <g class="z" data-z="chauffage"><rect x="262" y="200" width="32" height="40" rx="4"/><circle cx="278" cy="220" r="10" fill="none" stroke="#070b18" stroke-width="2"/></g>
-        </svg>
-        <button class="pin" style="left:50%;top:22%" data-z="toit" aria-label="Toit et combles">1</button>
-        <button class="pin" style="left:14%;top:62%" data-z="murs" aria-label="Murs">2</button>
-        <button class="pin" style="left:32%;top:60%" data-z="fenetres" aria-label="Fenêtres et portes">3</button>
-        <button class="pin" style="left:93%;top:78%" data-z="chauffage" aria-label="Chauffage">4</button>
-        <button class="pin" style="left:76%;top:40%" data-z="ete" aria-label="Confort d'été">5</button>
+      <div class="maison rv" id="maison" style="--mx:36%;--my:38%">
+        <img src="img/maison.jpg" alt="Maison en brique au toit d'ardoise, au crépuscule, dans la campagne boulonnaise" width="1600" height="893" loading="lazy">
+        <img class="loupe" src="img/thermique-avant.jpg" alt="" aria-hidden="true" width="1600" height="893" loading="lazy">
+        <span class="anneau" aria-hidden="true"></span>
+        <button class="pin" style="--px:36;--py:38" data-z="toit"><span>Toit et combles</span></button>
+        <button class="pin" style="--px:30;--py:68" data-z="murs"><span>Les murs</span></button>
+        <button class="pin" style="--px:63;--py:66" data-z="fenetres"><span>Fenêtres</span></button>
+        <button class="pin" style="--px:78;--py:77" data-z="chauffage"><span>Chauffage</span></button>
+        <button class="pin" style="--px:50;--py:47" data-z="ete"><span>L'été</span></button>
       </div>
-      <div class="fiche rv" id="fiche" aria-live="polite">
-        <p class="num">01</p><h3>Toit et combles</h3>
-        <p>La chaleur monte : un toit mal isolé, c'est la première fuite. DRTI isole les combles perdus ou aménagés, la toiture et les rampants.</p>
-        <a href="projet.html?z=isolation">Isoler mon toit</a>
+      <div class="onglets" role="tablist" aria-label="Zones de la maison">
+        <button role="tab" data-z="toit" aria-selected="true">Toit</button><button role="tab" data-z="murs">Murs</button><button role="tab" data-z="fenetres">Fenêtres</button><button role="tab" data-z="chauffage">Chauffage</button><button role="tab" data-z="ete">L'été</button>
       </div>
+      <article class="fiche rv" id="fiche" aria-live="polite">
+        <div class="fiche-img"><img id="ficheImg" src="img/combles.jpg" alt="Rouleaux de laine minérale posés entre les chevrons d'un grenier" width="1280" height="1600" loading="lazy"></div>
+        <div class="fiche-t">
+          <p class="num" id="ficheN">Toit et combles</p>
+          <h3 id="ficheH">La première fuite, c'est le haut.</h3>
+          <p id="ficheP">La chaleur monte : un toit mal isolé laisse partir une bonne part de ce que vous payez. DRTI isole les combles perdus ou aménagés, la toiture et les rampants.</p>
+          <a id="ficheA" href="projet.html?z=toit">Isoler mon toit <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
     </div>
   </div>
 </section>
 
 <section class="mot">
   <div class="wrap">
-    <blockquote class="rv">« Ce que je propose, c'est simple : un chantier bien mené, sans sous-traitance, avec une vraie écoute du client. »</blockquote>
-    <p class="sig rv"><b>Christopher Dubois</b>, dirigeant de DRTI</p>
+    <p class="kick rv">Le mot du dirigeant</p>
+    <blockquote class="rv">« Ce que je propose, c'est simple : un chantier bien mené, <em>sans sous-traitance,</em> avec une vraie écoute du client. »</blockquote>
+    <p class="sig rv"><span><b>Christopher Dubois</b>, dirigeant de DRTI</span></p>
   </div>
 </section>
 
 <section class="etapes">
+  <div class="wrap et-g">
+    <figure class="et-img rv"><img src="img/diagnostic.jpg" alt="Un artisan pointe une caméra thermique vers la façade d'une maison en brique, à la tombée de la nuit" width="1100" height="1600" loading="lazy"></figure>
+    <div class="et-t">
+      <p class="kick rv">Un seul interlocuteur</p>
+      <h2 class="rv">De A à Z, sans courir après quatre artisans.</h2>
+      <ol class="ligne">
+        <li class="rv"><span>1</span><div><h3>Le diagnostic</h3><p>Chaque chantier commence chez vous : le logement, l'installation en place, vos habitudes.</p></div></li>
+        <li class="rv"><span>2</span><div><h3>Les aides</h3><p>Le dossier administratif est suivi pour vous, pour accéder aux dispositifs d'aide aux travaux énergétiques.</p></div></li>
+        <li class="rv"><span>3</span><div><h3>Les travaux</h3><p>Tous les corps de métier dans la même équipe : isolation, menuiseries, chauffage.</p></div></li>
+        <li class="rv"><span>4</span><div><h3>La mise en route</h3><p>Un système dimensionné pour votre maison, réglé et expliqué.</p></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="metiers" id="metiers">
   <div class="wrap">
-    <p class="kick rv">Un seul interlocuteur</p>
-    <h2 class="rv">De A à Z, sans courir après quatre artisans.</h2>
-    <ol class="ligne">
-      <li class="rv"><span>01</span><h3>Le diagnostic</h3><p>Chaque chantier commence chez vous : le logement, l'installation en place, vos habitudes.</p></li>
-      <li class="rv"><span>02</span><h3>Les aides</h3><p>Le dossier administratif est suivi pour vous, pour accéder aux dispositifs d'aide aux travaux énergétiques.</p></li>
-      <li class="rv"><span>03</span><h3>Les travaux</h3><p>Tous les corps de métier dans la même équipe : isolation, menuiseries, chauffage.</p></li>
-      <li class="rv"><span>04</span><h3>La mise en route</h3><p>Un système dimensionné pour votre maison, réglé et expliqué.</p></li>
-    </ol>
+    <p class="kick rv">Ce que DRTI pose</p>
+    <h2 class="rv">Tout, par la <em>même équipe.</em></h2>
+  </div>
+  <div class="bento">
+    <a class="cb b1 rv" href="projet.html?z=pac"><img src="img/pompe-a-chaleur.jpg" alt="Unité extérieure de pompe à chaleur contre un mur de brique, un matin de givre" width="1280" height="1600" loading="lazy"><span><b>Pompe à chaleur</b><small>air-eau, air-air, géothermie</small></span></a>
+    <a class="cb b2 rv" href="projet.html?z=clim"><img src="img/clim.jpg" alt="Salon lumineux avec une climatisation murale blanche" width="1280" height="1600" loading="lazy"><span><b>Climatisation réversible</b><small>chaud l'hiver, frais l'été</small></span></a>
+    <a class="cb b3 rv" href="projet.html?z=isolation"><img src="img/combles.jpg" alt="Laine minérale posée dans des combles" width="1280" height="1600" loading="lazy"><span><b>Isolation</b><small>combles, murs, sols</small></span></a>
+    <a class="cb b4 rv" href="projet.html?z=fenetres"><img src="img/fenetres.jpg" alt="Un poseur règle au niveau une fenêtre double vitrage neuve dans un mur de brique" width="1280" height="1600" loading="lazy"><span><b>Fenêtres et portes</b><small>menuiseries performantes</small></span></a>
+    <a class="cb b5 rv" href="projet.html?z=ce"><img src="img/chauffe-eau.jpg" alt="Chauffe-eau thermodynamique blanc dans une buanderie" width="1280" height="1600" loading="lazy"><span><b>Chauffe-eau</b><small>thermodynamique</small></span></a>
+    <a class="cb b6 rv" href="projet.html?z=globale"><img src="img/murs.jpg" alt="Isolation par l'extérieur en cours sur une maison en brique, sous échafaudage" width="1280" height="1600" loading="lazy"><span><b>Rénovation globale</b><small>isolation par l'extérieur, tout le logement</small></span></a>
   </div>
 </section>
 
 <section class="avis" id="avis">
-  <div class="wrap">
-    <p class="kick rv">Ils en parlent</p>
-    <h2 class="rv">Entre Calais et Berck, des maisons plus chaudes.</h2>
-    <div class="carte rv" aria-hidden="true">
-      <i style="--y:6%">Calais</i><i style="--y:16%" class="a">Les Attaques</i><i style="--y:30%" class="a">Wimereux</i><i style="--y:42%">Boulogne-sur-Mer</i><i style="--y:50%" class="a">Saint-Étienne-au-Mont</i><i style="--y:62%" class="b">Samer</i><i style="--y:94%">Berck</i>
+  <div class="wrap av-g">
+    <div class="av-h">
+      <p class="kick rv">Ils en parlent</p>
+      <h2 class="rv">Entre Calais et Berck, des maisons plus chaudes.</h2>
+      <div class="cote rv" aria-hidden="true">
+        <i style="--y:2%">Calais</i><i style="--y:13%" class="a">Les Attaques</i><i style="--y:30%" class="a">Wimereux</i><i style="--y:42%">Boulogne-sur-Mer</i><i style="--y:52%" class="a">Saint-Étienne-au-Mont</i><i style="--y:64%" class="b">Samer · DRTI</i><i style="--y:96%">Berck</i>
+      </div>
     </div>
     <div class="cartes">
-      <figure class="rv"><blockquote>« Entreprise super sérieuse, un vrai partenaire pour votre projet. Le moindre imprévu est assumé par l'entreprise. Le patron est investi et réalise régulièrement des points d'avancement du projet. »</blockquote><figcaption>Raynald V., Wimereux · aménagement d'un grenier avec isolation · octobre 2026</figcaption></figure>
-      <figure class="rv"><blockquote>« Entreprise sérieuse, soignée, réactive, à l'écoute des clients et qui gère les dossiers d'aide, je recommande. »</blockquote><figcaption>David D., Saint-Étienne-au-Mont · pompe à chaleur · août 2026</figcaption></figure>
-      <figure class="rv"><blockquote>« Pas de tracas administratifs, le commercial gère tous les papiers, l'équipe technique qui monte la pompe à chaleur, très efficace, travail soigné. »</blockquote><figcaption>Christine L., Les Attaques · pompe à chaleur · juillet 2026</figcaption></figure>
-      <figure class="rv"><blockquote>« Entreprise sérieuse et à l'écoute du client. Travail de qualité, je recommande ! »</blockquote><figcaption>Avis Google · avril 2025</figcaption></figure>
+      <figure class="rv"><blockquote>« Entreprise super sérieuse, un vrai partenaire pour votre projet. Le moindre imprévu est assumé par l'entreprise. Le patron est investi et réalise régulièrement des points d'avancement du projet. Nous sommes ravis et recommandons vivement cette entreprise. »</blockquote><figcaption><b>Raynald V., Wimereux</b>aménagement d'un grenier avec isolation · octobre 2026</figcaption></figure>
+      <figure class="rv"><blockquote>« Entreprise sérieuse, soignée, réactive, à l'écoute des clients et qui gère les dossiers d'aide, je recommande. »</blockquote><figcaption><b>David D., Saint-Étienne-au-Mont</b>pompe à chaleur · août 2026</figcaption></figure>
+      <figure class="rv"><blockquote>« Pas de tracas administratifs, le commercial gère tous les papiers, l'équipe technique qui monte la pompe à chaleur, très efficace, travail soigné. »</blockquote><figcaption><b>Christine L., Les Attaques</b>pompe à chaleur · juillet 2026</figcaption></figure>
+      <figure class="rv"><blockquote>« Entreprise sérieuse et à l'écoute du client. Travail de qualité, je recommande ! »</blockquote><figcaption><b>Avis Google</b>avril 2025</figcaption></figure>
+      <p class="src rv">Avis contrôlés Plus que pro publiés sur drti-renovation.fr, et fiche Google de DRTI.</p>
     </div>
-    <p class="src rv">Avis contrôlés Plus que pro publiés sur drti-renovation.fr, et fiche Google de DRTI.</p>
   </div>
 </section>
 
 <section class="fin">
+  <img src="img/maison.jpg" alt="" aria-hidden="true" width="1600" height="893" loading="lazy">
   <div class="wrap">
-    <h2 class="rv">On commence par<br><em>votre maison ?</em></h2>
-    <p class="rv">Dites-nous ce que vous voulez améliorer : on vous rappelle pour en parler.</p>
+    <h2 class="rv">On commence par<br><em>votre maison ?</em></h2>
+    <p class="rv">Dites-nous ce que vous voulez améliorer : on vous rappelle pour en parler.</p>
     <div class="cta rv"><a class="btn" href="projet.html">Décrire mon projet</a><a class="btn ghost" href="tel:+33669261584">06 69 26 15 84</a></div>
   </div>
 </section>
@@ -150,11 +159,11 @@
 <footer class="ft">
   <div class="wrap">
     <p><b>DRTI</b>, Démolition Rénovation Travaux Isolation · SAS, 1399 rue de Neufchâtel, 62830 Samer · <a href="tel:+33669261584">06 69 26 15 84</a> · <a href="mailto:drticontact@gmail.com">drticontact@gmail.com</a></p>
-    <p>Intervention dans un rayon de 40 km entre Calais et Berck. Certifications RGE et Qualit'EnR.</p>
-    <p>Maison thermique : illustration. Avis : Plus que pro et Google. Site réalisé par <a href="https://www.tempoagency.fr" target="_blank" rel="noopener">TEMPO</a>.</p>
+    <p>Intervention dans un rayon de 40 km entre Calais et Berck. Certifications RGE et Qualit'EnR. Avis : Plus que pro et Google. Site réalisé par <a href="https://www.tempoagency.fr" target="_blank" rel="noopener">TEMPO</a>.</p>
+    <p class="ill">Images d'illustration.</p>
   </div>
 </footer>
-<div class="tempo"><span>Maquette proposée par TEMPO</span><a href="https://www.tempoagency.fr/demo" target="_blank" rel="noopener">Ce site vous plaît ? Parlons-en</a></div>
+<div class="tempo"><span>Maquette proposée par TEMPO</span><a href="https://www.tempoagency.fr/demo" target="_blank" rel="noopener">Ce site vous plaît ? Parlons-en</a></div>
 <script src="site.js" defer></script>
 <script src="../assets/suivi.js" defer></script>
 </body>
