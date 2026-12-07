@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="fr" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Demander un devis · Nico Fermetures, Lespinoy</title>
+<meta name="theme-color" content="#0f8f98">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.className="js"</script>
+</head>
+<body class="p-devis">
+<header class="hd">
+  <a class="lg" href="index.html" aria-label="Nico Fermetures, accueil"><span class="lg-m" aria-hidden="true"><i></i><i></i></span><span><b>Nico</b> Fermetures</span></a>
+  <nav id="nav" aria-label="Menu principal">
+    <a href="index.html">Accueil</a><a href="index.html#produits">Produits</a><a href="index.html#chantiers">Chantiers</a><a href="devis.html" aria-current="page">Devis</a>
+  </nav>
+  <a class="tel" href="tel:+33677637998">06 77 63 79 98</a>
+  <button class="mb" id="mb" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i></i></button>
+</header>
+
+<main class="dv">
+  <div class="wrap dv-g">
+    <form class="dv-f" id="dv" onsubmit="return false">
+      <p class="kick"><span class="pt"></span>Votre devis</p>
+      <h1>Trois questions,<br><span class="tq">pas une de plus.</span></h1>
+
+      <fieldset><legend><span>1</span>Qu'est-ce qu'on pose ?</legend>
+        <div class="choix">
+          <label><input type="checkbox" name="q" value="des fenêtres" checked><span>Fenêtres</span></label>
+          <label><input type="checkbox" name="q" value="une porte d'entrée"><span>Porte d'entrée</span></label>
+          <label><input type="checkbox" name="q" value="une porte de garage"><span>Porte de garage</span></label>
+          <label><input type="checkbox" name="q" value="un portail"><span>Portail</span></label>
+          <label><input type="checkbox" name="q" value="du bardage"><span>Bardage</span></label>
+          <label><input type="checkbox" name="q" value="un aménagement"><span>Autre aménagement</span></label>
+        </div>
+      </fieldset>
+
+      <fieldset><legend><span>2</span>Neuf ou remplacement ?</legend>
+        <div class="choix">
+          <label><input type="radio" name="t" value="en remplacement" checked><span>Je remplace l'existant</span></label>
+          <label><input type="radio" name="t" value="en construction neuve"><span>Construction neuve</span></label>
+          <label><input type="radio" name="t" value="pour une commune ou une entreprise"><span>Commune / entreprise</span></label>
+        </div>
+      </fieldset>
+
+      <fieldset><legend><span>3</span>Où et qui ?</legend>
+        <div class="champs">
+          <label><small>Commune</small><input id="ville" type="text" placeholder="Montreuil, Hesdin, Berck…"></label>
+          <label><small>Votre nom</small><input id="nom" type="text" placeholder="Nom et prénom"></label>
+        </div>
+      </fieldset>
+    </form>
+
+    <aside class="recap">
+      <div class="bulle">
+        <p class="bulle-h"><span class="lg-m" aria-hidden="true"><i></i><i></i></span>À Nicolas · Nico Fermetures</p>
+        <p id="msg"></p>
+      </div>
+      <div class="cta"><a class="btn" id="sms" href="#">Envoyer par SMS</a><a class="btn ghost" id="mail" href="#">Par e-mail</a></div>
+      <p class="petit">Le message s'ouvre dans votre téléphone ou votre messagerie : rien n'est envoyé sans vous.</p>
+      <figure><img src="img/garage-anthracite.jpg" alt="Porte de garage anthracite posée par Nico Fermetures" loading="lazy" width="985" height="817"></figure>
+    </aside>
+  </div>
+</main>
+
+<footer class="ft">
+  <div class="wrap ft-g">
+    <div><p class="ft-n"><b>Nico</b> Fermetures</p><p>SAS · 26 route Nationale, 62990 Lespinoy</p></div>
+    <div><a href="tel:+33677637998">06 77 63 79 98</a><br><a href="mailto:sasnicofermetures@gmail.com">sasnicofermetures@gmail.com</a></div>
+    <div><p>Site réalisé par <a href="https://www.tempoagency.fr" target="_blank" rel="noopener">TEMPO</a>.</p><p>Photos de chantiers publiées par Nico Fermetures.</p></div>
+  </div>
+</footer>
+<div class="tempo"><span>Maquette proposée par TEMPO</span><a href="https://www.tempoagency.fr/demo" target="_blank" rel="noopener">Ce site vous plaît ? Parlons-en</a></div>
+<script src="site.js" defer></script>
+<script src="../assets/suivi.js" defer></script>
+</body>
+</html>
