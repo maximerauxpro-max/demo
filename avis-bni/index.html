@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Avis Google entre membres · BNI Le Touquet</title>
+<meta name="description" content="12 fiches Google, un bouton par membre : 10 minutes pour se laisser un avis entre membres du groupe.">
+<meta property="og:title" content="Avis Google entre membres · BNI Le Touquet">
+<meta property="og:description" content="12 fiches, un bouton par membre. 10 minutes, un beau cadeau de Noël.">
+<meta property="og:type" content="website">
+<style>
+:root { --fond:#f5efe6; --carte:#fffdf9; --encre:#1d1a17; --doux:#6b625a; --trait:#e3d9cb; --rouge:#b5121b; --rouge-f:#8f0d15; --vert:#2f6b3f; }
+* { box-sizing:border-box; }
+html { -webkit-text-size-adjust:100%; }
+body { margin:0; background:var(--fond); color:var(--encre); font:17px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; }
+.page { max-width:680px; margin:0 auto; padding:28px 18px 56px; }
+.sur { margin:0 0 14px; font-size:13px; letter-spacing:.14em; text-transform:uppercase; color:var(--rouge); font-weight:700; }
+h1 { margin:0 0 16px; font:700 34px/1.12 "Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif; letter-spacing:-.01em; text-wrap:balance; }
+.intro { margin:0 0 10px; color:#3a342e; }
+.intro strong { color:var(--encre); }
+.conseil { margin:0 0 26px; color:var(--doux); font-size:15.5px; }
+.avance { position:sticky; top:0; z-index:2; margin:0 -18px 18px; padding:12px 18px; background:rgba(245,239,230,.94); backdrop-filter:blur(8px); -webkit-backdrop-filter:blur(8px); border-bottom:1px solid var(--trait); }
+.avance p { margin:0 0 7px; font-size:14.5px; font-weight:600; }
+.avance p span { color:var(--rouge); }
+.barre { height:6px; border-radius:6px; background:var(--trait); overflow:hidden; }
+.barre i { display:block; height:100%; width:0; background:var(--rouge); border-radius:6px; transition:width .35s ease; }
+ol { list-style:none; margin:0; padding:0; display:grid; gap:10px; }
+.fiche { display:grid; grid-template-columns:auto 1fr; grid-template-areas:"num qui" "btn btn" "fait fait"; gap:10px 14px; align-items:center; padding:16px; background:var(--carte); border:1px solid var(--trait); border-radius:14px; transition:border-color .2s, opacity .2s; }
+.num { grid-area:num; font:700 15px/1 "Iowan Old Style",Georgia,serif; color:var(--rouge); width:26px; }
+.qui { grid-area:qui; min-width:0; }
+.qui h2 { margin:0 0 2px; font:700 19px/1.25 "Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif; }
+.qui p { margin:0; font-size:14.5px; color:var(--doux); }
+.btn { grid-area:btn; display:block; text-align:center; padding:13px 16px; border-radius:10px; background:var(--rouge); color:#fff; font-weight:700; text-decoration:none; }
+.btn:hover { background:var(--rouge-f); }
+.btn:focus-visible, .fait input:focus-visible { outline:3px solid var(--encre); outline-offset:2px; }
+.fait { grid-area:fait; display:flex; align-items:center; gap:8px; font-size:14.5px; color:var(--doux); cursor:pointer; justify-self:start; padding:2px 0; }
+.fait input { width:20px; height:20px; accent-color:var(--vert); margin:0; }
+.fiche.ok { border-color:#bcd3c1; background:#f7fbf6; }
+.fiche.ok .btn { background:transparent; color:var(--vert); box-shadow:inset 0 0 0 1.5px #bcd3c1; }
+.fiche.ok .fait { color:var(--vert); font-weight:600; }
+.suite { margin:30px 0 0; padding:18px; border:1px dashed #cdbfae; border-radius:14px; }
+.suite h2 { margin:0 0 8px; font:700 18px/1.25 "Iowan Old Style",Georgia,serif; }
+.suite ul { margin:0; padding-left:18px; color:#3a342e; font-size:15.5px; }
+.suite li + li { margin-top:4px; }
+footer { margin-top:30px; font-size:13.5px; color:var(--doux); }
+footer p { margin:0 0 6px; }
+.vh { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+@media (min-width:600px) {
+  .page { padding-top:56px; }
+  h1 { font-size:44px; }
+  .fiche { grid-template-columns:auto 1fr auto auto; grid-template-areas:"num qui fait btn"; padding:16px 18px; }
+  .btn { padding:11px 18px; white-space:nowrap; }
+  .avance { margin:0 0 18px; padding:12px 0; }
+}
+@media (prefers-reduced-motion:reduce) { * { transition:none !important; } }
+</style>
+</head>
+<body>
+<main class="page">
+  <p class="sur">BNI Le Touquet · Noël 2026</p>
+  <h1>12 avis Google, 10 minutes, un beau cadeau entre membres</h1>
+  <p class="intro">À la demande de Nathalie : chacun laisse <strong>un avis sincère</strong> sur la fiche Google de chaque membre. Chaque bouton ouvre directement la fenêtre d'avis.</p>
+  <p class="conseil">Quelques mots personnels valent mieux que cinq étoiles sans texte.</p>
+
+  <div class="avance" aria-live="polite">
+    <p><span id="nb">0</span> sur 12 faits</p>
+    <div class="barre"><i id="barre"></i></div>
+  </div>
+
+  <ol>
+      <li class="fiche" data-id="ChIJtRhyxFdQPSQR1QgV9IKtElg">
+        <span class="num">01</span>
+        <div class="qui">
+          <h2>Jardin et Bois du Nord</h2>
+          <p>Nathalie · Paysagiste · Gouy-Saint-André</p>
+        </div>
+        <a class="btn" href="https://search.google.com/local/writereview?placeid=ChIJtRhyxFdQPSQR1QgV9IKtElg" target="_blank" rel="noopener">Laisser un avis<span class="vh"> sur Jardin et Bois du Nord</span></a>
+        <label class="fait"><input type="checkbox"> <span>Fait</span></label>
+      </li>
+      <li class="fiche" data-id="ChIJ2X-uk69K3EcR2AJTL_IbuwQ">
+        <span class="num">02</span>
+        <div class="qui">
+          <h2>EGAM</h2>
+          <p>Katia · Électricité · Cucq</p>
+        </div>
+        <a class="btn" href="https://search.google.com/local/writereview?placeid=ChIJ2X-uk69K3EcR2AJTL_IbuwQ" target="_blank" rel="noopener">Laisser un avis<span class="vh"> sur EGAM</span></a>
+        <label class="fait"><input type="checkbox"> <span>Fait</span></label>
+      </li>
+      <li class="fiche" data-id="ChIJ3QsR5nrQ3UcRic5uS2W5zsw">
+        <span class="num">03</span>
+        <div class="qui">
+          <h2>Menuiserie Nouvelle Touquettoise</h2>
+          <p>Vincent · Menuiserie · Le Touquet</p>
+        </div>
+        <a class="btn" href="https://search.google.com/local/writereview?placeid=ChIJ3QsR5nrQ3UcRic5uS2W5zsw" target="_blank" rel="noopener">Laisser un avis<span class="vh"> sur Menuiserie Nouvelle Touquettoise</span></a>
+        <label class="fait"><input type="checkbox"> <span>Fait</span></label>
+      </li>
+      <li class="fiche" data-id="ChIJIdXX7tXR3UcR0RGl1qshRKA">
+        <span class="num">04</span>
+        <div class="qui">
+          <h2>SECB</h2>
+          <p>Stéphanie · Expertise comptable · Étaples</p>
+        </div>
+        <a class="btn" href="https://search.google.com/local/writereview?placeid=ChIJIdXX7tXR3UcR0RGl1qshRKA" target="_blank" rel="noopener">Laisser un avis<span class="vh"> sur SECB</span></a>
+        <label class="fait"><input type="checkbox"> <span>Fait</span></label>
+      </li>
+      <li class="fiche" data-id="ChIJwaNRIEIs3EcRQeiemxBuv5Y">
+        <span class="num">05</span>
+        <div class="qui">
+          <h2>Corbec Noveclair</h2>
+          <p>Sébastien · Enseignes · Saint-Martin-Boulogne</p>
+        </div>
+        <a class="btn" href="https://search.google.com/local/writereview?placeid=ChIJwaNRIEIs3EcRQeiemxBuv5Y" target="_blank" rel="noopener">Laisser un avis<span class="vh"> sur Corbec Noveclair</span></a>
+        <label class="fait"><input type="checkbox"> <span>Fait</span></label>
+      </li>
+      <li class="fiche" data-id="ChIJbe13Weks3EcRUmsOQsI4haI">
+        <span class="num">06</span>
+        <div class="qui">
+          <h2>Infinity Publicité</h2>
+          <p>Sébastien · Publicité et marquage · Saint-Martin-Boulogne</p>
+        </div>
+        <a class="btn" href="https://search.google.com/local/writereview?placeid=ChIJbe13Weks3EcRUmsOQsI4haI" target="_blank" rel="noopener">Laisser un avis<span class="vh"> sur Infinity Publicité</span></a>
+        <label class="fait"><input type="checkbox"> <span>Fait</span></label>
+      </li>
+      <li class="fiche" data-id="ChIJq2qC_O_A3UcRTuYgNcovKfQ">
+        <span class="num">07</span>
+        <div class="qui">
+          <h2>Élite Peinture</h2>
+          <p>Heidi · Peinture en bâtiment · Maintenay</p>
+        </div>
+        <a class="btn" href="https://search.google.com/local/writereview?placeid=ChIJq2qC_O_A3UcRTuYgNcovKfQ" target="_blank" rel="noopener">Laisser un avis<span class="vh"> sur Élite Peinture</span></a>
+        <label class="fait"><input type="checkbox"> <span>Fait</span></label>
+      </li>
+      <li class="fiche" data-id="ChIJXfKUCo7a3UcRAPbKG7ub_NY">
+        <span class="num">08</span>
+        <div class="qui">
+          <h2>Littoral Décoration</h2>
+          <p>Frédéric · Peintures et décoration · Cucq</p>
+        </div>
+        <a class="btn" href="https://search.google.com/local/writereview?placeid=ChIJXfKUCo7a3UcRAPbKG7ub_NY" target="_blank" rel="noopener">Laisser un avis<span class="vh"> sur Littoral Décoration</span></a>
+        <label class="fait"><input type="checkbox"> <span>Fait</span></label>
+      </li>
+      <li class="fiche" data-id="ChIJCSNueiS33UcRZmRiLkepgrU">
+        <span class="num">09</span>
+        <div class="qui">
+          <h2>JLH Travaux</h2>
+          <p>Jean-Luc · Travaux · Maninghem</p>
+        </div>
+        <a class="btn" href="https://search.google.com/local/writereview?placeid=ChIJCSNueiS33UcRZmRiLkepgrU" target="_blank" rel="noopener">Laisser un avis<span class="vh"> sur JLH Travaux</span></a>
+        <label class="fait"><input type="checkbox"> <span>Fait</span></label>
+      </li>
+      <li class="fiche" data-id="ChIJ71ALOl7T3UcRbDTNGOdeDHI">
+        <span class="num">10</span>
+        <div class="qui">
+          <h2>Fred&#x27;eau Energie</h2>
+          <p>Philippe · Plomberie · Neufchâtel-Hardelot</p>
+        </div>
+        <a class="btn" href="https://search.google.com/local/writereview?placeid=ChIJ71ALOl7T3UcRbDTNGOdeDHI" target="_blank" rel="noopener">Laisser un avis<span class="vh"> sur Fred&#x27;eau Energie</span></a>
+        <label class="fait"><input type="checkbox"> <span>Fait</span></label>
+      </li>
+      <li class="fiche" data-id="ChIJNUYBkVos3EcRmhk2ieWjrac">
+        <span class="num">11</span>
+        <div class="qui">
+          <h2>Swiss Life</h2>
+          <p>Alexandre · Assurances · Boulogne-sur-Mer</p>
+        </div>
+        <a class="btn" href="https://search.google.com/local/writereview?placeid=ChIJNUYBkVos3EcRmhk2ieWjrac" target="_blank" rel="noopener">Laisser un avis<span class="vh"> sur Swiss Life</span></a>
+        <label class="fait"><input type="checkbox"> <span>Fait</span></label>
+      </li>
+      <li class="fiche" data-id="ChIJM_5HTOXR3UcR8744TSIe22A">
+        <span class="num">12</span>
+        <div class="qui">
+          <h2>TEMPO</h2>
+          <p>Maxime · Sites internet et IA · Étaples</p>
+        </div>
+        <a class="btn" href="https://search.google.com/local/writereview?placeid=ChIJM_5HTOXR3UcR8744TSIe22A" target="_blank" rel="noopener">Laisser un avis<span class="vh"> sur TEMPO</span></a>
+        <label class="fait"><input type="checkbox"> <span>Fait</span></label>
+      </li>
+  </ol>
+
+  <section class="suite">
+    <h2>Bientôt sur cette page</h2>
+    <ul>
+      <li><strong>CGR Habitat</strong> (Gaëtan) : fiche Google en cours de validation.</li>
+      <li><strong>Atelier Intérieur</strong> (Damien) : lien à venir.</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>Les cases cochées restent sur votre appareil : rien n'est enregistré ailleurs.</p>
+    <p>Page préparée par Maxime (TEMPO) pour les membres du groupe.</p>
+  </footer>
+</main>
+<script>
+(function () {
+  var CLE = 'bni-avis-faits', total = 12, faits = {};
+  try { faits = JSON.parse(localStorage.getItem(CLE) || '{}') || {}; } catch (e) {}
+  var fiches = [].slice.call(document.querySelectorAll('.fiche'));
+  function garder() { try { localStorage.setItem(CLE, JSON.stringify(faits)); } catch (e) {} }
+  function afficher() {
+    var nb = 0;
+    fiches.forEach(function (f) {
+      var ok = !!faits[f.dataset.id];
+      f.classList.toggle('ok', ok);
+      f.querySelector('input').checked = ok;
+      if (ok) nb++;
+    });
+    document.getElementById('nb').textContent = nb;
+    document.getElementById('barre').style.width = (100 * nb / total) + '%';
+  }
+  fiches.forEach(function (f) {
+    var id = f.dataset.id;
+    f.querySelector('input').addEventListener('change', function () {
+      if (this.checked) faits[id] = 1; else delete faits[id];
+      garder(); afficher();
+    });
+    f.querySelector('.btn').addEventListener('click', function () {
+      faits[id] = 1; garder(); setTimeout(afficher, 400);
+    });
+  });
+  afficher();
+})();
+</script>
+</body>
+</html>
