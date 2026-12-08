@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="fr" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Votre escalier sur mesure, Lavogez</title>
+<meta name="theme-color" content="#1c1a17">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&family=Newsreader:ital,opsz,wght@1,6..72,300..500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.className="js"</script>
+</head>
+<body class="p-esc">
+<header class="hd">
+  <a class="lg" href="index.html" aria-label="Lavogez, accueil"><b>LAVOGEZ</b><small>Escaliers &amp; menuiseries · depuis 1981</small></a>
+  <nav id="nav" aria-label="Menu principal">
+    <a href="index.html">Accueil</a><a href="index.html#ateliers">Nos ateliers</a><a href="index.html#escaliers">Escaliers</a><a href="escalier.html" aria-current="page">Votre escalier</a><a href="index.html#contact">Contact</a>
+  </nav>
+  <a class="tel" href="tel:+33321819186"><span class="t-l">03 21 81 91 86</span><span class="t-c">Appeler</span></a>
+  <button class="mb" id="mb" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i></i></button>
+</header>
+
+<main>
+<section class="esc-top">
+  <div class="wrap">
+    <p class="kick">Votre escalier</p>
+    <h1 class="h-page">Quatre questions,<br><em>et les bonnes cotes.</em></h1>
+    <p class="lead2">Choisissez la forme, la matière, notez deux ou trois mesures : votre demande nous arrive complète, et le devis va plus vite.</p>
+  </div>
+</section>
+
+<section class="config">
+  <div class="wrap cf-g">
+    <form id="cfg" onsubmit="return false">
+      <fieldset class="q rv">
+        <legend><b>1</b> La forme</legend>
+        <div class="choix formes">
+          <label><input type="radio" name="forme" value="droit" checked><span><svg viewBox="0 0 60 60" aria-hidden="true"><path d="M20 6h20v48H20z"/><path d="M20 14h20M20 22h20M20 30h20M20 38h20M20 46h20"/></svg>Droit</span></label>
+          <label><input type="radio" name="forme" value="quart tournant"><span><svg viewBox="0 0 60 60" aria-hidden="true"><path d="M10 6h16v34h28v14H10z"/><path d="M10 14h16M10 22h16M10 30h16M26 40l-16 14M26 40v14M34 40v14M42 40v14"/></svg>Quart tournant</span></label>
+          <label><input type="radio" name="forme" value="demi-tour"><span><svg viewBox="0 0 60 60" aria-hidden="true"><path d="M6 6h18v48H6zM36 6h18v48H36zM24 40h12v14H24z"/><path d="M6 14h18M6 22h18M6 30h18M36 14h18M36 22h18M36 30h18"/></svg>Demi-tour</span></label>
+          <label><input type="radio" name="forme" value="à définir ensemble"><span><svg viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="30" r="22"/><path d="M24 24a6 6 0 1 1 8 6c-2 1-2 3-2 5M30 42v1"/></svg>À définir</span></label>
+        </div>
+      </fieldset>
+      <fieldset class="q rv">
+        <legend><b>2</b> La matière</legend>
+        <div class="choix puces">
+          <label><input type="radio" name="mat" value="tout bois" checked><span>Tout bois</span></label>
+          <label><input type="radio" name="mat" value="bois et métal"><span>Bois et métal</span></label>
+          <label><input type="radio" name="mat" value="je ne sais pas encore"><span>Je ne sais pas encore</span></label>
+        </div>
+      </fieldset>
+      <fieldset class="q rv">
+        <legend><b>3</b> Vos cotes <small>(si vous les avez)</small></legend>
+        <div class="cotes">
+          <label><small>Hauteur à monter, sol fini à sol fini</small><span class="u"><input id="h" inputmode="numeric" placeholder="ex. 270"><i>cm</i></span></label>
+          <label><small>Trémie : longueur</small><span class="u"><input id="tl" inputmode="numeric" placeholder="ex. 300"><i>cm</i></span></label>
+          <label><small>Trémie : largeur</small><span class="u"><input id="tw" inputmode="numeric" placeholder="ex. 90"><i>cm</i></span></label>
+        </div>
+      </fieldset>
+      <fieldset class="q rv">
+        <legend><b>4</b> Où et qui ?</legend>
+        <div class="cotes">
+          <label><small>Commune du chantier</small><input id="ville" type="text" placeholder="Montreuil, Desvres, Saint-Omer…"></label>
+          <label><small>Votre nom</small><input id="nom" type="text" placeholder="Nom et prénom"></label>
+        </div>
+      </fieldset>
+    </form>
+
+    <aside class="recap rv" aria-live="polite">
+      <p class="kick">Votre demande</p>
+      <figure class="plan"><svg viewBox="0 0 200 200" id="plan" aria-hidden="true"></svg></figure>
+      <pre id="txt"></pre>
+      <a class="btn" id="envoi" href="#">Envoyer par e-mail</a>
+      <a class="btn ghost" href="tel:+33321819186">Ou appeler le 03 21 81 91 86</a>
+      <p class="petit">Le message s'ouvre dans votre messagerie : rien n'est envoyé sans vous.</p>
+    </aside>
+  </div>
+</section>
+
+<section class="photos-mini">
+  <div class="wrap pm-g">
+    <figure class="rv"><img src="img/escalier-courbe.jpg" alt="Escalier courbe en bois clair" loading="lazy" width="757" height="1600"></figure>
+    <figure class="rv"><img src="img/marches-led.jpg" alt="Escalier à marches suspendues éclairées" loading="lazy" width="757" height="1600"></figure>
+    <figure class="rv"><img src="img/escalier-fer.jpg" alt="Escalier bois et fer forgé" loading="lazy" width="757" height="1600"></figure>
+  </div>
+</section>
+</main>
+
+<footer class="ft">
+  <div class="wrap ft-b">
+    <p><b>Lavogez</b> · SAS · 34 route de la Roque, 62650 Preures · Site réalisé par <a href="https://www.tempoagency.fr" target="_blank" rel="noopener">TEMPO</a>.</p>
+    <p class="ill">Photos : réalisations publiées par Lavogez. Schémas indicatifs.</p>
+  </div>
+</footer>
+<div class="tempo"><span>Maquette proposée par TEMPO</span><a href="https://www.tempoagency.fr/demo" target="_blank" rel="noopener">Ce site vous plaît ? Parlons-en</a></div>
+<script src="site.js" defer></script>
+<script src="../assets/suivi.js" defer></script>
+</body>
+</html>

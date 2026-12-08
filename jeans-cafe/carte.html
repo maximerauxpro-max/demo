@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="fr" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>La carte, Jean's Café, Le Touquet</title>
+<meta name="theme-color" content="#1b1310">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..600&family=Jost:wght@300..600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.className="js"</script>
+</head>
+<body class="p-carte">
+<header class="hd plein" id="hd">
+  <a class="lg" href="index.html" aria-label="Jean's Café, accueil"><b>Jean's Café</b><small>Le Touquet-Paris-Plage</small></a>
+  <nav id="nav" aria-label="Menu principal">
+    <a href="index.html">Accueil</a><a href="index.html#lieu">Le lieu</a><a href="carte.html" aria-current="page">La carte</a><a href="index.html#bar">Le bar</a><a href="index.html#venir">Venir</a>
+  </nav>
+  <a class="resa" href="https://app.overfull.fr/booking-v2?key_id=zrug5NSQW8B&amp;source=Web" target="_blank" rel="noopener">Réserver</a>
+  <button class="mb" id="mb" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i></i></button>
+</header>
+
+<main class="carte">
+  <div class="wrap">
+    <header class="ca-h">
+      <p class="sur">Tout est fait maison</p>
+      <h1>La carte</h1>
+      <p>Prix nets TTC, service inclus. Quelques produits peuvent parfois manquer : la carte suit les saisons.</p>
+    </header>
+
+    <div class="tabs" role="tablist" aria-label="Rubriques">
+      <button role="tab" aria-selected="true" aria-controls="entrees" id="t-entrees">Entrées</button>
+      <button role="tab" aria-selected="false" aria-controls="terre" id="t-terre">Côté terre</button>
+      <button role="tab" aria-selected="false" aria-controls="mer" id="t-mer">Côté mer</button>
+      <button role="tab" aria-selected="false" aria-controls="moules" id="t-moules">Moules</button>
+      <button role="tab" aria-selected="false" aria-controls="pizzas" id="t-pizzas">Pizzas</button>
+      <button role="tab" aria-selected="false" aria-controls="desserts" id="t-desserts">Desserts</button>
+    </div>
+
+    <div class="panneaux">
+      <section class="pan on" id="entrees" role="tabpanel" aria-labelledby="t-entrees">
+        <ul class="menu">
+          <li><b>Escargots gris au beurre ail et persil</b><span>12 € · 23 €</span><small>6 ou 12 pièces</small></li>
+          <li><b>Œuf mayo</b><span>9,50 €</span></li>
+          <li><b>Houmous chorizo</b><span>9,50 €</span><small>Pain pita maison</small></li>
+          <li><b>Potatoes maison au cheddar</b><span>10,50 €</span><small>Oignons frits et bacon croustillant</small></li>
+          <li><b>Friture d'encornets géants</b><span>16 €</span><small>Sauce tartare</small></li>
+          <li><b>Ceviche de daurade</b><span>16 €</span><small>Mangue et avocat, lait de coco, piment végétarien</small></li>
+          <li><b>Planche de charcuterie ibérique</b><span>22 €</span><small>Serrano, chorizo, lomo, fuet</small></li>
+          <li><b>Planche ibérique et fromages</b><span>25 €</span></li>
+        </ul>
+      </section>
+      <section class="pan" id="terre" role="tabpanel" aria-labelledby="t-terre">
+        <ul class="menu">
+          <li><b>Pièce de bœuf</b><span>29 €</span><small>Sauce poivre aux 5 baies, frites</small></li>
+          <li><b>Cordon bleu 2.0</b><span>28 €</span><small>Poulet pané au jambon à l'os et serrano, sauce cheddar</small></li>
+          <li><b>Filet de poulet « Hauts-de-France »</b><span>26 €</span><small>Mousseline potimarron, carottes glacées, crème de foie gras</small></li>
+          <li><b>Tartine pain brioché</b><span>26 €</span><small>Effiloché de bœuf, oignons confits, champignons de Paris</small></li>
+          <li><b>Travers de porc</b><span>24 €</span><small>Ribs caramélisés sauce BBQ, potatoes maison</small></li>
+          <li><b>Tartare de bœuf bistrot</b><span>22 €</span></li>
+          <li><b>Cheddar Burger &amp; frites</b><span>22 €</span><small>Bun brioché, lard grillé, sauce secrète du chef</small></li>
+          <li><b>Welsh simple · complet</b><span>20 € · 21 €</span><small>Cheddar fondu sur pain toasté imbibé à la bière</small></li>
+        </ul>
+      </section>
+      <section class="pan" id="mer" role="tabpanel" aria-labelledby="t-mer">
+        <ul class="menu">
+          <li><b>Gravlax de saumon</b><span>28 €</span><small>Houmous à la betterave, crème raifort-yuzu</small></li>
+          <li><b>Friture d'encornets géants</b><span>28 €</span><small>Sauce tartare, frites ou salade verte</small></li>
+          <li><b>Ceviche de daurade</b><span>26 €</span></li>
+          <li><b>Gambas à la plancha</b><span>26 €</span><small>Risotto crémeux au parmesan</small></li>
+          <li><b>Filet de daurade</b><span>26 €</span><small>Mousseline potimarron, émulsion bisque de crevettes</small></li>
+          <li><b>Pain brioché au saumon fumé</b><span>24 €</span><small>Saumon fumé maison, avocat, œuf poché, sauce hollandaise</small></li>
+        </ul>
+      </section>
+      <section class="pan" id="moules" role="tabpanel" aria-labelledby="t-moules">
+        <p class="intro">Moules de bouchot du Mont Saint-Frieux, Côte d'Opale. Servies avec frites ou salade verte en plat.</p>
+        <ul class="menu">
+          <li><b>À la marinière</b><span>11 € · 20 €</span><small>Entrée · plat</small></li>
+          <li><b>À la crème</b><span>13 € · 22 €</span><small>Entrée · plat</small></li>
+        </ul>
+      </section>
+      <section class="pan" id="pizzas" role="tabpanel" aria-labelledby="t-pizzas">
+        <p class="intro">Pâte fine maison.</p>
+        <ul class="menu">
+          <li><b>Margherita</b><span>12,90 €</span></li>
+          <li><b>Regina</b><span>14,90 €</span></li>
+          <li><b>Andalouse</b><span>18,50 €</span><small>Chorizo, merguez, poivrons, oignons</small></li>
+          <li><b>Veggie</b><span>18,50 €</span></li>
+          <li><b>4 fromages</b><span>18,60 €</span></li>
+          <li><b>Dahu</b><span>19 €</span><small>Base crème, serrano, pesto, câpres, tomates confites</small></li>
+          <li><b>Nordique</b><span>19,50 €</span><small>Saumon fumé maison, chèvre, oignons</small></li>
+        </ul>
+      </section>
+      <section class="pan" id="desserts" role="tabpanel" aria-labelledby="t-desserts">
+        <ul class="menu">
+          <li class="star"><b>L'Enduro du Lido®</b><span>11,50 €</span><small>Le dessert signature : chocolat intense et praliné croustillant</small></li>
+          <li><b>La farandole gourmande</b><span>14 €</span><small>Une sélection de desserts en version mini</small></li>
+          <li><b>Baba au rhum</b><span>11 €</span><small>Crème fouettée à la vanille bio de Madagascar</small></li>
+          <li><b>Brownie chocolat et noix de pécan</b><span>10,50 €</span></li>
+          <li><b>Crème brûlée</b><span>10,50 €</span></li>
+          <li><b>Glaces artisanales « made in Le Touquet »</b><span>6,50 € · 8,50 €</span><small>2 ou 3 boules</small></li>
+        </ul>
+      </section>
+    </div>
+
+    <aside class="ca-photos">
+      <figure><img src="img/moules.jpg" alt="Cocotte de moules et frites" loading="lazy" width="517" height="764"></figure>
+      <figure><img src="img/enduro.jpg" alt="L'Enduro du Lido" loading="lazy" width="1500" height="980"></figure>
+    </aside>
+
+    <p class="ca-bas">Petit-déjeuner jusqu'à 11 h 30 · menu enfant 15 € (jusqu'à 10 ans) · carte des boissons et des vins sur place.</p>
+  </div>
+</main>
+
+<footer class="ft">
+  <div class="wrap ft-b">
+    <p><b>Jean's Café</b> · 32 rue Saint-Jean, 62520 Le Touquet-Paris-Plage · <a href="tel:+33321050405">03 21 05 04 05</a> · Site réalisé par <a href="https://www.tempoagency.fr" target="_blank" rel="noopener">TEMPO</a>.</p>
+    <p class="ill">Extraits de la carte publiée par le Jean's Café. Photos © Clair-Obscur Photo.</p>
+  </div>
+</footer>
+<div class="tempo"><span>Maquette proposée par TEMPO</span><a href="https://www.tempoagency.fr/demo" target="_blank" rel="noopener">Ce site vous plaît ? Parlons-en</a></div>
+<script src="site.js" defer></script>
+<script src="../assets/suivi.js" defer></script>
+</body>
+</html>
