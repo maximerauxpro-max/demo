@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="fr" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Prestations et devis : Delvoy Antoine, Hesdin-l'Abbé</title>
+<meta name="description" content="Menuiseries extérieures, portails, isolation des murs, rampants et plafonds : les prestations de Delvoy Antoine à Hesdin-l'Abbé, et une demande de devis en une minute.">
+<meta name="theme-color" content="#a9472f">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Figtree:wght@400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.className="js"</script>
+</head>
+<body>
+<header class="hd">
+  <a class="lg" href="index.html" aria-label="Delvoy Antoine, accueil"><span class="mk" aria-hidden="true">AD</span><span><b>Delvoy Antoine</b><small>Menuiserie · Isolation · Hesdin-l'Abbé</small></span></a>
+  <nav id="nav" aria-label="Menu principal"><a href="index.html">Accueil</a><a href="index.html#maison">La maison</a><a href="prestations.html" aria-current="page">Prestations et devis</a><a href="index.html#contact">Contact</a></nav>
+  <a class="tel" href="tel:+33614087887"><span class="t-l">06 14 08 78 87</span><span class="t-c">Appeler</span></a>
+  <button class="mb" id="mb" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i></i></button>
+</header>
+<main>
+<section class="p-hero">
+  <p class="lab rv">Prestations</p>
+  <h1 class="rv d1" style="font-size:clamp(40px,6vw,84px)">Dehors, <span style="color:var(--brique)">dedans.</span></h1>
+  <p class="lead rv d2">Ce qui ferme la maison, et ce qui la garde au chaud.</p>
+  <div class="presta">
+    <article class="pr rv"><img src="img/baie-maison.jpg" alt="Maison contemporaine avec grandes baies vitrées sombres" width="1024" height="683" loading="lazy"><div class="t"><h3>Menuiseries extérieures</h3><ul><li>Portes d'entrée et portes de service</li><li>Fenêtres et baies</li><li>Volets</li><li>Portails</li></ul></div></article>
+    <article class="pr rv d1"><img src="img/combles.jpg" alt="Isolant posé dans des combles sous charpente" width="1400" height="1050" loading="lazy"><div class="t"><h3>Isolation par l'intérieur</h3><ul><li>Murs</li><li>Rampants de toiture</li><li>Plafonds</li><li>Finitions en plaques de plâtre</li></ul></div></article>
+  </div>
+</section>
+<section class="sec" id="devis" style="padding-bottom:30px">
+  <p class="lab rv">Devis</p>
+  <h2 class="rv d1">Vos travaux <em>en une minute.</em></h2>
+  <p class="lead rv d2">Cochez ce qui vous concerne : le message se rédige tout seul, vous l'envoyez par e-mail ou par SMS.</p>
+</section>
+<div class="p-grid">
+  <form class="form rv" onsubmit="return false" data-mail="sarldelvoyantoine@gmail.com" data-sms="+33614087887" data-sujet="Demande de devis" data-intro="Bonjour Monsieur Delvoy,">
+    <fieldset class="q" data-q="Travaux"><legend>Travaux</legend><div class="choix"><label><input type="checkbox" value="Porte d'entrée" checked><span>Porte d'entrée</span></label><label><input type="checkbox" value="Fenêtres"><span>Fenêtres</span></label><label><input type="checkbox" value="Volets"><span>Volets</span></label><label><input type="checkbox" value="Portail"><span>Portail</span></label><label><input type="checkbox" value="Isolation des combles ou rampants"><span>Combles, rampants</span></label><label><input type="checkbox" value="Isolation des murs ou plafonds"><span>Murs, plafonds</span></label></div></fieldset>
+    <fieldset class="q" data-q="Logement"><legend>Logement</legend><div class="choix"><label><input type="radio" name="l" value="Maison" checked><span>Maison</span></label><label><input type="radio" name="l" value="Appartement"><span>Appartement</span></label><label><input type="radio" name="l" value="Local professionnel"><span>Local professionnel</span></label></div></fieldset>
+    <div class="champs">
+      <label class="champ" data-q="Commune">Commune<input type="text" name="c" placeholder="Hesdin-l'Abbé, Samer…"></label>
+      <label class="champ" data-q="Nom">Nom<input type="text" name="n" placeholder="Votre nom"></label>
+    </div>
+    <label class="champ" data-q="Précisions">Quelques mots (facultatif)<textarea name="m" placeholder="Nombre de fenêtres, dimensions, surface à isoler…"></textarea></label>
+    <div><p class="note" style="margin-bottom:8px">Votre message :</p><div class="apercu" id="apercu" aria-live="polite"></div></div>
+    <div class="cta" style="margin-top:0"><a class="btn f" id="envoi-mail" href="#">Envoyer par e-mail</a><a class="btn c" id="envoi-sms" href="#">Envoyer par SMS</a></div>
+  </form>
+  <aside class="p-side">
+    <img class="rv" src="img/porte-grise.jpg" alt="Porte d'entrée grise dans une façade en briques" width="683" height="1024" loading="lazy">
+    <p class="note rv d1">Entreprise qualifiée RGE Eco Artisan : fenêtres, volets et portes extérieures, isolation des murs, rampants et plafonds.</p>
+  </aside>
+</div>
+</main>
+<footer class="pied">
+  <p><b>Delvoy Antoine</b> · SARL, gérant Antoine Delvoy · 618 rue de Landacres, 62360 Hesdin-l'Abbé · RGE Eco Artisan</p>
+  <p>Images d'illustration (pas des chantiers de l'entreprise) : rawpixel (CC0), Jason Dale (CC BY-SA 3.0), Wikimedia Commons.</p>
+  <p>Maquette réalisée par <a href="https://www.tempoagency.fr" target="_blank" rel="noopener">TEMPO</a>, agence web à Étaples</p>
+</footer>
+<div class="tempo"><span>Maquette proposée par TEMPO</span><a href="https://www.tempoagency.fr/demo" target="_blank" rel="noopener">Ce site vous plaît ? Parlons-en</a></div>
+<script src="site.js" defer></script>
+<script src="../assets/suivi.js" defer></script>
+</body>
+</html>
