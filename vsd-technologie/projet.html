@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="fr" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Votre projet, VSD Technologie</title>
+<meta name="description" content="Décrivez votre projet solaire, borne de recharge, alarme ou portail à VSD Technologie : la demande part par e-mail, déjà rédigée.">
+<meta name="theme-color" content="#0a1420">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.className="js"</script>
+</head>
+<body>
+<header class="hd">
+  <a class="lg" href="index.html" aria-label="VSD Technologie, accueil"><span class="mk" aria-hidden="true"><i></i></span><span><b>VSD <em>Technologie</em></b><small>Énergie · Sécurité · Campigneulles</small></span></a>
+  <nav id="nav" aria-label="Menu principal"><a href="index.html">Accueil</a><a href="index.html#metiers">Nos métiers</a><a href="index.html#offre">Offre du moment</a><a href="projet.html" aria-current="page">Votre projet</a><a href="index.html#contact">Contact</a></nav>
+  <a class="tel" href="tel:+33369125008"><span class="t-l">03 69 12 50 08</span><span class="t-c">Appeler</span></a>
+  <button class="mb" id="mb" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i></i></button>
+</header>
+<main>
+<section class="sec">
+  <p class="lab rv">Votre projet</p>
+  <h2 class="rv d1">Dites-nous ce que vous voulez <em>équiper.</em></h2>
+  <p class="lead rv d2">Cochez, précisez, et votre demande part par e-mail, déjà rédigée. L'étude et le devis sont gratuits.</p>
+  <form class="form rv" onsubmit="return false" data-mail="vsdtechnologie@gmail.com" data-sujet="Demande d'étude" data-intro="Bonjour,">
+    <fieldset class="q" data-q="Projet"><legend>Projet</legend><div class="choix"><label><input type="checkbox" value="Panneaux solaires" checked><span>Panneaux solaires</span></label><label><input type="checkbox" value="Batterie de stockage"><span>Batterie</span></label><label><input type="checkbox" value="Borne de recharge"><span>Borne de recharge</span></label><label><input type="checkbox" value="Alarme"><span>Alarme</span></label><label><input type="checkbox" value="Vidéosurveillance"><span>Vidéosurveillance</span></label><label><input type="checkbox" value="Portail, interphone, contrôle d'accès"><span>Portail, accès</span></label></div></fieldset>
+    <fieldset class="q" data-q="Bâtiment"><legend>Bâtiment</legend><div class="choix"><label><input type="radio" name="b" value="Maison" checked><span>Maison</span></label><label><input type="radio" name="b" value="Bâtiment professionnel"><span>Bâtiment professionnel</span></label><label><input type="radio" name="b" value="Bâtiment agricole"><span>Bâtiment agricole</span></label></div></fieldset>
+    <fieldset class="q" data-q="Toiture"><legend>Toiture (pour le solaire)</legend><div class="choix"><label><input type="radio" name="t" value="Tuiles"><span>Tuiles</span></label><label><input type="radio" name="t" value="Ardoises"><span>Ardoises</span></label><label><input type="radio" name="t" value="Bac acier ou toit plat"><span>Bac acier, toit plat</span></label><label><input type="radio" name="t" value="Je ne sais pas"><span>Je ne sais pas</span></label></div></fieldset>
+    <div class="deux">
+      <label class="champ" data-q="Commune">Commune<input type="text" name="c" placeholder="Verton, Berck, Montreuil…"></label>
+      <label class="champ" data-q="Téléphone">Téléphone<input type="tel" name="p" placeholder="06 …"></label>
+    </div>
+    <label class="champ" data-q="Nom">Nom<input type="text" name="n" placeholder="Votre nom"></label>
+    <label class="champ" data-q="Précisions">Quelques mots (facultatif)<textarea name="m" placeholder="Montant de la facture d'électricité, véhicule électrique, nombre d'accès à protéger…"></textarea></label>
+    <div><p class="note" style="margin-bottom:8px">Votre message :</p><div class="apercu" id="apercu" aria-live="polite"></div></div>
+    <div class="cta" style="margin-top:0"><a class="btn f" id="envoi-mail" href="#">Envoyer par e-mail</a><a class="btn c" href="tel:+33369125008">Ou appeler le 03 69 12 50 08</a></div>
+  </form>
+</section>
+</main>
+<footer class="pied">
+  <p><b>VSD Technologie</b> · SAS VSD, président Stéphane Buisine · Campigneulles-les-Petites · RGE QualiPV</p>
+  <p>Maquette réalisée par <a href="https://www.tempoagency.fr" target="_blank" rel="noopener">TEMPO</a>, agence web à Étaples</p>
+</footer>
+<div class="tempo"><span>Maquette proposée par TEMPO</span><a href="https://www.tempoagency.fr/demo" target="_blank" rel="noopener">Ce site vous plaît ? Parlons-en</a></div>
+<script src="site.js" defer></script>
+<script src="../assets/suivi.js" defer></script>
+</body>
+</html>

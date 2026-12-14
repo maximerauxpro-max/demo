@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="fr" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Votre projet, SARL Jean-Pierre Beaugrand</title>
+<meta name="description" content="Décrivez votre projet de maçonnerie à la SARL Jean-Pierre Beaugrand, à Samer : la demande part par e-mail, déjà rédigée.">
+<meta name="theme-color" content="#1b1e21">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.className="js"</script>
+</head>
+<body>
+<header class="hd">
+  <a class="lg" href="index.html" aria-label="Jean-Pierre Beaugrand, accueil"><span class="mk" aria-hidden="true">JPB</span><span><b>Jean-Pierre Beaugrand</b><small>Maçonnerie · Gros œuvre · Samer</small></span></a>
+  <nav id="nav" aria-label="Menu principal"><a href="index.html">Accueil</a><a href="index.html#metier">Le métier</a><a href="projet.html" aria-current="page">Votre projet</a><a href="index.html#contact">Contact</a></nav>
+  <a class="tel" href="mailto:contact@jpbeaugrand.fr"><span class="t-l">Écrire</span><span class="t-c">E-mail</span></a>
+  <button class="mb" id="mb" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i></i></button>
+</header>
+<main>
+<section class="sec">
+  <p class="lab rv">Votre projet</p>
+  <h2 class="rv d1">Votre chantier <em>en une minute.</em></h2>
+  <p class="lead rv d2">Cochez, précisez : votre demande part par e-mail, déjà rédigée, vers contact@jpbeaugrand.fr.</p>
+  <form class="form rv" onsubmit="return false" data-mail="contact@jpbeaugrand.fr" data-sujet="Demande de devis maçonnerie" data-intro="Bonjour Monsieur Beaugrand,">
+    <fieldset class="q" data-q="Projet"><legend>Projet</legend><div class="choix"><label><input type="radio" name="p" value="Construction neuve" checked><span>Construction neuve</span></label><label><input type="radio" name="p" value="Extension"><span>Extension</span></label><label><input type="radio" name="p" value="Ouverture ou reprise de mur"><span>Ouverture, reprise</span></label><label><input type="radio" name="p" value="Dalle ou fondations"><span>Dalle, fondations</span></label><label><input type="radio" name="p" value="Autre maçonnerie"><span>Autre</span></label></div></fieldset>
+    <fieldset class="q" data-q="Bâtiment"><legend>Bâtiment</legend><div class="choix"><label><input type="radio" name="b" value="Maison" checked><span>Maison</span></label><label><input type="radio" name="b" value="Bâtiment professionnel"><span>Bâtiment professionnel</span></label><label><input type="radio" name="b" value="Bâtiment agricole"><span>Bâtiment agricole</span></label></div></fieldset>
+    <fieldset class="q" data-q="Délai"><legend>Quand ?</legend><div class="choix"><label><input type="radio" name="d" value="Dans les 3 mois"><span>Dans les 3 mois</span></label><label><input type="radio" name="d" value="Dans l'année" checked><span>Dans l'année</span></label><label><input type="radio" name="d" value="Projet à l'étude"><span>À l'étude</span></label></div></fieldset>
+    <div class="deux">
+      <label class="champ" data-q="Commune">Commune<input type="text" name="c" placeholder="Samer, Desvres, Boulogne…"></label>
+      <label class="champ" data-q="Téléphone">Téléphone<input type="tel" name="t" placeholder="06 …"></label>
+    </div>
+    <label class="champ" data-q="Nom">Nom<input type="text" name="n" placeholder="Votre nom"></label>
+    <label class="champ" data-q="Précisions">Quelques mots (facultatif)<textarea name="m" placeholder="Surface, permis de construire obtenu ou non, plans disponibles…"></textarea></label>
+    <div><p class="note" style="margin-bottom:8px">Votre message :</p><div class="apercu" id="apercu" aria-live="polite"></div></div>
+    <div class="cta" style="margin-top:0"><a class="btn f" id="envoi-mail" href="#">Envoyer par e-mail</a></div>
+  </form>
+</section>
+</main>
+<footer class="pied">
+  <p><b>SARL Jean-Pierre Beaugrand</b> · gérant Jean-Pierre Beaugrand · 220 rue Jacques Talmant, 62830 Samer</p>
+  <p>Maquette réalisée par <a href="https://www.tempoagency.fr" target="_blank" rel="noopener">TEMPO</a>, agence web à Étaples</p>
+</footer>
+<div class="tempo"><span>Maquette proposée par TEMPO</span><a href="https://www.tempoagency.fr/demo" target="_blank" rel="noopener">Ce site vous plaît ? Parlons-en</a></div>
+<script src="site.js" defer></script>
+<script src="../assets/suivi.js" defer></script>
+</body>
+</html>
