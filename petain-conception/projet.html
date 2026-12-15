@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="fr" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Votre projet · Petain Conception, Tincques</title>
+<meta name="description" content="Décrivez votre projet de charpente, couverture, ossature bois ou terrasse à Petain Conception.">
+<meta name="theme-color" content="#1c1f1a">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.className="js"</script>
+</head>
+<body class="">
+<header class="hd">
+  <a class="lg" href="index.html" aria-label="Petain Conception, accueil"><img src="img/logo.png" alt="" width="580" height="566"><span><b>Petain Conception</b><small>Charpente · Couverture · Ossature bois</small></span></a>
+  <nav id="nav" aria-label="Menu principal"><a href="index.html">Accueil</a><a href="index.html#services">Services</a><a href="index.html#chantiers">Chantiers</a><a href="projet.html" aria-current="page">Votre projet</a><a href="index.html#contact">Contact</a></nav>
+  <a class="tel" href="projet.html"><span class="t-l">Devis gratuit</span><span class="t-c">Devis</span></a>
+  <button class="mb" id="mb" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i></i></button>
+</header>
+<main>
+<section class="sec">
+  <p class="lab rv">Votre projet</p>
+  <h2 class="rv d1">Votre chantier en une minute.</h2>
+  <p class="lead rv d2">Cochez, précisez : la demande part par e-mail ou par SMS, déjà rédigée.</p>
+  <form class="form rv" onsubmit="return false" data-mail="petainconception@laposte.net" data-sujet="Demande de devis" data-intro="Bonjour Monsieur Petain," data-sms="+33660025683">
+    <fieldset class="q" data-q="Type de travaux"><legend>Type de travaux</legend><div class="choix"><label><input type="radio" name="w" value="Aménagement des combles" checked><span>Aménagement des combles</span></label><label><input type="radio" name="w" value="Extension en bois"><span>Extension en bois</span></label><label><input type="radio" name="w" value="Terrasse"><span>Terrasse</span></label><label><input type="radio" name="w" value="Bardage"><span>Bardage</span></label><label><input type="radio" name="w" value="Isolation"><span>Isolation</span></label><label><input type="radio" name="w" value="Ossature bois"><span>Ossature bois</span></label><label><input type="radio" name="w" value="Gouttière"><span>Gouttière</span></label><label><input type="radio" name="w" value="Dépannage d'urgence"><span>Dépannage d'urgence</span></label></div></fieldset><fieldset class="q" data-q="Bâtiment"><legend>Bâtiment</legend><div class="choix"><label><input type="radio" name="b" value="Maison" checked><span>Maison</span></label><label><input type="radio" name="b" value="Dépendance"><span>Dépendance</span></label><label><input type="radio" name="b" value="Bâtiment agricole"><span>Bâtiment agricole</span></label></div></fieldset><fieldset class="q" data-q="Quand ?"><legend>Quand ?</legend><div class="choix"><label><input type="radio" name="d" value="Urgent"><span>Urgent</span></label><label><input type="radio" name="d" value="Dans les 3 mois"><span>Dans les 3 mois</span></label><label><input type="radio" name="d" value="Dans l'année" checked><span>Dans l'année</span></label><label><input type="radio" name="d" value="À l'étude"><span>À l'étude</span></label></div></fieldset>
+    <div class="deux">
+      <label class="champ" data-q="Commune">Commune<input type="text" name="c" placeholder="Tincques, Saint-Pol, Aubigny…"></label>
+      <label class="champ" data-q="Téléphone">Téléphone<input type="tel" name="t" placeholder="06 …"></label>
+    </div>
+    <label class="champ" data-q="Nom">Nom<input type="text" name="n" placeholder="Votre nom"></label>
+    <label class="champ" data-q="Précisions">Quelques mots (facultatif)<textarea name="m" placeholder="Dimensions, photos à envoyer, permis obtenu ou non…"></textarea></label>
+    <div><p class="note" style="margin-bottom:8px">Votre message, prêt à partir :</p><div class="apercu" id="apercu" aria-live="polite"></div></div>
+    <div class="cta" style="margin-top:0"><a class="btn f" id="envoi-mail" href="#">Envoyer par e-mail</a><a class="btn c" id="envoi-sms" href="#">Envoyer par SMS</a></div>
+  </form>
+</section>
+</main>
+<footer class="pied">
+  <p><b>Petain Conception</b> · SAS, président Jérémy Petain · Hameau de Beth, 1 bis rue de Villers-Brûlin, 62127 Tincques · 06 60 02 56 83 · petainconception@laposte.net</p>
+  <p>Photos de chantier : publiées par l'entreprise. Photo d'ouverture : image d'illustration générée, pas un chantier de l'entreprise.</p>
+  <p>Maquette réalisée par <a href="https://www.tempoagency.fr" target="_blank" rel="noopener">TEMPO</a>, agence web à Étaples</p>
+</footer>
+<div class="tempo"><span>Maquette proposée par TEMPO</span><a href="https://www.tempoagency.fr/demo" target="_blank" rel="noopener">Ce site vous plaît ? Parlons-en</a></div>
+<script src="site.js" defer></script>
+<script src="../assets/suivi.js" defer></script>
+</body>
+</html>
