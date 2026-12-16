@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="fr" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Commander du miel · Apiland 80, Jérôme Hard, Amiens</title>
+<meta name="description" content="Réservez vos pots de miel auprès de Jérôme Hard, apiculteur récoltant à Amiens.">
+<meta name="theme-color" content="#120e09">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,500;0,600;0,700;1,400;1,500&family=Figtree:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.className="js"</script>
+</head>
+<body class="api">
+<header class="hd">
+  <a class="lg" href="index.html" aria-label="Apiland 80 · Jérôme Hard, accueil"><span class="hx" aria-hidden="true"></span><span><b>Hard Jérôme</b><small>Apiland 80 · apiculteur récoltant</small></span></a>
+  <nav id="nav" aria-label="Menu principal"><a href="index.html">Accueil</a><a href="index.html#recoltant">Récoltant</a><a href="index.html#saison">Au fil des saisons</a><a href="commander.html" aria-current="page">Commander du miel</a></nav>
+  <a class="tel" href="tel:+33767857844"><span class="t-l">07 67 85 78 44</span><span class="t-c">Appeler</span></a>
+  <button class="mb" id="mb" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i></i></button>
+</header>
+<main>
+<section class="ih">
+  <div>
+    <p class="lab rv">Commander du miel</p>
+    <h1 data-split>Vos pots, <em>réservés.</em></h1>
+    <p class="lead rv d2">Cochez ce qui vous intéresse : le message part par e-mail ou par SMS, déjà rédigé, vers Jérôme.</p>
+  </div>
+  <figure class="rv"><img src="img/ia-tilleul.jpg" alt="Une abeille butine une fleur de tilleul" width="1400" height="1750" fetchpriority="high"><span class="tag">Image d'illustration</span></figure>
+</section>
+<section class="sec" style="padding-top:clamp(40px,6vw,80px)">
+  <p class="info rv">Les variétés et les prix dépendent de la récolte : Jérôme vous répond avec ce qui est disponible.</p>
+  <form class="fw" onsubmit="return false" data-mail="contact.apiland80.jh@gmail.com" data-sujet="Commande de miel" data-intro="Bonjour Jérôme," data-sms="+33767857844">
+    <div class="champs">
+    <fieldset class="q" data-q="Je souhaite"><legend>Je souhaite</legend><div class="choix"><label><input type="radio" name="w" value="Acheter du miel" checked><span>Acheter du miel</span></label><label><input type="radio" name="w" value="Offrir du miel"><span>Offrir du miel</span></label><label><input type="radio" name="w" value="Poser une question"><span>Poser une question</span></label></div></fieldset><fieldset class="q" data-q="Quantité"><legend>Quantité</legend><div class="choix"><label><input type="radio" name="q" value="1 pot"><span>1 pot</span></label><label><input type="radio" name="q" value="2 à 3 pots" checked><span>2 à 3 pots</span></label><label><input type="radio" name="q" value="4 pots ou plus"><span>4 pots ou plus</span></label></div></fieldset><fieldset class="q" data-q="Récupération"><legend>Récupération</legend><div class="choix"><label><input type="radio" name="r" value="À Amiens" checked><span>À Amiens</span></label><label><input type="radio" name="r" value="À convenir ensemble"><span>À convenir ensemble</span></label></div></fieldset>
+    <div class="deux">
+      <label class="champ" data-q="Commune">Commune<input type="text" name="c" placeholder="Amiens, Longueau, Camon…"></label>
+      <label class="champ" data-q="Téléphone">Téléphone<input type="tel" name="t" placeholder="06 …"></label>
+    </div>
+    <label class="champ" data-q="Nom">Nom<input type="text" name="n" placeholder="Votre nom"></label>
+    <label class="champ" data-q="Précisions">Quelques mots (facultatif)<textarea name="m" placeholder="Un miel que vous aimez, une date, une question…"></textarea></label>
+    </div>
+    <aside class="cote">
+      <p class="pour">Message pour Jérôme · 07 67 85 78 44</p>
+      <div class="apercu" id="apercu" aria-live="polite"></div>
+      <a class="btn f" id="envoi-mail" href="#">Envoyer par e-mail</a><a class="btn c" id="envoi-sms" href="#">Envoyer par SMS</a>
+      <p class="note">Rien ne part sans vous : votre messagerie s'ouvre avec le texte prêt.</p>
+    </aside>
+  </form>
+</section>
+</main>
+<footer class="pied">
+  <p><b>Apiland · Jérôme Hard</b>, apiculteur récoltant · Amiens (80000) · 07 67 85 78 44 · contact.apiland80.jh@gmail.com</p>
+  <p>Toutes les photos de cette maquette sont des images d'illustration générées : ni les ruches, ni les miels de Jérôme. Variétés, prix et points de vente à compléter avec lui.</p>
+  <p>Maquette réalisée par <a href="https://www.tempoagency.fr" target="_blank" rel="noopener">TEMPO</a>, agence web à Étaples</p>
+</footer>
+<div class="tempo"><span>Maquette proposée par TEMPO</span><a href="https://www.tempoagency.fr/demo" target="_blank" rel="noopener">Ce site vous plaît ? Parlons-en</a></div>
+<script src="site.js" defer></script>
+<script src="../assets/suivi.js" defer></script>
+</body>
+</html>

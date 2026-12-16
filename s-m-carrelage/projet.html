@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="fr" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Votre projet de carrelage · S-M Carrelage, Avion</title>
+<meta name="description" content="Calculez la surface de carrelage de votre pièce et demandez un devis à S-M Carrelage, carreleur à Avion.">
+<meta name="theme-color" content="#efede8">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.className="js"</script>
+</head>
+<body class="sm">
+<header class="hd">
+  <a class="lg" href="index.html" aria-label="S-M Carrelage, accueil"><span class="dam" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span><b>S-M Carrelage</b><small>Carreleur · Avion</small></span></a>
+  <nav id="nav" aria-label="Menu principal"><a href="index.html">Accueil</a><a href="index.html#pose">Ce que je pose</a><a href="index.html#geste">Le geste</a><a href="projet.html" aria-current="page">Votre projet</a></nav>
+  <a class="tel" href="tel:+33698978805"><span class="t-l">06 98 97 88 05</span><span class="t-c">Appeler</span></a>
+  <button class="mb" id="mb" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i></i></button>
+</header>
+<main>
+<section class="sec pj">
+  <p class="lab rv">Votre projet</p>
+  <h1 data-split>Votre carrelage, <em>chiffré en m².</em></h1>
+  <p class="lead rv d2">1. Calculez la surface. 2. Cochez votre projet. La demande part par e-mail ou par SMS, déjà rédigée.</p>
+  <div class="calc rv">
+    <div>
+      <div class="tr">
+        <label class="champ">Longueur (m)<input type="number" id="lo" min="0" step="0.1" value="3" inputmode="decimal"></label>
+        <label class="champ">Largeur (m)<input type="number" id="la" min="0" step="0.1" value="2.4" inputmode="decimal"></label>
+      </div>
+      <div class="tr" style="margin-top:16px">
+        <label class="champ">Format du carreau<select id="fo"><option value="0.36">60 × 60 cm</option><option value="0.72" selected>60 × 120 cm</option><option value="0.18">30 × 60 cm</option><option value="0.09">30 × 30 cm</option><option value="0.0225">15 × 15 cm</option></select></label>
+        <label class="champ">Chutes<select id="ch"><option value="0.1" selected>Pose droite (+10 %)</option><option value="0.15">Pose en diagonale ou chevron (+15 %)</option></select></label>
+      </div>
+    </div>
+    <div class="res" aria-live="polite"><span>À prévoir</span><b id="m2">7,9 m²</b><span id="nb">soit environ 11 carreaux</span><p>Estimation indicative, chutes comprises : la quantité exacte se confirme sur place.</p></div>
+  </div>
+  <script>(function(){var d=document,lo=d.getElementById("lo"),la=d.getElementById("la"),fo=d.getElementById("fo"),ch=d.getElementById("ch"),m2=d.getElementById("m2"),nb=d.getElementById("nb");
+  function f(){var su=d.getElementById("surf"),s=(parseFloat(lo.value)||0)*(parseFloat(la.value)||0),t=s*(1+parseFloat(ch.value));m2.textContent=t.toFixed(1).replace(".",",")+" m²";nb.textContent="soit environ "+Math.ceil(t/parseFloat(fo.value))+" carreaux";if(su){su.value=s.toFixed(1).replace(".",",")+" m² (pièce de "+lo.value+" × "+la.value+" m), format "+fo.options[fo.selectedIndex].text;su.dispatchEvent(new Event("input",{bubbles:true}))}}
+  [lo,la,fo,ch].forEach(function(e){e.addEventListener("input",f);e.addEventListener("change",f)});setTimeout(f,50)})();</script>
+  <form class="fw" onsubmit="return false" data-mail="silakhalm46@gmail.com" data-sujet="Demande de devis carrelage" data-intro="Bonjour Monsieur Si Lakhal," data-sms="+33698978805">
+    <div class="champs">
+    <fieldset class="q" data-q="Pièce"><legend>Pièce</legend><div class="choix"><label><input type="radio" name="p" value="Salle de bain" checked><span>Salle de bain</span></label><label><input type="radio" name="p" value="Cuisine"><span>Cuisine</span></label><label><input type="radio" name="p" value="Séjour"><span>Séjour</span></label><label><input type="radio" name="p" value="Terrasse"><span>Terrasse</span></label><label><input type="radio" name="p" value="Escalier"><span>Escalier</span></label><label><input type="radio" name="p" value="Autre"><span>Autre</span></label></div></fieldset><fieldset class="q" data-q="Travaux"><legend>Travaux</legend><div class="choix"><label><input type="radio" name="w" value="Pose neuve" checked><span>Pose neuve</span></label><label><input type="radio" name="w" value="Rénovation avec dépose de l'ancien"><span>Rénovation avec dépose de l'ancien</span></label><label><input type="radio" name="w" value="Faïence murale"><span>Faïence murale</span></label><label><input type="radio" name="w" value="Sol et murs"><span>Sol et murs</span></label></div></fieldset><label class="champ" data-q="Surface">Surface (reprise du calcul)<input type="text" id="surf" name="s" placeholder="ex. 7 m²"></label><fieldset class="q" data-q="Le carrelage"><legend>Le carrelage</legend><div class="choix"><label><input type="radio" name="c" value="Je l'ai déjà"><span>Je l'ai déjà</span></label><label><input type="radio" name="c" value="Je dois le choisir" checked><span>Je dois le choisir</span></label><label><input type="radio" name="c" value="Je veux des conseils"><span>Je veux des conseils</span></label></div></fieldset><fieldset class="q" data-q="Quand ?"><legend>Quand ?</legend><div class="choix"><label><input type="radio" name="q" value="Dès que possible"><span>Dès que possible</span></label><label><input type="radio" name="q" value="Dans les 3 mois" checked><span>Dans les 3 mois</span></label><label><input type="radio" name="q" value="Dans l'année"><span>Dans l'année</span></label></div></fieldset>
+    <div class="deux">
+      <label class="champ" data-q="Commune">Commune<input type="text" name="c" placeholder="Avion, Lens, Liévin…"></label>
+      <label class="champ" data-q="Téléphone">Téléphone<input type="tel" name="t" placeholder="06 …"></label>
+    </div>
+    <label class="champ" data-q="Nom">Nom<input type="text" name="n" placeholder="Votre nom"></label>
+    <label class="champ" data-q="Précisions">Quelques mots (facultatif)<textarea name="m" placeholder="Type de carreau, état du sol actuel, photos à envoyer…"></textarea></label>
+    </div>
+    <aside class="cote">
+      <p class="pour">Message pour Mohammed · 06 98 97 88 05</p>
+      <div class="apercu" id="apercu" aria-live="polite"></div>
+      <a class="btn f" id="envoi-mail" href="#">Envoyer par e-mail</a><a class="btn c" id="envoi-sms" href="#">Envoyer par SMS</a>
+      <p class="note">Rien ne part sans vous : votre messagerie s'ouvre avec le texte prêt.</p>
+    </aside>
+  </form>
+</section>
+</main>
+<footer class="pied">
+  <p><b>S-M Carrelage</b> · Mohammed Si Lakhal, carreleur · 6 rue du Béarn, 62210 Avion · 06 98 97 88 05 · silakhalm46@gmail.com</p>
+  <p>Toutes les photos de cette maquette sont des images d'illustration générées, pas des chantiers de l'entreprise : à remplacer par vos réalisations.</p>
+  <p>Maquette réalisée par <a href="https://www.tempoagency.fr" target="_blank" rel="noopener">TEMPO</a>, agence web à Étaples</p>
+</footer>
+<div class="tempo"><span>Maquette proposée par TEMPO</span><a href="https://www.tempoagency.fr/demo" target="_blank" rel="noopener">Ce site vous plaît ? Parlons-en</a></div>
+<script src="site.js" defer></script>
+<script src="../assets/suivi.js" defer></script>
+</body>
+</html>
