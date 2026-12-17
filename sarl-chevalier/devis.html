@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="fr" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Devis gratuit · Chevalier Père et Fils, terrassement et pavage à Écuires</title>
+<meta name="description" content="Estimez votre chantier de terrassement, pavage ou dallage et demandez un devis gratuit à Chevalier Père et Fils, à Écuires (62).">
+<meta name="theme-color" content="#121315">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Barlow:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.className="js"</script>
+</head>
+<body class="chev">
+<header class="hd">
+  <a class="lg" href="index.html" aria-label="Chevalier Père et Fils, accueil"><span class="mk" aria-hidden="true"><i></i><i></i><i></i></span><span><b>Chevalier</b><small>Père &amp; Fils · Écuires</small></span></a>
+  <nav id="nav" aria-label="Menu principal"><a href="index.html">Accueil</a><a href="index.html#metiers">Métiers</a><a href="index.html#famille">Père &amp; fils</a><a href="realisations.html">Réalisations</a><a href="index.html#zone">Zone</a></nav>
+  <a class="tel" href="devis.html"><span class="t-l">Devis gratuit</span><span class="t-c">Devis</span></a>
+  <button class="mb" id="mb" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i></i></button>
+</header>
+<main>
+<section class="sec pj">
+  <p class="lab rv">Devis gratuit</p>
+  <h1 data-split>Votre chantier, <em>chiffré.</em></h1>
+  <p class="lead rv d2">1. Estimez la surface. 2. Cochez vos travaux. Votre demande arrive chez nous déjà rédigée : on vous rappelle pour fixer la visite.</p>
+  <div class="est rv">
+    <div class="surf">
+      <label class="champ" for="sr">Surface de la cour ou de l'allée</label>
+      <output id="so" for="sr">120 m²</output>
+      <input type="range" id="sr" min="10" max="1000" step="10" value="120" aria-label="Surface en m²">
+      <p class="note">Faites glisser : on calcule l'ordre de grandeur du terrassement pour une cour carrossable.</p>
+    </div>
+    <div class="res" aria-live="polite">
+      <span>Terre à évacuer</span><b id="v1">45 m³</b><p id="v3">soit environ 6 bennes de 8 m³</p>
+      <div class="l2"><span>Grave à mettre en œuvre</span><b id="v2">50 t</b></div>
+      <p>Repère indicatif (décaissement de 30 cm, foisonnement compris) : les vraies quantités se fixent à la visite.</p>
+    </div>
+  </div>
+  <form class="fw" data-demo="1" onsubmit="return false" data-mail="" data-sujet="Demande de devis" data-intro="Bonjour Monsieur Chevalier,">
+    <div class="champs">
+    <fieldset class="q" data-q="Travaux"><legend>Travaux (plusieurs choix possibles)</legend><div class="choix multi"><label><input type="checkbox" name="w" value="Terrassement"><span>Terrassement</span></label><label><input type="checkbox" name="w" value="Gros œuvre / fondations"><span>Gros œuvre / fondations</span></label><label><input type="checkbox" name="w" value="VRD / réseaux"><span>VRD / réseaux</span></label><label><input type="checkbox" name="w" value="Assainissement"><span>Assainissement</span></label><label><input type="checkbox" name="w" value="Pavage" checked><span>Pavage</span></label><label><input type="checkbox" name="w" value="Dallage"><span>Dallage</span></label><label><input type="checkbox" name="w" value="Enrobé / cour"><span>Enrobé / cour</span></label></div></fieldset><fieldset class="q" data-q="Vous êtes"><legend>Vous êtes</legend><div class="choix"><label><input type="radio" name="v" value="Particulier" checked><span>Particulier</span></label><label><input type="radio" name="v" value="Professionnel"><span>Professionnel</span></label><label><input type="radio" name="v" value="Collectivité"><span>Collectivité</span></label></div></fieldset><label class="champ" data-q="Surface">Surface (reprise du calcul)<input type="text" id="surf" name="s" placeholder="ex. 120 m²"></label><fieldset class="q" data-q="Accès au terrain"><legend>Accès au terrain</legend><div class="choix"><label><input type="radio" name="a" value="Accès facile pour une pelle" checked><span>Accès facile pour une pelle</span></label><label><input type="radio" name="a" value="Accès étroit"><span>Accès étroit</span></label><label><input type="radio" name="a" value="Je ne sais pas"><span>Je ne sais pas</span></label></div></fieldset><fieldset class="q" data-q="Quand ?"><legend>Quand ?</legend><div class="choix"><label><input type="radio" name="q" value="Dès que possible"><span>Dès que possible</span></label><label><input type="radio" name="q" value="Dans les 3 mois" checked><span>Dans les 3 mois</span></label><label><input type="radio" name="q" value="Dans l'année"><span>Dans l'année</span></label></div></fieldset>
+    <div class="deux">
+      <label class="champ" data-q="Commune">Commune<input type="text" name="c" placeholder="Montreuil, Berck, Étaples…"></label>
+      <label class="champ" data-q="Téléphone">Téléphone<input type="tel" name="t" placeholder="06 …"></label>
+    </div>
+    <label class="champ" data-q="Nom">Nom<input type="text" name="n" placeholder="Votre nom"></label>
+    <label class="champ" data-q="Précisions">Quelques mots (facultatif)<textarea name="m" placeholder="Nature du sol, usage (voitures, camions), photos à envoyer…"></textarea></label>
+    </div>
+    <aside class="cote">
+      <p class="pour">Votre demande, prête à partir</p>
+      <div class="apercu" id="apercu" aria-live="polite"></div>
+      <a class="btn f" id="envoi-mail" href="#">Envoyer ma demande</a>
+      <p class="note">Devis gratuit et sans engagement.</p>
+    </aside>
+  </form>
+</section>
+<div class="ok" id="ok" hidden role="dialog" aria-modal="true" aria-labelledby="ok-t"><div><h3 id="ok-t">Demande prête</h3><p>Ceci est une maquette : sur le vrai site, votre demande arrivera directement chez Chevalier Père et Fils, par e-mail et par SMS, avec le récapitulatif ci-contre.</p><button class="btn f" type="button">Compris</button></div></div>
+</main>
+<footer class="pied">
+  <p><b>Chevalier Père et Fils</b> · SARL · SIREN 878 249 895 · Lieu-dit Fort Mahon, 62170 Écuires · gérants : Didier et Nicolas Chevalier</p>
+  <p>Toutes les photos de cette maquette sont des images d'illustration générées, pas des chantiers de l'entreprise : elles seront remplacées par vos réalisations. Téléphone et e-mail à compléter.</p>
+  <p>Maquette réalisée par <a href="https://www.tempoagency.fr" target="_blank" rel="noopener">TEMPO</a>, agence web à Étaples</p>
+</footer>
+<div class="tempo"><span>Maquette proposée par TEMPO</span><a href="https://www.tempoagency.fr/demo" target="_blank" rel="noopener">Ce site vous plaît ? Parlons-en</a></div>
+<script src="site.js" defer></script>
+<script src="../assets/suivi.js" defer></script>
+</body>
+</html>
